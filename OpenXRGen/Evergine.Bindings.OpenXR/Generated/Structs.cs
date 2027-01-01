@@ -254,95 +254,6 @@ namespace Evergine.Bindings.OpenXR
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrGraphicsBindingOpenGLWin32KHR
-	{
-		public XrStructureType type;
-		public void* next;
-		public IntPtr hDC;
-		public IntPtr hGLRC;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrGraphicsBindingOpenGLXlibKHR
-	{
-		public XrStructureType type;
-		public void* next;
-		public IntPtr xDisplay;
-		public uint visualid;
-		public IntPtr glxFBConfig;
-		public IntPtr glxDrawable;
-		public IntPtr glxContext;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrGraphicsBindingOpenGLXcbKHR
-	{
-		public XrStructureType type;
-		public void* next;
-		public IntPtr connection;
-		public uint screenNumber;
-		public IntPtr fbconfigid;
-		public IntPtr visualid;
-		public IntPtr glxDrawable;
-		public IntPtr glxContext;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrGraphicsBindingOpenGLWaylandKHR
-	{
-		public XrStructureType type;
-		public void* next;
-		public IntPtr display;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrGraphicsBindingD3D11KHR
-	{
-		public XrStructureType type;
-		public void* next;
-		public IntPtr device;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrGraphicsBindingD3D12KHR
-	{
-		public XrStructureType type;
-		public void* next;
-		public IntPtr device;
-		public IntPtr queue;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrGraphicsBindingOpenGLESAndroidKHR
-	{
-		public XrStructureType type;
-		public void* next;
-		public IntPtr display;
-		public IntPtr config;
-		public IntPtr context;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrGraphicsBindingVulkanKHR
-	{
-		public XrStructureType type;
-		public void* next;
-		public IntPtr instance;
-		public IntPtr physicalDevice;
-		public IntPtr device;
-		public uint queueFamilyIndex;
-		public uint queueIndex;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrGraphicsBindingMetalKHR
-	{
-		public XrStructureType type;
-		public void* next;
-		public void* commandQueue;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
 	public unsafe partial struct XrSessionCreateInfo
 	{
 		public XrStructureType type;
@@ -380,54 +291,6 @@ namespace Evergine.Bindings.OpenXR
 	{
 		public XrStructureType type;
 		public void* next;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSwapchainImageOpenGLKHR
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint image;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSwapchainImageOpenGLESKHR
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint image;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSwapchainImageVulkanKHR
-	{
-		public XrStructureType type;
-		public void* next;
-		public IntPtr image;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSwapchainImageD3D11KHR
-	{
-		public XrStructureType type;
-		public void* next;
-		public IntPtr texture;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSwapchainImageD3D12KHR
-	{
-		public XrStructureType type;
-		public void* next;
-		public IntPtr texture;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSwapchainImageMetalKHR
-	{
-		public XrStructureType type;
-		public void* next;
-		public void* texture;
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
@@ -588,61 +451,6 @@ namespace Evergine.Bindings.OpenXR
 		public XrSwapchainSubImage subImage;
 		public XrPosef pose;
 		public XrExtent2Df size;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrCompositionLayerCylinderKHR
-	{
-		public XrStructureType type;
-		public void* next;
-		public ulong layerFlags;
-		public XrSpace space;
-		public XrEyeVisibility eyeVisibility;
-		public XrSwapchainSubImage subImage;
-		public XrPosef pose;
-		public float radius;
-		public float centralAngle;
-		public float aspectRatio;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrCompositionLayerCubeKHR
-	{
-		public XrStructureType type;
-		public void* next;
-		public ulong layerFlags;
-		public XrSpace space;
-		public XrEyeVisibility eyeVisibility;
-		public XrSwapchain swapchain;
-		public uint imageArrayIndex;
-		public XrQuaternionf orientation;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrCompositionLayerEquirectKHR
-	{
-		public XrStructureType type;
-		public void* next;
-		public ulong layerFlags;
-		public XrSpace space;
-		public XrEyeVisibility eyeVisibility;
-		public XrSwapchainSubImage subImage;
-		public XrPosef pose;
-		public float radius;
-		public XrVector2f scale;
-		public XrVector2f bias;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrCompositionLayerDepthInfoKHR
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrSwapchainSubImage subImage;
-		public float minDepth;
-		public float maxDepth;
-		public float nearZ;
-		public float farZ;
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
@@ -4750,27 +4558,6 @@ namespace Evergine.Bindings.OpenXR
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrEventDataPerfSettingsEXT
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrPerfSettingsDomainEXT domain;
-		public XrPerfSettingsSubDomainEXT subDomain;
-		public XrPerfSettingsNotificationLevelEXT fromLevel;
-		public XrPerfSettingsNotificationLevelEXT toLevel;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrEventDataVisibilityMaskChangedKHR
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrSession session;
-		public XrViewConfigurationType viewConfigurationType;
-		public uint viewIndex;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
 	public unsafe partial struct XrViewConfigurationProperties
 	{
 		public XrStructureType type;
@@ -4936,21 +4723,2305 @@ namespace Evergine.Bindings.OpenXR
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrInstanceCreateInfoAndroidKHR
+	public unsafe partial struct XrColor3f
 	{
-		public XrStructureType type;
-		public void* next;
-		public void* applicationVM;
-		public void* applicationActivity;
+		public float r;
+		public float g;
+		public float b;
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrVulkanSwapchainFormatListCreateInfoKHR
+	public unsafe partial struct XrExtent3Df
+	{
+		public float width;
+		public float height;
+		public float depth;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpheref
+	{
+		public XrPosef center;
+		public float radius;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrBoxf
+	{
+		public XrPosef center;
+		public XrExtent3Df extents;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrFrustumf
+	{
+		public XrPosef pose;
+		public XrFovf fov;
+		public float nearZ;
+		public float farZ;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrUuid
+	{
+		public fixed byte data[(int)OpenXRNative.XR_UUID_SIZE];
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpacesLocateInfo
 	{
 		public XrStructureType type;
 		public void* next;
-		public uint viewFormatCount;
-		public IntPtr viewFormats;
+		public XrSpace baseSpace;
+		public long time;
+		public uint spaceCount;
+		public XrSpace* spaces;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpaceLocations
+	{
+		public XrStructureType type;
+		public void* next;
+		public uint locationCount;
+		public XrSpaceLocationData* locations;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpaceLocationData
+	{
+		public ulong locationFlags;
+		public XrPosef pose;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpaceVelocities
+	{
+		public XrStructureType type;
+		public void* next;
+		public uint velocityCount;
+		public XrSpaceVelocityData* velocities;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpaceVelocityData
+	{
+		public ulong velocityFlags;
+		public XrVector3f linearVelocity;
+		public XrVector3f angularVelocity;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrDigitalLensControlALMALENCE
+	{
+		public XrStructureType type;
+		public void* next;
+		public ulong flags;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSystemAnchorSharingExportPropertiesANDROID
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrBool32 supportsAnchorSharingExport;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrAnchorSharingInfoANDROID
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrSpace anchor;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrAnchorSharingTokenANDROID
+	{
+		public XrStructureType type;
+		public void* next;
+		public IntPtr token;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSystemPassthroughLayerPropertiesANDROID
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrBool32 supportsPassthroughLayer;
+		public uint maxMeshIndexCount;
+		public uint maxMeshVertexCount;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrPassthroughLayerCreateInfoANDROID
+	{
+		public XrStructureType type;
+		public void* next;
+		public uint vertexCapacity;
+		public uint indexCapacity;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrPassthroughLayerMeshANDROID
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrWindingOrderANDROID windingOrder;
+		public uint vertexCount;
+		public XrVector3f* vertices;
+		public uint indexCount;
+		public ushort* indices;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrCompositionLayerPassthroughANDROID
+	{
+		public XrStructureType type;
+		public void* next;
+		public ulong layerFlags;
+		public XrSpace space;
+		public XrPosef pose;
+		public XrVector3f scale;
+		public float opacity;
+		public XrPassthroughLayerANDROID layer;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrDeviceAnchorPersistenceCreateInfoANDROID
+	{
+		public XrStructureType type;
+		public void* next;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrPersistedAnchorSpaceCreateInfoANDROID
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrUuid anchorId;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrPersistedAnchorSpaceInfoANDROID
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrSpace anchor;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSystemDeviceAnchorPersistencePropertiesANDROID
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrBool32 supportsAnchorPersistence;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSystemEyeTrackingPropertiesANDROID
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrBool32 supportsEyeTracking;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrEyeANDROID
+	{
+		public XrEyeStateANDROID eyeState;
+		public XrPosef eyePose;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrEyesANDROID
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrEyeANDROID eyes_0;
+		public XrEyeANDROID eyes_1;
+		public XrEyeTrackingModeANDROID mode;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrEyesGetInfoANDROID
+	{
+		public XrStructureType type;
+		public void* next;
+		public long time;
+		public XrSpace baseSpace;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrEyeTrackerCreateInfoANDROID
+	{
+		public XrStructureType type;
+		public void* next;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrFaceTrackerCreateInfoANDROID
+	{
+		public XrStructureType type;
+		public void* next;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrFaceStateGetInfoANDROID
+	{
+		public XrStructureType type;
+		public void* next;
+		public long time;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrFaceStateANDROID
+	{
+		public XrStructureType type;
+		public void* next;
+		public uint parametersCapacityInput;
+		public uint parametersCountOutput;
+		public float* parameters;
+		public XrFaceTrackingStateANDROID faceTrackingState;
+		public long sampleTime;
+		public XrBool32 isValid;
+		public uint regionConfidencesCapacityInput;
+		public uint regionConfidencesCountOutput;
+		public float* regionConfidences;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSystemFaceTrackingPropertiesANDROID
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrBool32 supportsFaceTracking;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrFaceTrackingDataSourceInfoANDROID
+	{
+		public XrStructureType type;
+		public void* next;
+		public uint requestedDataSourceCount;
+		public XrFaceTrackingDataSourceANDROID* requestedDataSources;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrFaceTrackingDataSourceStateANDROID
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrFaceTrackingDataSourceANDROID dataSource;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSystemGeospatialPropertiesANDROID
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrBool32 supportsGeospatial;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrGeospatialTrackerCreateInfoANDROID
+	{
+		public XrStructureType type;
+		public void* next;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrEventDataGeospatialTrackerStateChangedANDROID
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrGeospatialTrackerANDROID geospatialTracker;
+		public XrGeospatialTrackerStateANDROID state;
+		public XrResult initializationResult;
+		public long time;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrGeospatialPoseANDROID
+	{
+		public XrQuaternionf eastUpSouthOrientation;
+		public double latitude;
+		public double longitude;
+		public double altitude;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrGeospatialPoseFromPoseLocateInfoANDROID
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrSpace space;
+		public long time;
+		public XrPosef pose;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrGeospatialPoseResultANDROID
+	{
+		public XrStructureType type;
+		public void* next;
+		public ulong poseFlags;
+		public XrGeospatialPoseANDROID geospatialPose;
+		public double horizontalAccuracy;
+		public double verticalAccuracy;
+		public double orientationYawAccuracy;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrGeospatialPoseLocateInfoANDROID
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrSpace space;
+		public long time;
+		public XrGeospatialPoseANDROID geospatialPose;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrVPSAvailabilityCheckCompletionANDROID
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrResult futureResult;
+		public XrVPSAvailabilityANDROID availability;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSystemGeospatialAnchorPropertiesANDROID
+	{
+		public XrStructureType type;
+		public void* next;
+		public uint maxSurfaceAnchorCount;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrGeospatialTrackerAnchorTrackingInfoANDROID
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrBool32 shouldTrackPlanes;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrGeospatialAnchorCreateInfoANDROID
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrGeospatialTrackerANDROID geospatialTracker;
+		public XrGeospatialPoseANDROID geospatialPose;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSurfaceAnchorCreateInfoANDROID
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrGeospatialTrackerANDROID geospatialTracker;
+		public XrSurfaceAnchorTypeANDROID surfaceAnchorType;
+		public XrQuaternionf eastUpSouthOrientation;
+		public double latitude;
+		public double longitude;
+		public double altitudeRelativeToSurface;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSurfaceAnchorCreateCompletionANDROID
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrResult futureResult;
+		public XrSpatialEntityIdEXT anchorEntityId;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSystemGlobalDimmingPropertiesANDROID
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrBool32 supportsGlobalDimming;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrEventDataGlobalDimmingLevelChangedANDROID
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrSession session;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrGlobalDimmingFrameEndInfoANDROID
+	{
+		public XrStructureType type;
+		public void* next;
+		public float globalDimmingLevel;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrGoogleCloudAuthInfoBaseHeaderANDROID
+	{
+		public XrStructureType type;
+		public void* next;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrGoogleCloudAuthInfoApiKeyANDROID
+	{
+		public XrStructureType type;
+		public void* next;
+		public byte* apiKey;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrGoogleCloudAuthInfoTokenANDROID
+	{
+		public XrStructureType type;
+		public void* next;
+		public byte* authToken;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrGoogleCloudAuthInfoKeylessANDROID
+	{
+		public XrStructureType type;
+		public void* next;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrGoogleCloudAuthErrorResultANDROID
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrGoogleCloudAuthErrorANDROID error;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSystemLightEstimationPropertiesANDROID
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrBool32 supportsLightEstimation;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrLightEstimatorCreateInfoANDROID
+	{
+		public XrStructureType type;
+		public void* next;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrLightEstimateGetInfoANDROID
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrSpace space;
+		public long time;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrLightEstimateANDROID
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrLightEstimateStateANDROID state;
+		public long lastUpdatedTime;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrDirectionalLightANDROID
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrLightEstimateStateANDROID state;
+		public XrVector3f intensity;
+		public XrVector3f direction;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrAmbientLightANDROID
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrLightEstimateStateANDROID state;
+		public XrVector3f intensity;
+		public XrVector3f colorCorrection;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSphericalHarmonicsANDROID
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrLightEstimateStateANDROID state;
+		public XrSphericalHarmonicsKindANDROID kind;
+		public float coefficients_0;
+		public float coefficients_1;
+		public float coefficients_2;
+		public float coefficients_3;
+		public float coefficients_4;
+		public float coefficients_5;
+		public float coefficients_6;
+		public float coefficients_7;
+		public float coefficients_8;
+		public float coefficients_9;
+		public float coefficients_10;
+		public float coefficients_11;
+		public float coefficients_12;
+		public float coefficients_13;
+		public float coefficients_14;
+		public float coefficients_15;
+		public float coefficients_16;
+		public float coefficients_17;
+		public float coefficients_18;
+		public float coefficients_19;
+		public float coefficients_20;
+		public float coefficients_21;
+		public float coefficients_22;
+		public float coefficients_23;
+		public float coefficients_24;
+		public float coefficients_25;
+		public float coefficients_26;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSystemCubemapLightEstimationPropertiesANDROID
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrBool32 supportsCubemapLightEstimation;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrCubemapLightEstimatorCreateInfoANDROID
+	{
+		public XrStructureType type;
+		public void* next;
+		public uint cubemapResolution;
+		public XrCubemapLightingColorFormatANDROID colorFormat;
+		public XrBool32 reproject;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrCubemapLightingDataANDROID
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrLightEstimateStateANDROID state;
+		public uint imageBufferSize;
+		public byte* imageBufferRight;
+		public byte* imageBufferLeft;
+		public byte* imageBufferTop;
+		public byte* imageBufferBottom;
+		public byte* imageBufferFront;
+		public byte* imageBufferBack;
+		public XrQuaternionf rotation;
+		public long centerExposureTime;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSystemPassthroughCameraStatePropertiesANDROID
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrBool32 supportsPassthroughCameraState;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrPassthroughCameraStateGetInfoANDROID
+	{
+		public XrStructureType type;
+		public void* next;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrPerformanceMetricsStateANDROID
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrBool32 enabled;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrPerformanceMetricsCounterANDROID
+	{
+		public XrStructureType type;
+		public void* next;
+		public ulong counterFlags;
+		public XrPerformanceMetricsCounterUnitANDROID counterUnit;
+		public uint uintValue;
+		public float floatValue;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrRaycastInfoANDROID
+	{
+		public XrStructureType type;
+		public void* next;
+		public uint maxResults;
+		public uint trackerCount;
+		public XrTrackableTrackerANDROID* trackers;
+		public XrVector3f origin;
+		public XrVector3f trajectory;
+		public XrSpace space;
+		public long time;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrRaycastHitResultANDROID
+	{
+		public XrTrackableTypeANDROID type;
+		public XrTrackableANDROID trackable;
+		public XrPosef pose;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrRaycastHitResultsANDROID
+	{
+		public XrStructureType type;
+		public void* next;
+		public uint resultsCapacityInput;
+		public uint resultsCountOutput;
+		public XrRaycastHitResultANDROID* results;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrEventDataRecommendedResolutionChangedANDROID
+	{
+		public XrStructureType type;
+		public void* next;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSystemSceneMeshingPropertiesANDROID
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrBool32 supportsSceneMeshing;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSceneMeshingTrackerCreateInfoANDROID
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrSceneMeshSemanticLabelSetANDROID semanticLabelSet;
+		public XrBool32 enableNormals;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSceneMeshSnapshotCreateInfoANDROID
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrSpace baseSpace;
+		public long time;
+		public XrBoxf boundingBox;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSceneMeshSnapshotCreationResultANDROID
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrSceneMeshSnapshotANDROID snapshot;
+		public XrSceneMeshTrackingStateANDROID trackingState;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSceneSubmeshStateANDROID
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrUuid submeshId;
+		public long lastUpdatedTime;
+		public XrPosef submeshPoseInBaseSpace;
+		public XrExtent3Df bounds;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSceneSubmeshDataANDROID
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrUuid submeshId;
+		public uint vertexCapacityInput;
+		public uint vertexCountOutput;
+		public XrVector3f* vertexPositions;
+		public XrVector3f* vertexNormals;
+		public byte* vertexSemantics;
+		public uint indexCapacityInput;
+		public uint indexCountOutput;
+		public uint* indices;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialAnchorSpaceFromIdCreateInfoANDROID
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrSpatialEntityIdEXT anchorEntityId;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialDiscoveryUniqueEntitiesFilterANDROID
+	{
+		public XrStructureType type;
+		public void* next;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialComponentSubsumedByListANDROID
+	{
+		public XrStructureType type;
+		public void* next;
+		public uint subsumedUniqueIdCount;
+		public XrSpatialEntityIdEXT* subsumedUniqueIds;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialBoundsSpherefANDROID
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrSpace space;
+		public long time;
+		public XrSpheref sphere;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialBoundsBoxfANDROID
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrSpace space;
+		public long time;
+		public XrBoxf box;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialBoundsFrustumfANDROID
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrSpace space;
+		public long time;
+		public XrFrustumf frustum;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialCapabilityConfigurationDepthRaycastANDROID
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrSpatialCapabilityEXT capability;
+		public uint enabledComponentCount;
+		public XrSpatialComponentTypeEXT* enabledComponents;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialRaycastInfoANDROID
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrSpace space;
+		public long time;
+		public XrVector3f origin;
+		public XrVector3f direction;
+		public float maxDistance;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialRaycastResultDataANDROID
+	{
+		public XrPosef hitPose;
+		public float distanceSquared;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialComponentRaycastResultListANDROID
+	{
+		public XrStructureType type;
+		public void* next;
+		public uint raycastResultCount;
+		public XrSpatialRaycastResultDataANDROID* raycastResults;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialRaycastSnapshotCreateInfoANDROID
+	{
+		public XrStructureType type;
+		public void* next;
+		public uint componentTypeCount;
+		public XrSpatialComponentTypeEXT* componentTypes;
+		public XrSpatialRaycastInfoANDROID* raycastInfo;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialAnchorParentANDROID
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrSpatialEntityIdEXT parentId;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialCapabilityConfigurationObjectTrackingANDROID
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrSpatialCapabilityEXT capability;
+		public uint enabledComponentCount;
+		public XrSpatialComponentTypeEXT* enabledComponents;
+		public uint activeSemanticLabelCount;
+		public XrSpatialObjectSemanticLabelANDROID* activeSemanticLabels;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialComponentObjectSemanticLabelListANDROID
+	{
+		public XrStructureType type;
+		public void* next;
+		public uint semanticLabelCount;
+		public XrSpatialObjectSemanticLabelANDROID* semanticLabels;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrTrackableTrackerCreateInfoANDROID
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrTrackableTypeANDROID trackableType;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrTrackableGetInfoANDROID
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrTrackableANDROID trackable;
+		public XrSpace baseSpace;
+		public long time;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrTrackablePlaneANDROID
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrTrackingStateANDROID trackingState;
+		public XrPosef centerPose;
+		public XrExtent2Df extents;
+		public XrPlaneTypeANDROID planeType;
+		public XrPlaneLabelANDROID planeLabel;
+		public XrTrackableANDROID subsumedByPlane;
+		public long lastUpdatedTime;
+		public uint vertexCapacityInput;
+		public uint* vertexCountOutput;
+		public XrVector2f* vertices;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrAnchorSpaceCreateInfoANDROID
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrSpace space;
+		public long time;
+		public XrPosef pose;
+		public XrTrackableANDROID trackable;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSystemTrackablesPropertiesANDROID
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrBool32 supportsAnchor;
+		public uint maxAnchors;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSystemImageTrackingPropertiesANDROID
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrBool32 supportsImageTracking;
+		public XrBool32 supportsPhysicalSizeEstimation;
+		public uint maxTrackedImageCount;
+		public uint maxLoadedImageCount;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrTrackableImageDatabaseEntryANDROID
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrTrackableImageTrackingModeANDROID trackingMode;
+		public float physicalWidth;
+		public uint imageWidth;
+		public uint imageHeight;
+		public XrTrackableImageFormatANDROID format;
+		public uint bufferSize;
+		public byte* buffer;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrTrackableImageDatabaseCreateInfoANDROID
+	{
+		public XrStructureType type;
+		public void* next;
+		public uint entryCount;
+		public XrTrackableImageDatabaseEntryANDROID* entries;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrCreateTrackableImageDatabaseCompletionANDROID
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrResult futureResult;
+		public XrTrackableImageDatabaseANDROID database;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrTrackableImageConfigurationANDROID
+	{
+		public XrStructureType type;
+		public void* next;
+		public uint databaseCount;
+		public XrTrackableImageDatabaseANDROID* databases;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrTrackableImageANDROID
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrTrackingStateANDROID trackingState;
+		public long lastUpdatedTime;
+		public XrTrackableImageDatabaseANDROID database;
+		public uint databaseEntryIndex;
+		public XrPosef centerPose;
+		public XrExtent2Df extents;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrEventDataImageTrackingLostANDROID
+	{
+		public XrStructureType type;
+		public void* next;
+		public long time;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSystemMarkerTrackingPropertiesANDROID
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrBool32 supportsMarkerTracking;
+		public XrBool32 supportsMarkerSizeEstimation;
+		public ushort maxMarkerCount;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrTrackableMarkerConfigurationANDROID
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrTrackableMarkerTrackingModeANDROID trackingMode;
+		public uint databaseCount;
+		public XrTrackableMarkerDatabaseANDROID* databases;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrTrackableMarkerDatabaseANDROID
+	{
+		public XrTrackableMarkerDictionaryANDROID dictionary;
+		public uint entryCount;
+		public XrTrackableMarkerDatabaseEntryANDROID* entries;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrTrackableMarkerDatabaseEntryANDROID
+	{
+		public int id;
+		public float edgeSize;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrTrackableMarkerANDROID
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrTrackingStateANDROID trackingState;
+		public long lastUpdatedTime;
+		public XrTrackableMarkerDictionaryANDROID dictionary;
+		public int markerId;
+		public XrPosef centerPose;
+		public XrExtent2Df extents;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrTrackableObjectANDROID
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrTrackingStateANDROID trackingState;
+		public XrPosef centerPose;
+		public XrExtent3Df extents;
+		public XrObjectLabelANDROID objectLabel;
+		public long lastUpdatedTime;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrTrackableObjectConfigurationANDROID
+	{
+		public XrStructureType type;
+		public void* next;
+		public uint labelCount;
+		public XrObjectLabelANDROID* activeLabels;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSystemQrCodeTrackingPropertiesANDROID
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrBool32 supportsQrCodeTracking;
+		public XrBool32 supportsQrCodeSizeEstimation;
+		public ushort maxQrCodeCount;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrTrackableQrCodeConfigurationANDROID
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrQrCodeTrackingModeANDROID trackingMode;
+		public float qrCodeEdgeSize;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrTrackableQrCodeANDROID
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrTrackingStateANDROID trackingState;
+		public long lastUpdatedTime;
+		public XrPosef centerPose;
+		public XrExtent2Df extents;
+		public uint bufferCapacityInput;
+		public uint bufferCountOutput;
+		public byte* buffer;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrViewportFeatheringConfigViewANDROID
+	{
+		public XrStructureType type;
+		public void* next;
+		public uint insetLeft;
+		public uint insetRight;
+		public uint insetTop;
+		public uint insetBottom;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSystemBodyTrackingPropertiesBD
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrBool32 supportsBodyTracking;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrBodyTrackerCreateInfoBD
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrBodyJointSetBD jointSet;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrBodyJointsLocateInfoBD
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrSpace baseSpace;
+		public long time;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrBodyJointLocationBD
+	{
+		public ulong locationFlags;
+		public XrPosef pose;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrBodyJointLocationsBD
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrBool32 allJointPosesTracked;
+		public uint jointLocationCount;
+		public XrBodyJointLocationBD* jointLocations;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrBodyTrackingPostureDataBD
+	{
+		public XrStructureType type;
+		public void* next;
+		public uint postureCount;
+		public XrBodyTrackingPostureBD* postureData;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrBodyJointVelocityBD
+	{
+		public ulong velocityFlags;
+		public XrVector3f linearVelocity;
+		public XrVector3f angularVelocity;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrBodyJointVelocitiesBD
+	{
+		public XrStructureType type;
+		public void* next;
+		public uint velocityCount;
+		public XrBodyJointVelocityBD* velocities;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrBodyJointAccelerationBD
+	{
+		public ulong accelerationFlags;
+		public XrVector3f linearAcceleration;
+		public XrVector3f angularAcceleration;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrBodyJointAccelerationsBD
+	{
+		public XrStructureType type;
+		public void* next;
+		public uint accelerationCount;
+		public XrBodyJointAccelerationBD* accelerations;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrBodyTrackingStateBD
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrBodyTrackingStatusBD status;
+		public XrBodyTrackingMessageBD message;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrAvailableCamerasEnumerateInfoBD
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrCameraPropertiesBD* properties;
+		public XrCameraCapabilitiesBD* capabilities;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrAvailableCameraBD
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrCameraIdBD cameraId;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrCameraPropertiesGetInfoBD
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrCameraIdBD cameraId;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrCameraPropertyBaseHeaderBD
+	{
+		public XrStructureType type;
+		public void* next;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrCameraPropertiesBD
+	{
+		public XrStructureType type;
+		public void* next;
+		public uint propertyCount;
+		public XrCameraPropertyBaseHeaderBD** properties;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrCameraPropertyFacingBD
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrCameraFacingBD facing;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrCameraPropertyPositionBD
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrCameraPositionBD position;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrCameraPropertyCameraTypeBD
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrCameraTypeBD cameraType;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrCameraSupportedCapabilitiesGetInfoBD
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrCameraIdBD id;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrCameraSupportedCapabilityBaseHeaderBD
+	{
+		public XrStructureType type;
+		public void* next;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrCameraSupportedCapabilitiesBD
+	{
+		public XrStructureType type;
+		public void* next;
+		public uint capabilityCount;
+		public XrCameraSupportedCapabilityBaseHeaderBD** capabilities;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrCameraCapabilityBaseHeaderBD
+	{
+		public XrStructureType type;
+		public void* next;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrCameraCapabilitiesBD
+	{
+		public XrStructureType type;
+		public void* next;
+		public uint capabilityCount;
+		public XrCameraCapabilityBaseHeaderBD** capabilities;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrCameraCapabilityTypesEnumerateInfoBD
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrCameraIdBD cameraId;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrCameraCapabilityTypesBD
+	{
+		public XrStructureType type;
+		public void* next;
+		public uint capabilityTypeCapacityInput;
+		public uint capabilityTypeCountOutput;
+		public XrCameraCapabilityTypeBD* capabilityTypes;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrCameraPropertyTypesEnumerateInfoBD
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrCameraIdBD cameraId;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrCameraPropertyTypesBD
+	{
+		public XrStructureType type;
+		public void* next;
+		public uint propertyTypeCapacityInput;
+		public uint propertyTypeCountOutput;
+		public XrCameraPropertyTypeBD* propertyTypes;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrCameraImageResolutionAndFrameRateBD
+	{
+		public XrExtent2Di resolution;
+		public uint frameRate;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrCameraSupportedCapabilityImageResolutionAndFrameRateBD
+	{
+		public XrStructureType type;
+		public void* next;
+		public uint resolutionAndFrameRateCapacityInput;
+		public uint resolutionAndFrameRateCountOutput;
+		public XrCameraImageResolutionAndFrameRateBD* resolutionAndFrameRates;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrCameraCapabilityImageResolutionAndFrameRateBD
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrExtent2Di resolution;
+		public uint frameRate;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrCameraSupportedCapabilityDataTransferTypeBD
+	{
+		public XrStructureType type;
+		public void* next;
+		public uint transferTypeCapacityInput;
+		public uint transferTypeCountOutput;
+		public XrCameraDataTransferTypeBD* transferTypes;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrCameraCapabilityDataTransferTypeBD
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrCameraDataTransferTypeBD transferType;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrCameraSupportedCapabilityImageFormatBD
+	{
+		public XrStructureType type;
+		public void* next;
+		public uint formatCapacityInput;
+		public uint formatCountOutput;
+		public XrCameraImageFormatBD* formats;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrCameraCapabilityImageFormatBD
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrCameraImageFormatBD format;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrCameraSupportedCapabilityCameraModelBD
+	{
+		public XrStructureType type;
+		public void* next;
+		public uint modelCapacityInput;
+		public uint modelCountOutput;
+		public XrCameraModelBD* models;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrCameraCapabilityCameraModelBD
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrCameraModelBD model;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrCameraDeviceCreateInfoBD
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrCameraIdBD cameraId;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrCreateCameraDeviceCompletionBD
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrResult futureResult;
+		public XrCameraDeviceBD device;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrCameraCaptureSessionCreateInfoBD
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrCameraDeviceBD camera;
+		public uint configCount;
+		public XrCameraCapabilityBaseHeaderBD** configs;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrCreateCameraCaptureSessionCompletionBD
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrResult futureResult;
+		public XrCameraCaptureSessionBD captureSession;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrCameraIntrinsicsBD
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrVector2f focalLength;
+		public XrVector2f principalPoint;
+		public XrVector2f fov;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrCameraExtrinsicsBD
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrPosef pose;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrCameraCaptureBeginInfoBD
+	{
+		public XrStructureType type;
+		public void* next;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrCameraImageAcquireInfoBD
+	{
+		public XrStructureType type;
+		public void* next;
+		public long lastCaptureTime;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrCameraImageBD
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrBool32 available;
+		public long captureTime;
+		public XrCameraImageIdBD imageId;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrCameraImageDataBaseHeaderBD
+	{
+		public XrStructureType type;
+		public void* next;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrCameraImageDataRawBufferBD
+	{
+		public XrStructureType type;
+		public void* next;
+		public uint width;
+		public uint height;
+		public uint stride;
+		public uint bytesPerPixel;
+		public uint pixelStride;
+		public uint bufferSize;
+		public byte* buffer;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSystemDynamicObjectKeyboardPropertiesBD
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrBool32 supportsDynamicObjectKeyboard;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSystemDynamicObjectMousePropertiesBD
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrBool32 supportsDynamicObjectMouse;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSystemDynamicObjectTrackingPropertiesBD
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrBool32 supportsDynamicObjectTracking;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSenseDataProviderCreateInfoDynamicObjectBD
+	{
+		public XrStructureType type;
+		public void* next;
+		public uint trackingTypeCount;
+		public XrDynamicObjectTypeBD* trackingTypes;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialEntityComponentDataDynamicObjectBD
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrDynamicObjectDataBD data;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrDynamicObjectDataBD
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrDynamicObjectTypeBD objectType;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSenseDataFilterDynamicObjectTypeBD
+	{
+		public XrStructureType type;
+		public void* next;
+		public uint typeCount;
+		public XrDynamicObjectTypeBD* types;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSystemFacialSimulationPropertiesBD
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrBool32 supportsFaceTracking;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrFaceTrackerCreateInfoBD
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrFacialSimulationModeBD mode;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrFacialSimulationDataGetInfoBD
+	{
+		public XrStructureType type;
+		public void* next;
+		public long time;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrFacialSimulationDataBD
+	{
+		public XrStructureType type;
+		public void* next;
+		public uint faceExpressionWeightCount;
+		public float* faceExpressionWeights;
+		public XrBool32 isUpperFaceDataValid;
+		public XrBool32 isLowerFaceDataValid;
+		public long time;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrLipExpressionDataBD
+	{
+		public XrStructureType type;
+		public void* next;
+		public uint lipsyncExpressionWeightCount;
+		public float* lipsyncExpressionWeights;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrFuturePollResultProgressBD
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrBool32 isSupported;
+		public uint progressPercentage;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrPlatformIdentityRequestInfoBD
+	{
+		public XrStructureType type;
+		public void* next;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrPlatformAuthorizationRequestInfoBD
+	{
+		public XrStructureType type;
+		public void* next;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrPlatformAuthorizationRequestCompletionBD
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrResult futureResult;
+		public XrPlatformAuthorizationStateBD state;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrEventDataPlatformAuthorizationStateBD
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrPlatformIdentityBD identity;
+		public XrPlatformAuthorizationStateBD state;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrEventDataPlatformIdentityInvalidatedBD
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrPlatformIdentityBD identity;
+		public XrPlatformIdentityInvalidationReasonBD reason;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSystemSpatialAnchorPropertiesBD
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrBool32 supportsSpatialAnchor;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialAnchorCreateInfoBD
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrSpace space;
+		public XrPosef pose;
+		public long time;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialAnchorCreateCompletionBD
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrResult futureResult;
+		public XrUuid uuid;
+		public XrAnchorBD anchor;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialAnchorPersistInfoBD
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrPersistenceLocationBD location;
+		public XrAnchorBD anchor;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialAnchorUnpersistInfoBD
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrPersistenceLocationBD location;
+		public XrAnchorBD anchor;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSystemSpatialAnchorSharingPropertiesBD
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrBool32 supportsSpatialAnchorSharing;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialAnchorShareInfoBD
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrAnchorBD anchor;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSharedSpatialAnchorDownloadInfoBD
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrUuid uuid;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialAudioRendererCreateInfoBD
+	{
+		public XrStructureType type;
+		public void* next;
+		public uint framesPerBuffer;
+		public XrAudioSampleRateBD sampleRate;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrAudioBufferBD
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrAudioBufferChannelLayoutBD channelLayout;
+		public uint bufferChannels;
+		public uint bufferLength;
+		public float* buffer;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSoundObjectDirectivityCardioidBD
+	{
+		public XrStructureType type;
+		public void* next;
+		public float alpha;
+		public float order;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSoundObjectShapeSphereBD
+	{
+		public XrStructureType type;
+		public void* next;
+		public float radius;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSoundObjectDistanceAttenuationBD
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrSoundObjectDistanceAttenuationTypeBD distanceAttenuationType;
+		public float minAttenuationRange;
+		public float maxAttenuationRange;
+		public float referenceDistance;
+		public float rolloffFactor;
+		public XrSoundObjectDistanceAttenuationCurveBD* customDistanceAttenuationCurve;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrAttenuationCurvePointBD
+	{
+		public float distance;
+		public float gain;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSoundObjectDistanceAttenuationCurveBD
+	{
+		public XrStructureType type;
+		public void* next;
+		public uint curvePointCount;
+		public XrAttenuationCurvePointBD* curvePoints;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSoundObjectConfigBD
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrBool32 enabled;
+		public XrPosef pose;
+		public XrSpace baseSpace;
+		public float mainVolume;
+		public float reflectionGain;
+		public XrBool32 enableDoppler;
+		public XrSoundObjectDistanceAttenuationBD* directSoundAttenuation;
+		public XrSoundObjectDistanceAttenuationBD* indirectSoundAttenuation;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSoundFieldConfigBD
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrBool32 enabled;
+		public XrQuaternionf orientation;
+		public XrSpace baseSpace;
+		public float mainVolume;
+		public float lfeGain;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSoundFieldChannelDefinitionSurroundBD
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrSoundFieldChannelMaskSurroundBD channelMask;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSoundFieldChannelDefinitionAmbixBD
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrSoundFieldChannelMaskAmbixBD channelMask;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSoundFieldChannelDefinitionFumaBD
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrSoundFieldChannelMaskFumaBD channelMask;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSoundTriangleMeshBD
+	{
+		public XrStructureType type;
+		public void* next;
+		public uint vertexCount;
+		public XrVector3f* vertices;
+		public uint indexCount;
+		public uint* indices;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSoundObstacleConfigBD
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrBool32 enabled;
+		public XrPosef pose;
+		public XrSpace baseSpace;
+		public uint materialCount;
+		public XrSoundObstacleMaterialBD* materials;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSoundObstacleMaterialConfigBD
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrSoundObstacleMaterialTypeBD materialType;
+		public uint bandCount;
+		public float* bandFrequencies;
+		public float* bandAbsorptions;
+		public float* bandScatterings;
+		public float* bandTransmissions;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSystemLightEstimationPropertiesBD
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrBool32 supportsLightEstimation;
+		public XrBool32 supportsEnvironmentTexture;
+		public XrBool32 supportsSphericalHarmonics;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSenseDataProviderCreateInfoLightEstimationBD
+	{
+		public XrStructureType type;
+		public void* next;
+		public ulong createFlags;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrEnvironmentTextureCreateConfigInfoBD
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrEnvironmentTexturePixelFormatBD pixelFormat;
+		public XrEnvironmentTextureResolutionBD resolution;
+		public XrEnvironmentTextureTransferTypeBD transferType;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrLightEstimationDataEnvironmentTextureRawBD
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrEnvironmentTexturePixelFormatBD pixelFormat;
+		public uint cubemapFaceBufferSize;
+		public byte* rightCubemapFaceBuffer;
+		public byte* leftCubemapFaceBuffer;
+		public byte* topCubemapFaceBuffer;
+		public byte* bottomCubemapFaceBuffer;
+		public byte* frontCubemapFaceBuffer;
+		public byte* backCubemapFaceBuffer;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrLightEstimationDataSphericalHarmonicsBD
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrSphericalHarmonicsKindBD kind;
+		public uint coefficientCapacityInput;
+		public uint coefficientCountOutput;
+		public float* coefficients;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialEntityComponentDataLightEstimationBD
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrBool32 isValid;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSystemSpatialMeshPropertiesBD
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrBool32 supportsSpatialMesh;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSenseDataProviderCreateInfoSpatialMeshBD
+	{
+		public XrStructureType type;
+		public void* next;
+		public ulong configFlags;
+		public XrSpatialMeshLodBD lod;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSystemSpatialPlanePropertiesBD
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrBool32 supportsSpatialPlane;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialEntityComponentDataPlaneOrientationBD
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrPlaneOrientationBD orientation;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSenseDataFilterPlaneOrientationBD
+	{
+		public XrStructureType type;
+		public void* next;
+		public uint orientationCount;
+		public XrPlaneOrientationBD* orientations;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSystemSpatialScenePropertiesBD
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrBool32 supportsSpatialScene;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSceneCaptureInfoBD
+	{
+		public XrStructureType type;
+		public void* next;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSystemSpatialSensingPropertiesBD
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrBool32 supportsSpatialSensing;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialEntityComponentGetInfoBD
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrSpatialEntityIdBD entityId;
+		public XrSpatialEntityComponentTypeBD componentType;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialEntityComponentDataBaseHeaderBD
+	{
+		public XrStructureType type;
+		public void* next;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialEntityLocationGetInfoBD
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrSpace baseSpace;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialEntityComponentDataLocationBD
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrSpaceLocation location;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialEntityComponentDataSemanticBD
+	{
+		public XrStructureType type;
+		public void* next;
+		public uint labelCapacityInput;
+		public uint labelCountOutput;
+		public XrSemanticLabelBD* labels;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialEntityComponentDataBoundingBox2DBD
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrRect2Df boundingBox2D;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialEntityComponentDataPolygonBD
+	{
+		public XrStructureType type;
+		public void* next;
+		public uint vertexCapacityInput;
+		public uint vertexCountOutput;
+		public XrVector2f* vertices;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialEntityComponentDataBoundingBox3DBD
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrBoxf boundingBox3D;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialEntityComponentDataTriangleMeshBD
+	{
+		public XrStructureType type;
+		public void* next;
+		public uint vertexCapacityInput;
+		public uint vertexCountOutput;
+		public XrVector3f* vertices;
+		public uint indexCapacityInput;
+		public uint indexCountOutput;
+		public ushort* indices;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialEntityComponentDataSphereBD
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrSpheref sphere;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSenseDataProviderCreateInfoBD
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrSenseDataProviderTypeBD providerType;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSenseDataProviderStartInfoBD
+	{
+		public XrStructureType type;
+		public void* next;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrEventDataSenseDataProviderStateChangedBD
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrSenseDataProviderBD provider;
+		public XrSenseDataProviderStateBD newState;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrEventDataSenseDataUpdatedBD
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrSenseDataProviderBD provider;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSenseDataQueryInfoBD
+	{
+		public XrStructureType type;
+		public void* next;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSenseDataFilterUuidBD
+	{
+		public XrStructureType type;
+		public void* next;
+		public uint uuidCount;
+		public XrUuid* uuids;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSenseDataFilterSemanticBD
+	{
+		public XrStructureType type;
+		public void* next;
+		public uint labelCount;
+		public XrSemanticLabelBD* labels;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSenseDataQueryCompletionBD
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrResult futureResult;
+		public XrSenseDataSnapshotBD snapshot;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrQueriedSenseDataGetInfoBD
+	{
+		public XrStructureType type;
+		public void* next;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrQueriedSenseDataBD
+	{
+		public XrStructureType type;
+		public void* next;
+		public uint stateCapacityInput;
+		public uint stateCountOutput;
+		public XrSpatialEntityStateBD* states;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialEntityStateBD
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrSpatialEntityIdBD entityId;
+		public long lastUpdateTime;
+		public XrUuid uuid;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialEntityAnchorCreateInfoBD
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrSenseDataSnapshotBD snapshot;
+		public XrSpatialEntityIdBD entityId;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrAnchorSpaceCreateInfoBD
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrAnchorBD anchor;
+		public XrPosef poseInAnchorSpace;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrViewConfigurationViewFovEPIC
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrFovf recommendedFov;
+		public XrFovf maxMutableFov;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrActiveActionSetPrioritiesEXT
+	{
+		public XrStructureType type;
+		public void* next;
+		public uint actionSetPriorityCount;
+		public XrActiveActionSetPriorityEXT* actionSetPriorities;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrActiveActionSetPriorityEXT
+	{
+		public XrActionSet actionSet;
+		public uint priorityOverride;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrAppConsumedSwapchainCreateInfoEXT
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrAppConsumedSwapchainKindEXT kind;
+		public ulong usageFlags;
+		public long format;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrAppConsumedSwapchainPropertiesEXT
+	{
+		public XrStructureType type;
+		public void* next;
+		public ulong usageFlags;
+		public long format;
+		public uint sampleCount;
+		public uint width;
+		public uint height;
+		public uint faceCount;
+		public uint arraySize;
+		public uint mipCount;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrAppConsumedSwapchainImageAcquireInfoEXT
+	{
+		public XrStructureType type;
+		public void* next;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrAppConsumedSwapchainImageStateEXT
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrBool32 ready;
+		public XrBool32 unchanged;
+		public uint imageIndex;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrAppConsumedSwapchainImageReleaseInfoEXT
+	{
+		public XrStructureType type;
+		public void* next;
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
@@ -4997,162 +7068,6 @@ namespace Evergine.Bindings.OpenXR
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrVisibilityMaskKHR
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint vertexCapacityInput;
-		public uint vertexCountOutput;
-		public XrVector2f* vertices;
-		public uint indexCapacityInput;
-		public uint indexCountOutput;
-		public uint* indices;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrGraphicsRequirementsOpenGLKHR
-	{
-		public XrStructureType type;
-		public void* next;
-		public ulong minApiVersionSupported;
-		public ulong maxApiVersionSupported;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrGraphicsRequirementsOpenGLESKHR
-	{
-		public XrStructureType type;
-		public void* next;
-		public ulong minApiVersionSupported;
-		public ulong maxApiVersionSupported;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrGraphicsRequirementsVulkanKHR
-	{
-		public XrStructureType type;
-		public void* next;
-		public ulong minApiVersionSupported;
-		public ulong maxApiVersionSupported;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrGraphicsRequirementsD3D11KHR
-	{
-		public XrStructureType type;
-		public void* next;
-		public IntPtr adapterLuid;
-		public uint minFeatureLevel;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrGraphicsRequirementsD3D12KHR
-	{
-		public XrStructureType type;
-		public void* next;
-		public IntPtr adapterLuid;
-		public uint minFeatureLevel;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrGraphicsRequirementsMetalKHR
-	{
-		public XrStructureType type;
-		public void* next;
-		public void* metalDevice;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrVulkanInstanceCreateInfoKHR
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrSystemId systemId;
-		public ulong createFlags;
-		public IntPtr pfnGetInstanceProcAddr;
-		public IntPtr vulkanCreateInfo;
-		public IntPtr vulkanAllocator;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrVulkanDeviceCreateInfoKHR
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrSystemId systemId;
-		public ulong createFlags;
-		public IntPtr pfnGetInstanceProcAddr;
-		public IntPtr vulkanPhysicalDevice;
-		public IntPtr vulkanCreateInfo;
-		public IntPtr vulkanAllocator;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrVulkanGraphicsDeviceGetInfoKHR
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrSystemId systemId;
-		public IntPtr vulkanInstance;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrVulkanSwapchainCreateInfoMETA
-	{
-		public XrStructureType type;
-		public void* next;
-		public VkImageCreateFlags additionalCreateFlags;
-		public VkImageUsageFlags additionalUsageFlags;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSessionCreateInfoOverlayEXTX
-	{
-		public XrStructureType type;
-		public void* next;
-		public ulong createFlags;
-		public uint sessionLayersPlacement;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrEventDataMainSessionVisibilityChangedEXTX
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrBool32 visible;
-		public ulong flags;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrEventDataDisplayRefreshRateChangedFB
-	{
-		public XrStructureType type;
-		public void* next;
-		public float fromDisplayRefreshRate;
-		public float toDisplayRefreshRate;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrViewConfigurationDepthRangeEXT
-	{
-		public XrStructureType type;
-		public void* next;
-		public float recommendedNearZ;
-		public float minNearZ;
-		public float recommendedFarZ;
-		public float maxFarZ;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrViewConfigurationViewFovEPIC
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrFovf recommendedFov;
-		public XrFovf maxMutableFov;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
 	public unsafe partial struct XrInteractionProfileDpadBindingEXT
 	{
 		public XrStructureType type;
@@ -5169,29 +7084,7 @@ namespace Evergine.Bindings.OpenXR
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrInteractionProfileAnalogThresholdVALVE
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrAction action;
-		public XrPath binding;
-		public float onThreshold;
-		public float offThreshold;
-		public XrHapticBaseHeader* onHaptic;
-		public XrHapticBaseHeader* offHaptic;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrBindingModificationsKHR
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint bindingModificationCount;
-		public XrBindingModificationBaseHeaderKHR** bindingModifications;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrBindingModificationBaseHeaderKHR
+	public unsafe partial struct XrSwapchainFormatsEnumerateInfoEXT
 	{
 		public XrStructureType type;
 		public void* next;
@@ -5240,88 +7133,51 @@ namespace Evergine.Bindings.OpenXR
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialAnchorCreateInfoMSFT
+	public unsafe partial struct XrFutureCompletionBaseHeaderEXT
 	{
 		public XrStructureType type;
 		public void* next;
-		public XrSpace space;
-		public XrPosef pose;
-		public long time;
+		public XrResult futureResult;
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialAnchorSpaceCreateInfoMSFT
+	public unsafe partial struct XrFutureCompletionEXT
 	{
 		public XrStructureType type;
 		public void* next;
-		public XrSpatialAnchorMSFT anchor;
-		public XrPosef poseInAnchorSpace;
+		public XrResult futureResult;
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrCompositionLayerImageLayoutFB
+	public unsafe partial struct XrFutureCancelInfoEXT
 	{
 		public XrStructureType type;
 		public void* next;
-		public ulong flags;
+		public ulong future;
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrCompositionLayerAlphaBlendFB
+	public unsafe partial struct XrFuturePollInfoEXT
 	{
 		public XrStructureType type;
 		public void* next;
-		public XrBlendFactorFB srcFactorColor;
-		public XrBlendFactorFB dstFactorColor;
-		public XrBlendFactorFB srcFactorAlpha;
-		public XrBlendFactorFB dstFactorAlpha;
+		public ulong future;
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrGraphicsBindingEGLMNDX
+	public unsafe partial struct XrFuturePollResultEXT
 	{
 		public XrStructureType type;
 		public void* next;
-		public IntPtr getProcAddress;
-		public IntPtr display;
-		public IntPtr config;
-		public IntPtr context;
+		public XrFutureStateEXT state;
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialGraphNodeSpaceCreateInfoMSFT
+	public unsafe partial struct XrHandJointsMotionRangeInfoEXT
 	{
 		public XrStructureType type;
 		public void* next;
-		public XrSpatialGraphNodeTypeMSFT nodeType;
-		public fixed byte nodeId[(int)OpenXRNative.XR_GUID_SIZE_MSFT];
-		public XrPosef pose;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialGraphStaticNodeBindingCreateInfoMSFT
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrSpace space;
-		public XrPosef poseInSpace;
-		public long time;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialGraphNodeBindingPropertiesGetInfoMSFT
-	{
-		public XrStructureType type;
-		public void* next;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialGraphNodeBindingPropertiesMSFT
-	{
-		public XrStructureType type;
-		public void* next;
-		public fixed byte nodeId[(int)OpenXRNative.XR_GUID_SIZE_MSFT];
-		public XrPosef poseInNodeSpace;
+		public XrHandJointsMotionRangeEXT handJointsMotionRange;
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
@@ -5383,6 +7239,1420 @@ namespace Evergine.Bindings.OpenXR
 		public void* next;
 		public uint jointCount;
 		public XrHandJointVelocityEXT* jointVelocities;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrHandTrackingDataSourceInfoEXT
+	{
+		public XrStructureType type;
+		public void* next;
+		public uint requestedDataSourceCount;
+		public XrHandTrackingDataSourceEXT* requestedDataSources;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrHandTrackingDataSourceStateEXT
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrBool32 isActive;
+		public XrHandTrackingDataSourceEXT dataSource;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrHapticParametricPropertiesEXT
+	{
+		public XrStructureType type;
+		public void* next;
+		public long idealFrameSubmissionRate;
+		public long minimumFirstFrameDuration;
+		public float minFrequencyHz;
+		public float maxFrequencyHz;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrHapticParametricPointEXT
+	{
+		public long time;
+		public float value;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrHapticParametricTransientEXT
+	{
+		public long time;
+		public float amplitude;
+		public float frequency;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrHapticParametricVibrationEXT
+	{
+		public XrStructureType type;
+		public void* next;
+		public uint amplitudePointCount;
+		public XrHapticParametricPointEXT* amplitudePoints;
+		public uint frequencyPointCount;
+		public XrHapticParametricPointEXT* frequencyPoints;
+		public uint transientCount;
+		public XrHapticParametricTransientEXT* transients;
+		public float minFrequencyHz;
+		public float maxFrequencyHz;
+		public XrHapticParametricStreamFrameTypeEXT streamFrameType;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSystemHapticParametricPropertiesEXT
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrBool32 supportsParametricHaptics;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrBatteryStateDisplayEXT
+	{
+		public XrStructureType type;
+		public void* next;
+		public ulong stateFlags;
+		public float batteryLevel;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrInteractionRenderModelIdsEnumerateInfoEXT
+	{
+		public XrStructureType type;
+		public void* next;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrInteractionRenderModelSubactionPathInfoEXT
+	{
+		public XrStructureType type;
+		public void* next;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrInteractionRenderModelTopLevelUserPathGetInfoEXT
+	{
+		public XrStructureType type;
+		public void* next;
+		public uint topLevelUserPathCount;
+		public XrPath* topLevelUserPaths;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrEventDataInteractionRenderModelsChangedEXT
+	{
+		public XrStructureType type;
+		public void* next;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrLoaderInitInfoPropertiesEXT
+	{
+		public XrStructureType type;
+		public void* next;
+		public uint propertyValueCount;
+		public XrLoaderInitPropertyValueEXT* propertyValues;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrLoaderInitPropertyValueEXT
+	{
+		public byte* name;
+		public byte* value;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrEventDataPerfSettingsEXT
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrPerfSettingsDomainEXT domain;
+		public XrPerfSettingsSubDomainEXT subDomain;
+		public XrPerfSettingsNotificationLevelEXT fromLevel;
+		public XrPerfSettingsNotificationLevelEXT toLevel;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSystemPlaneDetectionPropertiesEXT
+	{
+		public XrStructureType type;
+		public void* next;
+		public ulong supportedFeatures;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrPlaneDetectorCreateInfoEXT
+	{
+		public XrStructureType type;
+		public void* next;
+		public ulong flags;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrPlaneDetectorBeginInfoEXT
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrSpace baseSpace;
+		public long time;
+		public uint orientationCount;
+		public XrPlaneDetectorOrientationEXT* orientations;
+		public uint semanticTypeCount;
+		public XrPlaneDetectorSemanticTypeEXT* semanticTypes;
+		public uint maxPlanes;
+		public float minArea;
+		public XrPosef boundingBoxPose;
+		public XrExtent3Df boundingBoxExtent;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrPlaneDetectorGetInfoEXT
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrSpace baseSpace;
+		public long time;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrPlaneDetectorLocationsEXT
+	{
+		public XrStructureType type;
+		public void* next;
+		public uint planeLocationCapacityInput;
+		public uint planeLocationCountOutput;
+		public XrPlaneDetectorLocationEXT* planeLocations;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrPlaneDetectorLocationEXT
+	{
+		public XrStructureType type;
+		public void* next;
+		public ulong planeId;
+		public ulong locationFlags;
+		public XrPosef pose;
+		public XrExtent2Df extents;
+		public XrPlaneDetectorOrientationEXT orientation;
+		public XrPlaneDetectorSemanticTypeEXT semanticType;
+		public uint polygonBufferCount;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrPlaneDetectorPolygonBufferEXT
+	{
+		public XrStructureType type;
+		public void* next;
+		public uint vertexCapacityInput;
+		public uint vertexCountOutput;
+		public XrVector2f* vertices;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrRenderModelCreateInfoEXT
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrRenderModelIdEXT renderModelId;
+		public uint gltfExtensionCount;
+		public byte** gltfExtensions;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrRenderModelPropertiesGetInfoEXT
+	{
+		public XrStructureType type;
+		public void* next;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrRenderModelPropertiesEXT
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrUuid cacheId;
+		public uint animatableNodeCount;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrRenderModelSpaceCreateInfoEXT
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrRenderModelEXT renderModel;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrRenderModelAssetCreateInfoEXT
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrUuid cacheId;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrRenderModelAssetDataGetInfoEXT
+	{
+		public XrStructureType type;
+		public void* next;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrRenderModelAssetDataEXT
+	{
+		public XrStructureType type;
+		public void* next;
+		public uint bufferCapacityInput;
+		public uint bufferCountOutput;
+		public byte* buffer;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrRenderModelAssetPropertiesGetInfoEXT
+	{
+		public XrStructureType type;
+		public void* next;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrRenderModelAssetNodePropertiesEXT
+	{
+		public fixed byte uniqueName[(int)OpenXRNative.XR_MAX_RENDER_MODEL_ASSET_NODE_NAME_SIZE_EXT];
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrRenderModelAssetPropertiesEXT
+	{
+		public XrStructureType type;
+		public void* next;
+		public uint nodePropertyCount;
+		public XrRenderModelAssetNodePropertiesEXT* nodeProperties;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrRenderModelStateGetInfoEXT
+	{
+		public XrStructureType type;
+		public void* next;
+		public long displayTime;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrRenderModelNodeStateEXT
+	{
+		public XrPosef nodePose;
+		public XrBool32 isVisible;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrRenderModelStateEXT
+	{
+		public XrStructureType type;
+		public void* next;
+		public uint nodeStateCount;
+		public XrRenderModelNodeStateEXT* nodeStates;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialCapabilityConfigurationAnchorEXT
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrSpatialCapabilityEXT capability;
+		public uint enabledComponentCount;
+		public XrSpatialComponentTypeEXT* enabledComponents;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialComponentAnchorListEXT
+	{
+		public XrStructureType type;
+		public void* next;
+		public uint locationCount;
+		public XrPosef* locations;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialAnchorCreateInfoEXT
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrSpace baseSpace;
+		public long time;
+		public XrPosef pose;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialContainerCreateInfoEXT
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrSpatialContainerGraphicsPresentationEXT graphicsPresentation;
+		public XrExtent3Df suggestedBounds;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialContainerSpaceCreateInfoEXT
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrSpatialContainerEXT spatialContainer;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrEventDataSpatialContainerClosedEXT
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrSpatialContainerEXT spatialContainer;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSystemSpatialContainerPropertiesEXT
+	{
+		public XrStructureType type;
+		public void* next;
+		public uint maxSpatialContainerCount;
+		public XrBool32 supportsBounded;
+		public XrBool32 supportsImmersive;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialContainerBoundsEXT
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrExtent3Df bounds;
+		public XrBool32 infiniteBounds;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrEventDataSpatialContainerBoundsChangedEXT
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrSpatialContainerEXT spatialContainer;
+		public XrExtent3Df bounds;
+		public XrBool32 infiniteBounds;
+		public XrSpatialContainerBoundsModeEXT boundsMode;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialContainerBoundsGetInfoEXT
+	{
+		public XrStructureType type;
+		public void* next;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialContainerStateGetInfoEXT
+	{
+		public XrStructureType type;
+		public void* next;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialContainerVisibleRequestInfoEXT
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrBool32 visible;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrEventDataSpatialContainerVisibleChangedEXT
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrSpatialContainerEXT spatialContainer;
+		public XrBool32 visible;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrEventDataSpatialContainerVisibleRequestDeniedEXT
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrSpatialContainerEXT spatialContainer;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrEventDataSpatialContainerInteractableChangedEXT
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrSpatialContainerEXT spatialContainer;
+		public XrBool32 interactable;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialContainerBoundsModeRequestInfoEXT
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrSpatialContainerBoundsModeEXT boundsMode;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrEventDataSpatialContainerBoundsModeRequestDeniedEXT
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrSpatialContainerEXT spatialContainer;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialContainerStateEXT
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrBool32 visible;
+		public XrBool32 interactable;
+		public XrSpatialContainerBoundsModeEXT boundsMode;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSessionCreateInfoSpatialContainersEXT
+	{
+		public XrStructureType type;
+		public void* next;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialContainerBeginInfoEXT
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrSpatialContainerEXT spatialContainer;
+		public XrViewConfigurationType primaryViewConfigurationType;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialContainerEndInfoEXT
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrSpatialContainerEXT spatialContainer;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialContainerViewLocateInfoEXT
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrViewConfigurationType viewConfigurationType;
+		public XrSpace space;
+		public XrSpatialContainerEXT spatialContainer;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialContainerViewsLocateInfoEXT
+	{
+		public XrStructureType type;
+		public void* next;
+		public long displayTime;
+		public uint viewLocateInfoCount;
+		public XrSpatialContainerViewLocateInfoEXT* viewLocateInfos;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialContainerViewStateEXT
+	{
+		public XrStructureType type;
+		public void* next;
+		public ulong viewStateFlags;
+		public XrViewConfigurationType viewConfigurationType;
+		public XrBool32 shouldSubmitLayers;
+		public XrExtent2Di recommendedImageExtent;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialContainerLayerEXT
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrSpatialContainerEXT spatialContainer;
+		public XrBool32 retainPreviousSubmission;
+		public uint layerCount;
+		public XrCompositionLayerBaseHeader** layers;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialContainerLayerFrameEndInfoEXT
+	{
+		public XrStructureType type;
+		public void* next;
+		public uint containerLayerCount;
+		public XrSpatialContainerLayerEXT* containerLayers;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialContainerCompositionLayerViewConfigurationEXT
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrViewConfigurationType viewConfigurationType;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialContainerLayerVolumeClippingEXT
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrSpatialContainerVolumeClippingEXT volumeClipping;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialCapabilityComponentTypesEXT
+	{
+		public XrStructureType type;
+		public void* next;
+		public uint componentTypeCapacityInput;
+		public uint componentTypeCountOutput;
+		public XrSpatialComponentTypeEXT* componentTypes;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialCapabilityConfigurationBaseHeaderEXT
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrSpatialCapabilityEXT capability;
+		public uint enabledComponentCount;
+		public XrSpatialComponentTypeEXT* enabledComponents;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialContextCreateInfoEXT
+	{
+		public XrStructureType type;
+		public void* next;
+		public uint capabilityConfigCount;
+		public XrSpatialCapabilityConfigurationBaseHeaderEXT** capabilityConfigs;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrCreateSpatialContextCompletionEXT
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrResult futureResult;
+		public XrSpatialContextEXT spatialContext;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialDiscoverySnapshotCreateInfoEXT
+	{
+		public XrStructureType type;
+		public void* next;
+		public uint componentTypeCount;
+		public XrSpatialComponentTypeEXT* componentTypes;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrCreateSpatialDiscoverySnapshotCompletionInfoEXT
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrSpace baseSpace;
+		public long time;
+		public ulong future;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrCreateSpatialDiscoverySnapshotCompletionEXT
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrResult futureResult;
+		public XrSpatialSnapshotEXT snapshot;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialComponentDataQueryConditionEXT
+	{
+		public XrStructureType type;
+		public void* next;
+		public uint componentTypeCount;
+		public XrSpatialComponentTypeEXT* componentTypes;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialComponentDataQueryResultEXT
+	{
+		public XrStructureType type;
+		public void* next;
+		public uint entityIdCapacityInput;
+		public uint entityIdCountOutput;
+		public XrSpatialEntityIdEXT* entityIds;
+		public uint entityStateCapacityInput;
+		public uint entityStateCountOutput;
+		public XrSpatialEntityTrackingStateEXT* entityStates;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialBufferEXT
+	{
+		public XrSpatialBufferIdEXT bufferId;
+		public XrSpatialBufferTypeEXT bufferType;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialBufferGetInfoEXT
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrSpatialBufferIdEXT bufferId;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialBounded2DDataEXT
+	{
+		public XrPosef center;
+		public XrExtent2Df extents;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialComponentBounded2DListEXT
+	{
+		public XrStructureType type;
+		public void* next;
+		public uint boundCount;
+		public XrSpatialBounded2DDataEXT* bounds;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialComponentBounded3DListEXT
+	{
+		public XrStructureType type;
+		public void* next;
+		public uint boundCount;
+		public XrBoxf* bounds;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialComponentParentListEXT
+	{
+		public XrStructureType type;
+		public void* next;
+		public uint parentCount;
+		public XrSpatialEntityIdEXT* parents;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialMeshDataEXT
+	{
+		public XrPosef origin;
+		public XrSpatialBufferEXT vertexBuffer;
+		public XrSpatialBufferEXT indexBuffer;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialComponentMesh3DListEXT
+	{
+		public XrStructureType type;
+		public void* next;
+		public uint meshCount;
+		public XrSpatialMeshDataEXT* meshes;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialEntityFromIdCreateInfoEXT
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrSpatialEntityIdEXT entityId;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialUpdateSnapshotCreateInfoEXT
+	{
+		public XrStructureType type;
+		public void* next;
+		public uint entityCount;
+		public XrSpatialEntityEXT* entities;
+		public uint componentTypeCount;
+		public XrSpatialComponentTypeEXT* componentTypes;
+		public XrSpace baseSpace;
+		public long time;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrEventDataSpatialDiscoveryRecommendedEXT
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrSpatialContextEXT spatialContext;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialFilterTrackingStateEXT
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrSpatialEntityTrackingStateEXT trackingState;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialFilterArchetypeEXT
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrSpatialArchetypeIdEXT archetype;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialReferenceImagePlaneEXT
+	{
+		public uint bufferSize;
+		public byte* buffer;
+		public uint rowStride;
+		public uint pixelStride;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialReferenceImageEXT
+	{
+		public XrStructureType type;
+		public void* next;
+		public uint width;
+		public uint height;
+		public XrSpatialReferenceImageFormatEXT format;
+		public uint planeCount;
+		public XrSpatialReferenceImagePlaneEXT* planes;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialImageStaticOptimizationEXT
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrBool32 optimizeForStaticImage;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialImageSizeEXT
+	{
+		public XrStructureType type;
+		public void* next;
+		public float physicalWidth;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialCapabilityConfigurationImageTrackingEXT
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrSpatialCapabilityEXT capability;
+		public uint enabledComponentCount;
+		public XrSpatialComponentTypeEXT* enabledComponents;
+		public uint imageTrackingDatabaseCount;
+		public XrSpatialImageTrackingDatabaseEXT* imageTrackingDatabases;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialImageTrackingDatabaseCreateInfoEXT
+	{
+		public XrStructureType type;
+		public void* next;
+		public uint spatialReferenceImageCount;
+		public XrSpatialReferenceImageEXT* spatialReferenceImages;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialImage2DDataEXT
+	{
+		public XrSpatialImageTrackingDatabaseEXT imageTrackingDatabase;
+		public uint referenceImageIndex;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialComponentImage2DListEXT
+	{
+		public XrStructureType type;
+		public void* next;
+		public uint imageCount;
+		public XrSpatialImage2DDataEXT* images;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrCreateSpatialImageTrackingDatabaseCompletionEXT
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrResult futureResult;
+		public XrSpatialImageTrackingDatabaseEXT database;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialCapabilityConfigurationArucoMarkerEXT
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrSpatialCapabilityEXT capability;
+		public uint enabledComponentCount;
+		public XrSpatialComponentTypeEXT* enabledComponents;
+		public XrSpatialMarkerArucoDictEXT arUcoDict;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialCapabilityConfigurationAprilTagEXT
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrSpatialCapabilityEXT capability;
+		public uint enabledComponentCount;
+		public XrSpatialComponentTypeEXT* enabledComponents;
+		public XrSpatialMarkerAprilTagDictEXT aprilDict;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialCapabilityConfigurationQrCodeEXT
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrSpatialCapabilityEXT capability;
+		public uint enabledComponentCount;
+		public XrSpatialComponentTypeEXT* enabledComponents;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialCapabilityConfigurationMicroQrCodeEXT
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrSpatialCapabilityEXT capability;
+		public uint enabledComponentCount;
+		public XrSpatialComponentTypeEXT* enabledComponents;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialMarkerSizeEXT
+	{
+		public XrStructureType type;
+		public void* next;
+		public float markerSideLength;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialMarkerStaticOptimizationEXT
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrBool32 optimizeForStaticMarker;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialMarkerDataEXT
+	{
+		public XrSpatialCapabilityEXT capability;
+		public uint markerId;
+		public XrSpatialBufferEXT data;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialComponentMarkerListEXT
+	{
+		public XrStructureType type;
+		public void* next;
+		public uint markerCount;
+		public XrSpatialMarkerDataEXT* markers;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialCapabilityConfigurationMeshTrackingEXT
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrSpatialCapabilityEXT capability;
+		public uint enabledComponentCount;
+		public XrSpatialComponentTypeEXT* enabledComponents;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialFeatureTrackWatertightMeshEXT
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrBool32 enableWatertightMeshTracking;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialComponentMesh3DNormalsListEXT
+	{
+		public XrStructureType type;
+		public void* next;
+		public uint meshNormalsCount;
+		public XrSpatialBufferEXT* meshNormals;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialComponentMesh3DVertexSemanticLabelsListEXT
+	{
+		public XrStructureType type;
+		public void* next;
+		public uint meshSemanticLabelsCount;
+		public XrSpatialBufferEXT* meshSemanticLabels;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialComponentMesh3DTriangleSemanticLabelsListEXT
+	{
+		public XrStructureType type;
+		public void* next;
+		public uint meshSemanticLabelsCount;
+		public XrSpatialBufferEXT* meshSemanticLabels;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialCapabilityConfigurationObjectTrackingEXT
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrSpatialCapabilityEXT capability;
+		public uint enabledComponentCount;
+		public XrSpatialComponentTypeEXT* enabledComponents;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialComponentObjectSemanticLabelListEXT
+	{
+		public XrStructureType type;
+		public void* next;
+		public uint semanticLabelCount;
+		public XrSpatialObjectSemanticLabelEXT* semanticLabels;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialComponentKeyboardSemanticLabelListEXT
+	{
+		public XrStructureType type;
+		public void* next;
+		public uint semanticLabelCount;
+		public XrSpatialKeyboardSemanticLabelEXT* semanticLabels;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialComponentMouseSemanticLabelListEXT
+	{
+		public XrStructureType type;
+		public void* next;
+		public uint semanticLabelCount;
+		public XrSpatialMouseSemanticLabelEXT* semanticLabels;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialFeatureObjectSemanticLabelSubsetEXT
+	{
+		public XrStructureType type;
+		public void* next;
+		public uint semanticLabelCount;
+		public XrSpatialObjectSemanticLabelEXT* semanticLabels;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialPersistenceContextCreateInfoEXT
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrSpatialPersistenceScopeEXT scope;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrCreateSpatialPersistenceContextCompletionEXT
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrResult futureResult;
+		public XrSpatialPersistenceContextResultEXT createResult;
+		public XrSpatialPersistenceContextEXT persistenceContext;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialContextPersistenceConfigEXT
+	{
+		public XrStructureType type;
+		public void* next;
+		public uint persistenceContextCount;
+		public XrSpatialPersistenceContextEXT* persistenceContexts;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialDiscoveryPersistenceUuidFilterEXT
+	{
+		public XrStructureType type;
+		public void* next;
+		public uint persistedUuidCount;
+		public XrUuid* persistedUuids;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialPersistenceDataEXT
+	{
+		public XrUuid persistUuid;
+		public XrSpatialPersistenceStateEXT persistState;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialComponentPersistenceListEXT
+	{
+		public XrStructureType type;
+		public void* next;
+		public uint persistDataCount;
+		public XrSpatialPersistenceDataEXT* persistData;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialEntityPersistInfoEXT
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrSpatialContextEXT spatialContext;
+		public XrSpatialEntityIdEXT spatialEntityId;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrPersistSpatialEntityCompletionEXT
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrResult futureResult;
+		public XrSpatialPersistenceContextResultEXT persistResult;
+		public XrUuid persistUuid;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialEntityUnpersistInfoEXT
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrUuid persistUuid;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrUnpersistSpatialEntityCompletionEXT
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrResult futureResult;
+		public XrSpatialPersistenceContextResultEXT unpersistResult;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialComponentPlaneSemanticLabel2ListEXT
+	{
+		public XrStructureType type;
+		public void* next;
+		public uint semanticLabelCount;
+		public XrSpatialPlaneSemanticLabel2EXT* semanticLabels;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialFeaturePlaneSemanticLabel2SubsetEXT
+	{
+		public XrStructureType type;
+		public void* next;
+		public uint semanticLabelCount;
+		public XrSpatialPlaneSemanticLabel2EXT* semanticLabels;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialCapabilityConfigurationPlaneTrackingEXT
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrSpatialCapabilityEXT capability;
+		public uint enabledComponentCount;
+		public XrSpatialComponentTypeEXT* enabledComponents;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialComponentPlaneAlignmentListEXT
+	{
+		public XrStructureType type;
+		public void* next;
+		public uint planeAlignmentCount;
+		public XrSpatialPlaneAlignmentEXT* planeAlignments;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialComponentMesh2DListEXT
+	{
+		public XrStructureType type;
+		public void* next;
+		public uint meshCount;
+		public XrSpatialMeshDataEXT* meshes;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialPolygon2DDataEXT
+	{
+		public XrPosef origin;
+		public XrSpatialBufferEXT vertexBuffer;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialComponentPolygon2DListEXT
+	{
+		public XrStructureType type;
+		public void* next;
+		public uint polygonCount;
+		public XrSpatialPolygon2DDataEXT* polygons;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialComponentPlaneSemanticLabelListEXT
+	{
+		public XrStructureType type;
+		public void* next;
+		public uint semanticLabelCount;
+		public XrSpatialPlaneSemanticLabelEXT* semanticLabels;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrStationaryReferenceSpaceGenerationIdGetInfoEXT
+	{
+		public XrStructureType type;
+		public void* next;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrStationaryReferenceSpaceGenerationIdResultEXT
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrUuid generationId;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSystemUserPresencePropertiesEXT
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrBool32 supportsUserPresence;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrEventDataUserPresenceChangedEXT
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrSession session;
+		public XrBool32 isUserPresent;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrViewConfigurationDepthRangeEXT
+	{
+		public XrStructureType type;
+		public void* next;
+		public float recommendedNearZ;
+		public float minNearZ;
+		public float recommendedFarZ;
+		public float maxFarZ;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrEventDataViewConfigurationViewsChangedEXT
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrSystemId systemId;
+		public XrViewConfigurationType viewConfigurationType;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSessionCreateInfoOverlayEXTX
+	{
+		public XrStructureType type;
+		public void* next;
+		public ulong createFlags;
+		public uint sessionLayersPlacement;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrEventDataMainSessionVisibilityChangedEXTX
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrBool32 visible;
+		public ulong flags;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrAndroidSurfaceSwapchainCreateInfoFB
+	{
+		public XrStructureType type;
+		public void* next;
+		public ulong createFlags;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSystemBodyTrackingPropertiesFB
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrBool32 supportsBodyTracking;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrBodyTrackerCreateInfoFB
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrBodyJointSetFB bodyJointSet;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrBodySkeletonJointFB
+	{
+		public int joint;
+		public int parentJoint;
+		public XrPosef pose;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrBodySkeletonFB
+	{
+		public XrStructureType type;
+		public void* next;
+		public uint jointCount;
+		public XrBodySkeletonJointFB* joints;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrBodyJointsLocateInfoFB
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrSpace baseSpace;
+		public long time;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrBodyJointLocationFB
+	{
+		public ulong locationFlags;
+		public XrPosef pose;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrBodyJointLocationsFB
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrBool32 isActive;
+		public float confidence;
+		public uint jointCount;
+		public XrBodyJointLocationFB* jointLocations;
+		public uint skeletonChangedCount;
+		public long time;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSystemColorSpacePropertiesFB
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrColorSpaceFB colorSpace;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrCompositionLayerAlphaBlendFB
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrBlendFactorFB srcFactorColor;
+		public XrBlendFactorFB dstFactorColor;
+		public XrBlendFactorFB srcFactorAlpha;
+		public XrBlendFactorFB dstFactorAlpha;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrCompositionLayerDepthTestFB
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrBool32 depthMask;
+		public XrCompareOpFB compareOp;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrCompositionLayerImageLayoutFB
+	{
+		public XrStructureType type;
+		public void* next;
+		public ulong flags;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrCompositionLayerSecureContentFB
+	{
+		public XrStructureType type;
+		public void* next;
+		public ulong flags;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrCompositionLayerSettingsFB
+	{
+		public XrStructureType type;
+		public void* next;
+		public ulong layerFlags;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrEventDataDisplayRefreshRateChangedFB
+	{
+		public XrStructureType type;
+		public void* next;
+		public float fromDisplayRefreshRate;
+		public float toDisplayRefreshRate;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSystemEyeTrackingPropertiesFB
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrBool32 supportsEyeTracking;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrEyeTrackerCreateInfoFB
+	{
+		public XrStructureType type;
+		public void* next;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrEyeGazesInfoFB
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrSpace baseSpace;
+		public long time;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrEyeGazeFB
+	{
+		public XrBool32 isValid;
+		public XrPosef gazePose;
+		public float gazeConfidence;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrEyeGazesFB
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrEyeGazeFB gaze_0;
+		public XrEyeGazeFB gaze_1;
+		public long time;
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
@@ -5472,890 +8742,6 @@ namespace Evergine.Bindings.OpenXR
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSystemFaceTrackingVisemesPropertiesMETA
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrBool32 supportsVisemes;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrFaceTrackingVisemesMETA
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrBool32 isValid;
-		public fixed float visemes[(int)OpenXRNative.XR_FACE_TRACKING_VISEME_COUNT_META];
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSystemBodyTrackingPropertiesFB
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrBool32 supportsBodyTracking;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrBodyTrackerCreateInfoFB
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrBodyJointSetFB bodyJointSet;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrBodySkeletonJointFB
-	{
-		public int joint;
-		public int parentJoint;
-		public XrPosef pose;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrBodySkeletonFB
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint jointCount;
-		public XrBodySkeletonJointFB* joints;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrBodyJointsLocateInfoFB
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrSpace baseSpace;
-		public long time;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrBodyJointLocationFB
-	{
-		public ulong locationFlags;
-		public XrPosef pose;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrBodyJointLocationsFB
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrBool32 isActive;
-		public float confidence;
-		public uint jointCount;
-		public XrBodyJointLocationFB* jointLocations;
-		public uint skeletonChangedCount;
-		public long time;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSystemPropertiesBodyTrackingFullBodyMETA
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrBool32 supportsFullBodyTracking;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrBodyTrackingCalibrationInfoMETA
-	{
-		public XrStructureType type;
-		public void* next;
-		public float bodyHeight;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrBodyTrackingCalibrationStatusMETA
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrBodyTrackingCalibrationStateMETA status;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSystemPropertiesBodyTrackingCalibrationMETA
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrBool32 supportsHeightOverride;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrBodyTrackingFidelityStatusMETA
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrBodyTrackingFidelityMETA fidelity;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSystemPropertiesBodyTrackingFidelityMETA
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrBool32 supportsBodyTrackingFidelity;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSystemEyeTrackingPropertiesFB
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrBool32 supportsEyeTracking;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrEyeTrackerCreateInfoFB
-	{
-		public XrStructureType type;
-		public void* next;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrEyeGazesInfoFB
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrSpace baseSpace;
-		public long time;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrEyeGazeFB
-	{
-		public XrBool32 isValid;
-		public XrPosef gazePose;
-		public float gazeConfidence;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrEyeGazesFB
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrEyeGazeFB gaze_0;
-		public XrEyeGazeFB gaze_1;
-		public long time;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrHandJointsMotionRangeInfoEXT
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrHandJointsMotionRangeEXT handJointsMotionRange;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrHandTrackingDataSourceInfoEXT
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint requestedDataSourceCount;
-		public XrHandTrackingDataSourceEXT* requestedDataSources;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrHandTrackingDataSourceStateEXT
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrBool32 isActive;
-		public XrHandTrackingDataSourceEXT dataSource;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrHandMeshSpaceCreateInfoMSFT
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrHandPoseTypeMSFT handPoseType;
-		public XrPosef poseInHandMeshSpace;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrHandMeshUpdateInfoMSFT
-	{
-		public XrStructureType type;
-		public void* next;
-		public long time;
-		public XrHandPoseTypeMSFT handPoseType;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrHandMeshMSFT
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrBool32 isActive;
-		public XrBool32 indexBufferChanged;
-		public XrBool32 vertexBufferChanged;
-		public XrHandMeshIndexBufferMSFT indexBuffer;
-		public XrHandMeshVertexBufferMSFT vertexBuffer;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrHandMeshIndexBufferMSFT
-	{
-		public uint indexBufferKey;
-		public uint indexCapacityInput;
-		public uint indexCountOutput;
-		public uint* indices;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrHandMeshVertexBufferMSFT
-	{
-		public long vertexUpdateTime;
-		public uint vertexCapacityInput;
-		public uint vertexCountOutput;
-		public XrHandMeshVertexMSFT* vertices;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrHandMeshVertexMSFT
-	{
-		public XrVector3f position;
-		public XrVector3f normal;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSystemHandTrackingMeshPropertiesMSFT
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrBool32 supportsHandTrackingMesh;
-		public uint maxHandMeshIndexCount;
-		public uint maxHandMeshVertexCount;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrHandPoseTypeInfoMSFT
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrHandPoseTypeMSFT handPoseType;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSecondaryViewConfigurationSessionBeginInfoMSFT
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint viewConfigurationCount;
-		public XrViewConfigurationType* enabledViewConfigurationTypes;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSecondaryViewConfigurationStateMSFT
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrViewConfigurationType viewConfigurationType;
-		public XrBool32 active;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSecondaryViewConfigurationFrameStateMSFT
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint viewConfigurationCount;
-		public XrSecondaryViewConfigurationStateMSFT* viewConfigurationStates;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSecondaryViewConfigurationFrameEndInfoMSFT
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint viewConfigurationCount;
-		public XrSecondaryViewConfigurationLayerInfoMSFT* viewConfigurationLayersInfo;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSecondaryViewConfigurationLayerInfoMSFT
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrViewConfigurationType viewConfigurationType;
-		public XrEnvironmentBlendMode environmentBlendMode;
-		public uint layerCount;
-		public XrCompositionLayerBaseHeader** layers;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSecondaryViewConfigurationSwapchainCreateInfoMSFT
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrViewConfigurationType viewConfigurationType;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrHolographicWindowAttachmentMSFT
-	{
-		public XrStructureType type;
-		public void* next;
-		public IntPtr holographicSpace;
-		public IntPtr coreWindow;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrAndroidSurfaceSwapchainCreateInfoFB
-	{
-		public XrStructureType type;
-		public void* next;
-		public ulong createFlags;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSwapchainStateBaseHeaderFB
-	{
-		public XrStructureType type;
-		public void* next;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSwapchainStateAndroidSurfaceDimensionsFB
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint width;
-		public uint height;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSwapchainStateSamplerOpenGLESFB
-	{
-		public XrStructureType type;
-		public void* next;
-		public IntPtr minFilter;
-		public IntPtr magFilter;
-		public IntPtr wrapModeS;
-		public IntPtr wrapModeT;
-		public IntPtr swizzleRed;
-		public IntPtr swizzleGreen;
-		public IntPtr swizzleBlue;
-		public IntPtr swizzleAlpha;
-		public float maxAnisotropy;
-		public XrColor4f borderColor;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSwapchainStateSamplerVulkanFB
-	{
-		public XrStructureType type;
-		public void* next;
-		public IntPtr minFilter;
-		public IntPtr magFilter;
-		public IntPtr mipmapMode;
-		public IntPtr wrapModeS;
-		public IntPtr wrapModeT;
-		public IntPtr swizzleRed;
-		public IntPtr swizzleGreen;
-		public IntPtr swizzleBlue;
-		public IntPtr swizzleAlpha;
-		public float maxAnisotropy;
-		public XrColor4f borderColor;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrCompositionLayerSecureContentFB
-	{
-		public XrStructureType type;
-		public void* next;
-		public ulong flags;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrLoaderInitInfoBaseHeaderKHR
-	{
-		public XrStructureType type;
-		public void* next;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrLoaderInitInfoAndroidKHR
-	{
-		public XrStructureType type;
-		public void* next;
-		public void* applicationVM;
-		public void* applicationContext;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrCompositionLayerEquirect2KHR
-	{
-		public XrStructureType type;
-		public void* next;
-		public ulong layerFlags;
-		public XrSpace space;
-		public XrEyeVisibility eyeVisibility;
-		public XrSwapchainSubImage subImage;
-		public XrPosef pose;
-		public float radius;
-		public float centralHorizontalAngle;
-		public float upperVerticalAngle;
-		public float lowerVerticalAngle;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrCompositionLayerColorScaleBiasKHR
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrColor4f colorScale;
-		public XrColor4f colorBias;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrControllerModelKeyStateMSFT
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrControllerModelKeyMSFT modelKey;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrControllerModelNodePropertiesMSFT
-	{
-		public XrStructureType type;
-		public void* next;
-		public fixed byte parentNodeName[(int)OpenXRNative.XR_MAX_CONTROLLER_MODEL_NODE_NAME_SIZE_MSFT];
-		public fixed byte nodeName[(int)OpenXRNative.XR_MAX_CONTROLLER_MODEL_NODE_NAME_SIZE_MSFT];
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrControllerModelPropertiesMSFT
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint nodeCapacityInput;
-		public uint nodeCountOutput;
-		public XrControllerModelNodePropertiesMSFT* nodeProperties;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrControllerModelNodeStateMSFT
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrPosef nodePose;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrControllerModelStateMSFT
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint nodeCapacityInput;
-		public uint nodeCountOutput;
-		public XrControllerModelNodeStateMSFT* nodeStates;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrUuidMSFT
-	{
-		public byte bytes_0;
-		public byte bytes_1;
-		public byte bytes_2;
-		public byte bytes_3;
-		public byte bytes_4;
-		public byte bytes_5;
-		public byte bytes_6;
-		public byte bytes_7;
-		public byte bytes_8;
-		public byte bytes_9;
-		public byte bytes_10;
-		public byte bytes_11;
-		public byte bytes_12;
-		public byte bytes_13;
-		public byte bytes_14;
-		public byte bytes_15;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSceneObserverCreateInfoMSFT
-	{
-		public XrStructureType type;
-		public void* next;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSceneCreateInfoMSFT
-	{
-		public XrStructureType type;
-		public void* next;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrNewSceneComputeInfoMSFT
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint requestedFeatureCount;
-		public XrSceneComputeFeatureMSFT* requestedFeatures;
-		public XrSceneComputeConsistencyMSFT consistency;
-		public XrSceneBoundsMSFT bounds;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrVisualMeshComputeLodInfoMSFT
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrMeshComputeLodMSFT lod;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSceneSphereBoundMSFT
-	{
-		public XrVector3f center;
-		public float radius;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSceneOrientedBoxBoundMSFT
-	{
-		public XrPosef pose;
-		public XrVector3f extents;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSceneFrustumBoundMSFT
-	{
-		public XrPosef pose;
-		public XrFovf fov;
-		public float farDistance;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSceneBoundsMSFT
-	{
-		public XrSpace space;
-		public long time;
-		public uint sphereCount;
-		public XrSceneSphereBoundMSFT* spheres;
-		public uint boxCount;
-		public XrSceneOrientedBoxBoundMSFT* boxes;
-		public uint frustumCount;
-		public XrSceneFrustumBoundMSFT* frustums;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSceneComponentMSFT
-	{
-		public XrSceneComponentTypeMSFT componentType;
-		public XrUuidMSFT id;
-		public XrUuidMSFT parentId;
-		public long updateTime;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSceneComponentsMSFT
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint componentCapacityInput;
-		public uint componentCountOutput;
-		public XrSceneComponentMSFT* components;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSceneComponentsGetInfoMSFT
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrSceneComponentTypeMSFT componentType;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSceneComponentLocationMSFT
-	{
-		public ulong flags;
-		public XrPosef pose;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSceneComponentLocationsMSFT
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint locationCount;
-		public XrSceneComponentLocationMSFT* locations;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSceneComponentsLocateInfoMSFT
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrSpace baseSpace;
-		public long time;
-		public uint componentIdCount;
-		public XrUuidMSFT* componentIds;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSceneObjectMSFT
-	{
-		public XrSceneObjectTypeMSFT objectType;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSceneObjectsMSFT
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint sceneObjectCount;
-		public XrSceneObjectMSFT* sceneObjects;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSceneComponentParentFilterInfoMSFT
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrUuidMSFT parentId;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSceneObjectTypesFilterInfoMSFT
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint objectTypeCount;
-		public XrSceneObjectTypeMSFT* objectTypes;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrScenePlaneMSFT
-	{
-		public XrScenePlaneAlignmentTypeMSFT alignment;
-		public XrExtent2Df size;
-		public ulong meshBufferId;
-		public XrBool32 supportsIndicesUint16;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrScenePlanesMSFT
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint scenePlaneCount;
-		public XrScenePlaneMSFT* scenePlanes;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrScenePlaneAlignmentFilterInfoMSFT
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint alignmentCount;
-		public XrScenePlaneAlignmentTypeMSFT* alignments;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSceneMeshMSFT
-	{
-		public ulong meshBufferId;
-		public XrBool32 supportsIndicesUint16;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSceneMeshesMSFT
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint sceneMeshCount;
-		public XrSceneMeshMSFT* sceneMeshes;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSceneMeshBuffersGetInfoMSFT
-	{
-		public XrStructureType type;
-		public void* next;
-		public ulong meshBufferId;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSceneMeshBuffersMSFT
-	{
-		public XrStructureType type;
-		public void* next;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSceneMeshVertexBufferMSFT
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint vertexCapacityInput;
-		public uint vertexCountOutput;
-		public XrVector3f* vertices;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSceneMeshIndicesUint32MSFT
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint indexCapacityInput;
-		public uint indexCountOutput;
-		public uint* indices;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSceneMeshIndicesUint16MSFT
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint indexCapacityInput;
-		public uint indexCountOutput;
-		public ushort* indices;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSerializedSceneFragmentDataGetInfoMSFT
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrUuidMSFT sceneFragmentId;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrDeserializeSceneFragmentMSFT
-	{
-		public uint bufferSize;
-		public byte* buffer;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSceneDeserializeInfoMSFT
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint fragmentCount;
-		public XrDeserializeSceneFragmentMSFT* fragments;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSceneMarkerMSFT
-	{
-		public XrSceneMarkerTypeMSFT markerType;
-		public long lastSeenTime;
-		public XrOffset2Df center;
-		public XrExtent2Df size;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSceneMarkersMSFT
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint sceneMarkerCapacityInput;
-		public XrSceneMarkerMSFT* sceneMarkers;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSceneMarkerTypeFilterMSFT
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint markerTypeCount;
-		public XrSceneMarkerTypeMSFT* markerTypes;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSceneMarkerQRCodeMSFT
-	{
-		public XrSceneMarkerQRCodeSymbolTypeMSFT symbolType;
-		public byte version;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSceneMarkerQRCodesMSFT
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint qrCodeCapacityInput;
-		public XrSceneMarkerQRCodeMSFT* qrCodes;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSystemColorSpacePropertiesFB
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrColorSpaceFB colorSpace;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSystemSpatialEntityPropertiesFB
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrBool32 supportsSpatialEntity;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialAnchorCreateInfoFB
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrSpace space;
-		public XrPosef poseInSpace;
-		public long time;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpaceComponentStatusSetInfoFB
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrSpaceComponentTypeFB componentType;
-		public XrBool32 enabled;
-		public long timeout;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpaceComponentStatusFB
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrBool32 enabled;
-		public XrBool32 changePending;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrEventDataSpatialAnchorCreateCompleteFB
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrAsyncRequestIdFB requestId;
-		public XrResult result;
-		public XrSpace space;
-		public XrUuid uuid;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrEventDataSpaceSetStatusCompleteFB
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrAsyncRequestIdFB requestId;
-		public XrResult result;
-		public XrSpace space;
-		public XrUuid uuid;
-		public XrSpaceComponentTypeFB componentType;
-		public XrBool32 enabled;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
 	public unsafe partial struct XrFoveationProfileCreateInfoFB
 	{
 		public XrStructureType type;
@@ -6380,16 +8766,6 @@ namespace Evergine.Bindings.OpenXR
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSwapchainImageFoveationVulkanFB
-	{
-		public XrStructureType type;
-		public void* next;
-		public IntPtr image;
-		public uint width;
-		public uint height;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
 	public unsafe partial struct XrFoveationLevelProfileCreateInfoFB
 	{
 		public XrStructureType type;
@@ -6400,71 +8776,13 @@ namespace Evergine.Bindings.OpenXR
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrFoveationEyeTrackedProfileCreateInfoMETA
+	public unsafe partial struct XrSwapchainImageFoveationVulkanFB
 	{
 		public XrStructureType type;
 		public void* next;
-		public ulong flags;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrFoveationEyeTrackedStateMETA
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrVector2f foveationCenter_0;
-		public XrVector2f foveationCenter_1;
-		public ulong flags;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSystemFoveationEyeTrackedPropertiesMETA
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrBool32 supportsFoveationEyeTracked;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrVector4sFB
-	{
-		public short x;
-		public short y;
-		public short z;
-		public short w;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrHandTrackingMeshFB
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint jointCapacityInput;
-		public uint jointCountOutput;
-		public XrPosef* jointBindPoses;
-		public float* jointRadii;
-		public XrHandJointEXT* jointParents;
-		public uint vertexCapacityInput;
-		public uint vertexCountOutput;
-		public XrVector3f* vertexPositions;
-		public XrVector3f* vertexNormals;
-		public XrVector2f* vertexUVs;
-		public XrVector4sFB* vertexBlendIndices;
-		public XrVector4f* vertexBlendWeights;
-		public uint indexCapacityInput;
-		public uint indexCountOutput;
-		public short* indices;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrHandTrackingScaleFB
-	{
-		public XrStructureType type;
-		public void* next;
-		public float sensorOutput;
-		public float currentOutput;
-		public XrBool32 overrideHandScale;
-		public float overrideValueInput;
+		public IntPtr image;
+		public uint width;
+		public uint height;
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
@@ -6516,384 +8834,75 @@ namespace Evergine.Bindings.OpenXR
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrRenderModelPathInfoFB
+	public unsafe partial struct XrVector4sFB
 	{
-		public XrStructureType type;
-		public void* next;
-		public XrPath path;
+		public short x;
+		public short y;
+		public short z;
+		public short w;
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrRenderModelPropertiesFB
+	public unsafe partial struct XrHandTrackingMeshFB
 	{
 		public XrStructureType type;
 		public void* next;
-		public uint vendorId;
-		public fixed byte modelName[(int)OpenXRNative.XR_MAX_RENDER_MODEL_NAME_SIZE_FB];
-		public XrRenderModelKeyFB modelKey;
-		public uint modelVersion;
-		public ulong flags;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrRenderModelCapabilitiesRequestFB
-	{
-		public XrStructureType type;
-		public void* next;
-		public ulong flags;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrRenderModelBufferFB
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint bufferCapacityInput;
-		public uint bufferCountOutput;
-		public byte* buffer;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrRenderModelLoadInfoFB
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrRenderModelKeyFB modelKey;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSystemRenderModelPropertiesFB
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrBool32 supportsRenderModelLoading;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpaceQueryInfoBaseHeaderFB
-	{
-		public XrStructureType type;
-		public void* next;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpaceFilterInfoBaseHeaderFB
-	{
-		public XrStructureType type;
-		public void* next;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpaceQueryInfoFB
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrSpaceQueryActionFB queryAction;
-		public uint maxResultCount;
-		public long timeout;
-		public XrSpaceFilterInfoBaseHeaderFB* filter;
-		public XrSpaceFilterInfoBaseHeaderFB* excludeFilter;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpaceStorageLocationFilterInfoFB
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrSpaceStorageLocationFB location;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpaceUuidFilterInfoFB
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint uuidCount;
-		public XrUuid* uuids;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpaceComponentFilterInfoFB
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrSpaceComponentTypeFB componentType;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpaceQueryResultFB
-	{
-		public XrSpace space;
-		public XrUuid uuid;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpaceQueryResultsFB
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint resultCapacityInput;
-		public uint resultCountOutput;
-		public XrSpaceQueryResultFB* results;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrEventDataSpaceQueryResultsAvailableFB
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrAsyncRequestIdFB requestId;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrEventDataSpaceQueryCompleteFB
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrAsyncRequestIdFB requestId;
-		public XrResult result;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpaceSaveInfoFB
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrSpace space;
-		public XrSpaceStorageLocationFB location;
-		public XrSpacePersistenceModeFB persistenceMode;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpaceEraseInfoFB
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrSpace space;
-		public XrSpaceStorageLocationFB location;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrEventDataSpaceSaveCompleteFB
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrAsyncRequestIdFB requestId;
-		public XrResult result;
-		public XrSpace space;
-		public XrUuid uuid;
-		public XrSpaceStorageLocationFB location;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrEventDataSpaceEraseCompleteFB
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrAsyncRequestIdFB requestId;
-		public XrResult result;
-		public XrSpace space;
-		public XrUuid uuid;
-		public XrSpaceStorageLocationFB location;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpaceShareInfoFB
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint spaceCount;
-		public XrSpace* spaces;
-		public uint userCount;
-		public XrSpaceUserFB* users;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrEventDataSpaceShareCompleteFB
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrAsyncRequestIdFB requestId;
-		public XrResult result;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpaceListSaveInfoFB
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint spaceCount;
-		public XrSpace* spaces;
-		public XrSpaceStorageLocationFB location;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrEventDataSpaceListSaveCompleteFB
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrAsyncRequestIdFB requestId;
-		public XrResult result;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpaceContainerFB
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint uuidCapacityInput;
-		public uint uuidCountOutput;
-		public XrUuid* uuids;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpaceTriangleMeshGetInfoMETA
-	{
-		public XrStructureType type;
-		public void* next;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpaceTriangleMeshMETA
-	{
-		public XrStructureType type;
-		public void* next;
+		public uint jointCapacityInput;
+		public uint jointCountOutput;
+		public XrPosef* jointBindPoses;
+		public float* jointRadii;
+		public XrHandJointEXT* jointParents;
 		public uint vertexCapacityInput;
 		public uint vertexCountOutput;
-		public XrVector3f* vertices;
+		public XrVector3f* vertexPositions;
+		public XrVector3f* vertexNormals;
+		public XrVector2f* vertexUVs;
+		public XrVector4sFB* vertexBlendIndices;
+		public XrVector4f* vertexBlendWeights;
 		public uint indexCapacityInput;
 		public uint indexCountOutput;
-		public uint* indices;
+		public short* indices;
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrRoomMeshFaceMETA
-	{
-		public XrUuid uuid;
-		public XrUuid parentUuid;
-		public XrSemanticLabelMETA semanticLabel;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrRoomMeshFaceIndicesMETA
+	public unsafe partial struct XrHandTrackingScaleFB
 	{
 		public XrStructureType type;
 		public void* next;
-		public uint indexCapacityInput;
-		public uint indexCountOutput;
-		public uint* indices;
+		public float sensorOutput;
+		public float currentOutput;
+		public XrBool32 overrideHandScale;
+		public float overrideValueInput;
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpaceRoomMeshGetInfoMETA
+	public unsafe partial struct XrHapticAmplitudeEnvelopeVibrationFB
 	{
 		public XrStructureType type;
 		public void* next;
-		public uint recognizedSemanticLabelCount;
-		public XrSemanticLabelMETA* recognizedSemanticLabels;
+		public long duration;
+		public uint amplitudeCount;
+		public float* amplitudes;
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrRoomMeshMETA
+	public unsafe partial struct XrHapticPcmVibrationFB
 	{
 		public XrStructureType type;
 		public void* next;
-		public uint vertexCapacityInput;
-		public uint vertexCountOutput;
-		public XrVector3f* vertices;
-		public uint faceCapacityInput;
-		public uint faceCountOutput;
-		public XrRoomMeshFaceMETA* faces;
+		public uint bufferSize;
+		public float* buffer;
+		public float sampleRate;
+		public XrBool32 append;
+		public uint* samplesConsumed;
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSystemBoundaryVisibilityPropertiesMETA
+	public unsafe partial struct XrDevicePcmSampleRateStateFB
 	{
 		public XrStructureType type;
 		public void* next;
-		public XrBool32 supportsBoundaryVisibility;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrEventDataBoundaryVisibilityChangedMETA
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrBoundaryVisibilityMETA boundaryVisibility;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrOffset3DfFB
-	{
-		public float x;
-		public float y;
-		public float z;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrRect3DfFB
-	{
-		public XrOffset3DfFB offset;
-		public XrExtent3Df extent;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSemanticLabelsFB
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint bufferCapacityInput;
-		public uint bufferCountOutput;
-		public byte* buffer;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrRoomLayoutFB
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrUuid floorUuid;
-		public XrUuid ceilingUuid;
-		public uint wallUuidCapacityInput;
-		public uint wallUuidCountOutput;
-		public XrUuid* wallUuids;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrBoundary2DFB
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint vertexCapacityInput;
-		public uint vertexCountOutput;
-		public XrVector2f* vertices;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSemanticLabelsSupportInfoFB
-	{
-		public XrStructureType type;
-		public void* next;
-		public ulong flags;
-		public byte* recognizedLabels;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSceneCaptureRequestInfoFB
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint requestByteCount;
-		public byte* request;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrEventDataSceneCaptureCompleteFB
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrAsyncRequestIdFB requestId;
-		public XrResult result;
+		public float sampleRate;
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
@@ -6927,233 +8936,6 @@ namespace Evergine.Bindings.OpenXR
 		public XrStructureType type;
 		public void* next;
 		public ulong flags;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSystemColocationDiscoveryPropertiesMETA
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrBool32 supportsColocationDiscovery;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrColocationAdvertisementStartInfoMETA
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint bufferSize;
-		public byte* buffer;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrColocationAdvertisementStopInfoMETA
-	{
-		public XrStructureType type;
-		public void* next;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrColocationDiscoveryStartInfoMETA
-	{
-		public XrStructureType type;
-		public void* next;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrColocationDiscoveryStopInfoMETA
-	{
-		public XrStructureType type;
-		public void* next;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrEventDataStartColocationAdvertisementCompleteMETA
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrAsyncRequestIdFB advertisementRequestId;
-		public XrResult result;
-		public XrUuid advertisementUuid;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrEventDataColocationAdvertisementCompleteMETA
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrAsyncRequestIdFB advertisementRequestId;
-		public XrResult result;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrEventDataStopColocationAdvertisementCompleteMETA
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrAsyncRequestIdFB requestId;
-		public XrResult result;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrEventDataStartColocationDiscoveryCompleteMETA
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrAsyncRequestIdFB discoveryRequestId;
-		public XrResult result;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrEventDataColocationDiscoveryResultMETA
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrAsyncRequestIdFB discoveryRequestId;
-		public XrUuid advertisementUuid;
-		public uint bufferSize;
-		public fixed byte buffer[(int)OpenXRNative.XR_MAX_COLOCATION_DISCOVERY_BUFFER_SIZE_META];
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrEventDataColocationDiscoveryCompleteMETA
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrAsyncRequestIdFB discoveryRequestId;
-		public XrResult result;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrEventDataStopColocationDiscoveryCompleteMETA
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrAsyncRequestIdFB requestId;
-		public XrResult result;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSystemSpatialEntitySharingPropertiesMETA
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrBool32 supportsSpatialEntitySharing;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrShareSpacesRecipientBaseHeaderMETA
-	{
-		public XrStructureType type;
-		public void* next;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrShareSpacesInfoMETA
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint spaceCount;
-		public XrSpace* spaces;
-		public XrShareSpacesRecipientBaseHeaderMETA* recipientInfo;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrEventDataShareSpacesCompleteMETA
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrAsyncRequestIdFB requestId;
-		public XrResult result;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrShareSpacesRecipientGroupsMETA
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint groupCount;
-		public XrUuid* groups;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpaceGroupUuidFilterInfoMETA
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrUuid groupUuid;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSystemSpatialEntityGroupSharingPropertiesMETA
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrBool32 supportsSpatialEntityGroupSharing;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrCompositionLayerDepthTestVARJO
-	{
-		public XrStructureType type;
-		public void* next;
-		public float depthTestRangeNearZ;
-		public float depthTestRangeFarZ;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrViewLocateFoveatedRenderingVARJO
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrBool32 foveatedRenderingActive;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrFoveatedViewConfigurationViewVARJO
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrBool32 foveatedRenderingActive;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSystemFoveatedRenderingPropertiesVARJO
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrBool32 supportsFoveatedRendering;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrCompositionLayerReprojectionInfoMSFT
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrReprojectionModeMSFT reprojectionMode;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrCompositionLayerReprojectionPlaneOverrideMSFT
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrVector3f position;
-		public XrVector3f normal;
-		public XrVector3f velocity;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrTriangleMeshCreateInfoFB
-	{
-		public XrStructureType type;
-		public void* next;
-		public ulong flags;
-		public XrWindingOrderFB windingOrder;
-		public uint vertexCount;
-		public XrVector3f* vertexBuffer;
-		public uint triangleCount;
-		public uint* indexBuffer;
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
@@ -7531,208 +9313,465 @@ namespace Evergine.Bindings.OpenXR
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrLocalDimmingFrameEndInfoMETA
+	public unsafe partial struct XrRenderModelPathInfoFB
 	{
 		public XrStructureType type;
 		public void* next;
-		public XrLocalDimmingModeMETA localDimmingMode;
+		public XrPath path;
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialAnchorPersistenceNameMSFT
-	{
-		public fixed byte name[(int)OpenXRNative.XR_MAX_SPATIAL_ANCHOR_NAME_SIZE_MSFT];
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialAnchorPersistenceInfoMSFT
+	public unsafe partial struct XrRenderModelPropertiesFB
 	{
 		public XrStructureType type;
 		public void* next;
-		public XrSpatialAnchorPersistenceNameMSFT spatialAnchorPersistenceName;
-		public XrSpatialAnchorMSFT spatialAnchor;
+		public uint vendorId;
+		public fixed byte modelName[(int)OpenXRNative.XR_MAX_RENDER_MODEL_NAME_SIZE_FB];
+		public XrRenderModelKeyFB modelKey;
+		public uint modelVersion;
+		public ulong flags;
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialAnchorFromPersistedAnchorCreateInfoMSFT
+	public unsafe partial struct XrRenderModelCapabilitiesRequestFB
 	{
 		public XrStructureType type;
 		public void* next;
-		public XrSpatialAnchorStoreConnectionMSFT spatialAnchorStore;
-		public XrSpatialAnchorPersistenceNameMSFT spatialAnchorPersistenceName;
+		public ulong flags;
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSystemBodyTrackingPropertiesBD
+	public unsafe partial struct XrRenderModelBufferFB
 	{
 		public XrStructureType type;
 		public void* next;
-		public XrBool32 supportsBodyTracking;
+		public uint bufferCapacityInput;
+		public uint bufferCountOutput;
+		public byte* buffer;
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrBodyTrackerCreateInfoBD
+	public unsafe partial struct XrRenderModelLoadInfoFB
 	{
 		public XrStructureType type;
 		public void* next;
-		public XrBodyJointSetBD jointSet;
+		public XrRenderModelKeyFB modelKey;
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrBodyJointsLocateInfoBD
+	public unsafe partial struct XrSystemRenderModelPropertiesFB
 	{
 		public XrStructureType type;
 		public void* next;
-		public XrSpace baseSpace;
-		public long time;
+		public XrBool32 supportsRenderModelLoading;
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrBodyJointLocationBD
+	public unsafe partial struct XrOffset3DfFB
 	{
-		public ulong locationFlags;
-		public XrPosef pose;
+		public float x;
+		public float y;
+		public float z;
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrBodyJointLocationsBD
+	public unsafe partial struct XrRect3DfFB
 	{
-		public XrStructureType type;
-		public void* next;
-		public XrBool32 allJointPosesTracked;
-		public uint jointLocationCount;
-		public XrBodyJointLocationBD* jointLocations;
+		public XrOffset3DfFB offset;
+		public XrExtent3Df extent;
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrFuturePollResultProgressBD
+	public unsafe partial struct XrSemanticLabelsFB
 	{
 		public XrStructureType type;
 		public void* next;
-		public XrBool32 isSupported;
-		public uint progressPercentage;
+		public uint bufferCapacityInput;
+		public uint bufferCountOutput;
+		public byte* buffer;
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrBodyTrackingPostureDataBD
+	public unsafe partial struct XrRoomLayoutFB
 	{
 		public XrStructureType type;
 		public void* next;
-		public uint postureCount;
-		public XrBodyTrackingPostureBD* postureData;
+		public XrUuid floorUuid;
+		public XrUuid ceilingUuid;
+		public uint wallUuidCapacityInput;
+		public uint wallUuidCountOutput;
+		public XrUuid* wallUuids;
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrBodyJointVelocityBD
-	{
-		public ulong velocityFlags;
-		public XrVector3f linearVelocity;
-		public XrVector3f angularVelocity;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrBodyJointVelocitiesBD
+	public unsafe partial struct XrBoundary2DFB
 	{
 		public XrStructureType type;
 		public void* next;
-		public uint velocityCount;
-		public XrBodyJointVelocityBD* velocities;
+		public uint vertexCapacityInput;
+		public uint vertexCountOutput;
+		public XrVector2f* vertices;
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrBodyJointAccelerationBD
-	{
-		public ulong accelerationFlags;
-		public XrVector3f linearAcceleration;
-		public XrVector3f angularAcceleration;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrBodyJointAccelerationsBD
+	public unsafe partial struct XrSemanticLabelsSupportInfoFB
 	{
 		public XrStructureType type;
 		public void* next;
-		public uint accelerationCount;
-		public XrBodyJointAccelerationBD* accelerations;
+		public ulong flags;
+		public byte* recognizedLabels;
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrBodyTrackingStateBD
+	public unsafe partial struct XrSceneCaptureRequestInfoFB
 	{
 		public XrStructureType type;
 		public void* next;
-		public XrBodyTrackingStatusBD status;
-		public XrBodyTrackingMessageBD message;
+		public uint requestByteCount;
+		public byte* request;
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrFacialTrackerCreateInfoHTC
+	public unsafe partial struct XrEventDataSceneCaptureCompleteFB
 	{
 		public XrStructureType type;
 		public void* next;
-		public XrFacialTrackingTypeHTC facialTrackingType;
+		public XrAsyncRequestIdFB requestId;
+		public XrResult result;
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSystemFacialTrackingPropertiesHTC
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrBool32 supportEyeFacialTracking;
-		public XrBool32 supportLipFacialTracking;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrFacialExpressionsHTC
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrBool32 isActive;
-		public long sampleTime;
-		public uint expressionCount;
-		public float* expressionWeightings;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrPassthroughCreateInfoHTC
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrPassthroughFormHTC form;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrPassthroughColorHTC
-	{
-		public XrStructureType type;
-		public void* next;
-		public float alpha;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrPassthroughMeshTransformInfoHTC
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint vertexCount;
-		public XrVector3f* vertices;
-		public uint indexCount;
-		public uint* indices;
-		public XrSpace baseSpace;
-		public long time;
-		public XrPosef pose;
-		public XrVector3f scale;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrCompositionLayerPassthroughHTC
+	public unsafe partial struct XrCompositionLayerSpaceWarpInfoFB
 	{
 		public XrStructureType type;
 		public void* next;
 		public ulong layerFlags;
+		public XrSwapchainSubImage motionVectorSubImage;
+		public XrPosef appSpaceDeltaPose;
+		public XrSwapchainSubImage depthSubImage;
+		public float minDepth;
+		public float maxDepth;
+		public float nearZ;
+		public float farZ;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSystemSpaceWarpPropertiesFB
+	{
+		public XrStructureType type;
+		public void* next;
+		public uint recommendedMotionVectorImageRectWidth;
+		public uint recommendedMotionVectorImageRectHeight;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSystemSpatialEntityPropertiesFB
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrBool32 supportsSpatialEntity;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialAnchorCreateInfoFB
+	{
+		public XrStructureType type;
+		public void* next;
 		public XrSpace space;
-		public XrPassthroughHTC passthrough;
-		public XrPassthroughColorHTC color;
+		public XrPosef poseInSpace;
+		public long time;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpaceComponentStatusSetInfoFB
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrSpaceComponentTypeFB componentType;
+		public XrBool32 enabled;
+		public long timeout;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpaceComponentStatusFB
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrBool32 enabled;
+		public XrBool32 changePending;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrEventDataSpatialAnchorCreateCompleteFB
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrAsyncRequestIdFB requestId;
+		public XrResult result;
+		public XrSpace space;
+		public XrUuid uuid;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrEventDataSpaceSetStatusCompleteFB
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrAsyncRequestIdFB requestId;
+		public XrResult result;
+		public XrSpace space;
+		public XrUuid uuid;
+		public XrSpaceComponentTypeFB componentType;
+		public XrBool32 enabled;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpaceContainerFB
+	{
+		public XrStructureType type;
+		public void* next;
+		public uint uuidCapacityInput;
+		public uint uuidCountOutput;
+		public XrUuid* uuids;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpaceQueryInfoBaseHeaderFB
+	{
+		public XrStructureType type;
+		public void* next;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpaceFilterInfoBaseHeaderFB
+	{
+		public XrStructureType type;
+		public void* next;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpaceQueryInfoFB
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrSpaceQueryActionFB queryAction;
+		public uint maxResultCount;
+		public long timeout;
+		public XrSpaceFilterInfoBaseHeaderFB* filter;
+		public XrSpaceFilterInfoBaseHeaderFB* excludeFilter;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpaceStorageLocationFilterInfoFB
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrSpaceStorageLocationFB location;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpaceUuidFilterInfoFB
+	{
+		public XrStructureType type;
+		public void* next;
+		public uint uuidCount;
+		public XrUuid* uuids;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpaceComponentFilterInfoFB
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrSpaceComponentTypeFB componentType;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpaceQueryResultFB
+	{
+		public XrSpace space;
+		public XrUuid uuid;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpaceQueryResultsFB
+	{
+		public XrStructureType type;
+		public void* next;
+		public uint resultCapacityInput;
+		public uint resultCountOutput;
+		public XrSpaceQueryResultFB* results;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrEventDataSpaceQueryResultsAvailableFB
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrAsyncRequestIdFB requestId;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrEventDataSpaceQueryCompleteFB
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrAsyncRequestIdFB requestId;
+		public XrResult result;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpaceShareInfoFB
+	{
+		public XrStructureType type;
+		public void* next;
+		public uint spaceCount;
+		public XrSpace* spaces;
+		public uint userCount;
+		public XrSpaceUserFB* users;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrEventDataSpaceShareCompleteFB
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrAsyncRequestIdFB requestId;
+		public XrResult result;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpaceSaveInfoFB
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrSpace space;
+		public XrSpaceStorageLocationFB location;
+		public XrSpacePersistenceModeFB persistenceMode;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpaceEraseInfoFB
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrSpace space;
+		public XrSpaceStorageLocationFB location;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrEventDataSpaceSaveCompleteFB
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrAsyncRequestIdFB requestId;
+		public XrResult result;
+		public XrSpace space;
+		public XrUuid uuid;
+		public XrSpaceStorageLocationFB location;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrEventDataSpaceEraseCompleteFB
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrAsyncRequestIdFB requestId;
+		public XrResult result;
+		public XrSpace space;
+		public XrUuid uuid;
+		public XrSpaceStorageLocationFB location;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpaceListSaveInfoFB
+	{
+		public XrStructureType type;
+		public void* next;
+		public uint spaceCount;
+		public XrSpace* spaces;
+		public XrSpaceStorageLocationFB location;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrEventDataSpaceListSaveCompleteFB
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrAsyncRequestIdFB requestId;
+		public XrResult result;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpaceUserCreateInfoFB
+	{
+		public XrStructureType type;
+		public void* next;
+		public ulong userId;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSwapchainStateBaseHeaderFB
+	{
+		public XrStructureType type;
+		public void* next;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSwapchainStateAndroidSurfaceDimensionsFB
+	{
+		public XrStructureType type;
+		public void* next;
+		public uint width;
+		public uint height;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSwapchainStateSamplerOpenGLESFB
+	{
+		public XrStructureType type;
+		public void* next;
+		public IntPtr minFilter;
+		public IntPtr magFilter;
+		public IntPtr wrapModeS;
+		public IntPtr wrapModeT;
+		public IntPtr swizzleRed;
+		public IntPtr swizzleGreen;
+		public IntPtr swizzleBlue;
+		public IntPtr swizzleAlpha;
+		public float maxAnisotropy;
+		public XrColor4f borderColor;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSwapchainStateSamplerVulkanFB
+	{
+		public XrStructureType type;
+		public void* next;
+		public IntPtr minFilter;
+		public IntPtr magFilter;
+		public IntPtr mipmapMode;
+		public IntPtr wrapModeS;
+		public IntPtr wrapModeT;
+		public IntPtr swizzleRed;
+		public IntPtr swizzleGreen;
+		public IntPtr swizzleBlue;
+		public IntPtr swizzleAlpha;
+		public float maxAnisotropy;
+		public XrColor4f borderColor;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrTriangleMeshCreateInfoFB
+	{
+		public XrStructureType type;
+		public void* next;
+		public ulong flags;
+		public XrWindingOrderFB windingOrder;
+		public uint vertexCount;
+		public XrVector3f* vertexBuffer;
+		public uint triangleCount;
+		public uint* indexBuffer;
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
@@ -7757,23 +9796,6 @@ namespace Evergine.Bindings.OpenXR
 		public XrStructureType type;
 		public void* next;
 		public XrBool32 supportsAnchor;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrViveTrackerPathsHTCX
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrPath persistentPath;
-		public XrPath rolePath;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrEventDataViveTrackerConnectedHTCX
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrViveTrackerPathsHTCX* paths;
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
@@ -7836,14 +9858,246 @@ namespace Evergine.Bindings.OpenXR
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrCompositionLayerSpaceWarpInfoFB
+	public unsafe partial struct XrFacialTrackerCreateInfoHTC
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrFacialTrackingTypeHTC facialTrackingType;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSystemFacialTrackingPropertiesHTC
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrBool32 supportEyeFacialTracking;
+		public XrBool32 supportLipFacialTracking;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrFacialExpressionsHTC
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrBool32 isActive;
+		public long sampleTime;
+		public uint expressionCount;
+		public float* expressionWeightings;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrFoveationApplyInfoHTC
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrFoveationModeHTC mode;
+		public uint subImageCount;
+		public XrSwapchainSubImage* subImages;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrFoveationConfigurationHTC
+	{
+		public XrFoveationLevelHTC level;
+		public float clearFovDegree;
+		public XrVector2f focalCenterOffset;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrFoveationDynamicModeInfoHTC
+	{
+		public XrStructureType type;
+		public void* next;
+		public ulong dynamicFlags;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrFoveationCustomModeInfoHTC
+	{
+		public XrStructureType type;
+		public void* next;
+		public uint configCount;
+		public XrFoveationConfigurationHTC* configs;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrPassthroughCreateInfoHTC
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrPassthroughFormHTC form;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrPassthroughColorHTC
+	{
+		public XrStructureType type;
+		public void* next;
+		public float alpha;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrPassthroughMeshTransformInfoHTC
+	{
+		public XrStructureType type;
+		public void* next;
+		public uint vertexCount;
+		public XrVector3f* vertices;
+		public uint indexCount;
+		public uint* indices;
+		public XrSpace baseSpace;
+		public long time;
+		public XrPosef pose;
+		public XrVector3f scale;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrCompositionLayerPassthroughHTC
 	{
 		public XrStructureType type;
 		public void* next;
 		public ulong layerFlags;
-		public XrSwapchainSubImage motionVectorSubImage;
-		public XrPosef appSpaceDeltaPose;
-		public XrSwapchainSubImage depthSubImage;
+		public XrSpace space;
+		public XrPassthroughHTC passthrough;
+		public XrPassthroughColorHTC color;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrViveTrackerPathsHTCX
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrPath persistentPath;
+		public XrPath rolePath;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrEventDataViveTrackerConnectedHTCX
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrViveTrackerPathsHTCX* paths;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrGraphicsBindingD3D11KHR
+	{
+		public XrStructureType type;
+		public void* next;
+		public IntPtr device;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSwapchainImageD3D11KHR
+	{
+		public XrStructureType type;
+		public void* next;
+		public IntPtr texture;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrGraphicsRequirementsD3D11KHR
+	{
+		public XrStructureType type;
+		public void* next;
+		public IntPtr adapterLuid;
+		public uint minFeatureLevel;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrGraphicsBindingD3D12KHR
+	{
+		public XrStructureType type;
+		public void* next;
+		public IntPtr device;
+		public IntPtr queue;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSwapchainImageD3D12KHR
+	{
+		public XrStructureType type;
+		public void* next;
+		public IntPtr texture;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrGraphicsRequirementsD3D12KHR
+	{
+		public XrStructureType type;
+		public void* next;
+		public IntPtr adapterLuid;
+		public uint minFeatureLevel;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrInstanceCreateInfoAndroidKHR
+	{
+		public XrStructureType type;
+		public void* next;
+		public void* applicationVM;
+		public void* applicationActivity;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrBindingModificationsKHR
+	{
+		public XrStructureType type;
+		public void* next;
+		public uint bindingModificationCount;
+		public XrBindingModificationBaseHeaderKHR** bindingModifications;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrBindingModificationBaseHeaderKHR
+	{
+		public XrStructureType type;
+		public void* next;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrCompositionLayerColorScaleBiasKHR
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrColor4f colorScale;
+		public XrColor4f colorBias;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrCompositionLayerCubeKHR
+	{
+		public XrStructureType type;
+		public void* next;
+		public ulong layerFlags;
+		public XrSpace space;
+		public XrEyeVisibility eyeVisibility;
+		public XrSwapchain swapchain;
+		public uint imageArrayIndex;
+		public XrQuaternionf orientation;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrCompositionLayerCylinderKHR
+	{
+		public XrStructureType type;
+		public void* next;
+		public ulong layerFlags;
+		public XrSpace space;
+		public XrEyeVisibility eyeVisibility;
+		public XrSwapchainSubImage subImage;
+		public XrPosef pose;
+		public float radius;
+		public float centralAngle;
+		public float aspectRatio;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrCompositionLayerDepthInfoKHR
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrSwapchainSubImage subImage;
 		public float minDepth;
 		public float maxDepth;
 		public float nearZ;
@@ -7851,94 +10105,764 @@ namespace Evergine.Bindings.OpenXR
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSystemSpaceWarpPropertiesFB
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint recommendedMotionVectorImageRectWidth;
-		public uint recommendedMotionVectorImageRectHeight;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSystemMarkerTrackingPropertiesVARJO
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrBool32 supportsMarkerTracking;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrEventDataMarkerTrackingUpdateVARJO
-	{
-		public XrStructureType type;
-		public void* next;
-		public ulong markerId;
-		public XrBool32 isActive;
-		public XrBool32 isPredicted;
-		public long time;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrMarkerSpaceCreateInfoVARJO
-	{
-		public XrStructureType type;
-		public void* next;
-		public ulong markerId;
-		public XrPosef poseInMarkerSpace;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrGlobalDimmerFrameEndInfoML
-	{
-		public XrStructureType type;
-		public void* next;
-		public float dimmerValue;
-		public ulong flags;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrDigitalLensControlALMALENCE
-	{
-		public XrStructureType type;
-		public void* next;
-		public ulong flags;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrCompositionLayerSettingsFB
+	public unsafe partial struct XrCompositionLayerEquirectKHR
 	{
 		public XrStructureType type;
 		public void* next;
 		public ulong layerFlags;
+		public XrSpace space;
+		public XrEyeVisibility eyeVisibility;
+		public XrSwapchainSubImage subImage;
+		public XrPosef pose;
+		public float radius;
+		public XrVector2f scale;
+		public XrVector2f bias;
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrExternalCameraIntrinsicsOCULUS
-	{
-		public long lastChangeTime;
-		public XrFovf fov;
-		public float virtualNearPlaneDistance;
-		public float virtualFarPlaneDistance;
-		public XrExtent2Di imageSensorPixelResolution;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrExternalCameraExtrinsicsOCULUS
-	{
-		public long lastChangeTime;
-		public ulong cameraStatusFlags;
-		public XrExternalCameraAttachedToDeviceOCULUS attachedToDevice;
-		public XrPosef relativePose;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrExternalCameraOCULUS
+	public unsafe partial struct XrCompositionLayerEquirect2KHR
 	{
 		public XrStructureType type;
 		public void* next;
-		public fixed byte name[(int)OpenXRNative.XR_MAX_EXTERNAL_CAMERA_NAME_SIZE_OCULUS];
-		public XrExternalCameraIntrinsicsOCULUS intrinsics;
-		public XrExternalCameraExtrinsicsOCULUS extrinsics;
+		public ulong layerFlags;
+		public XrSpace space;
+		public XrEyeVisibility eyeVisibility;
+		public XrSwapchainSubImage subImage;
+		public XrPosef pose;
+		public float radius;
+		public float centralHorizontalAngle;
+		public float upperVerticalAngle;
+		public float lowerVerticalAngle;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrLoaderInitInfoBaseHeaderKHR
+	{
+		public XrStructureType type;
+		public void* next;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrLoaderInitInfoAndroidKHR
+	{
+		public XrStructureType type;
+		public void* next;
+		public void* applicationVM;
+		public void* applicationContext;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrGraphicsBindingMetalKHR
+	{
+		public XrStructureType type;
+		public void* next;
+		public void* commandQueue;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSwapchainImageMetalKHR
+	{
+		public XrStructureType type;
+		public void* next;
+		public void* texture;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrGraphicsRequirementsMetalKHR
+	{
+		public XrStructureType type;
+		public void* next;
+		public void* metalDevice;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrGraphicsBindingOpenGLWin32KHR
+	{
+		public XrStructureType type;
+		public void* next;
+		public IntPtr hDC;
+		public IntPtr hGLRC;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrGraphicsBindingOpenGLXlibKHR
+	{
+		public XrStructureType type;
+		public void* next;
+		public IntPtr xDisplay;
+		public uint visualid;
+		public IntPtr glxFBConfig;
+		public IntPtr glxDrawable;
+		public IntPtr glxContext;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrGraphicsBindingOpenGLXcbKHR
+	{
+		public XrStructureType type;
+		public void* next;
+		public IntPtr connection;
+		public uint screenNumber;
+		public IntPtr fbconfigid;
+		public IntPtr visualid;
+		public IntPtr glxDrawable;
+		public IntPtr glxContext;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrGraphicsBindingOpenGLWaylandKHR
+	{
+		public XrStructureType type;
+		public void* next;
+		public IntPtr display;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSwapchainImageOpenGLKHR
+	{
+		public XrStructureType type;
+		public void* next;
+		public uint image;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrGraphicsRequirementsOpenGLKHR
+	{
+		public XrStructureType type;
+		public void* next;
+		public ulong minApiVersionSupported;
+		public ulong maxApiVersionSupported;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrGraphicsBindingOpenGLESAndroidKHR
+	{
+		public XrStructureType type;
+		public void* next;
+		public IntPtr display;
+		public IntPtr config;
+		public IntPtr context;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSwapchainImageOpenGLESKHR
+	{
+		public XrStructureType type;
+		public void* next;
+		public uint image;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrGraphicsRequirementsOpenGLESKHR
+	{
+		public XrStructureType type;
+		public void* next;
+		public ulong minApiVersionSupported;
+		public ulong maxApiVersionSupported;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrEventDataVisibilityMaskChangedKHR
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrSession session;
+		public XrViewConfigurationType viewConfigurationType;
+		public uint viewIndex;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrVisibilityMaskKHR
+	{
+		public XrStructureType type;
+		public void* next;
+		public uint vertexCapacityInput;
+		public uint vertexCountOutput;
+		public XrVector2f* vertices;
+		public uint indexCapacityInput;
+		public uint indexCountOutput;
+		public uint* indices;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrGraphicsBindingVulkanKHR
+	{
+		public XrStructureType type;
+		public void* next;
+		public IntPtr instance;
+		public IntPtr physicalDevice;
+		public IntPtr device;
+		public uint queueFamilyIndex;
+		public uint queueIndex;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSwapchainImageVulkanKHR
+	{
+		public XrStructureType type;
+		public void* next;
+		public IntPtr image;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrGraphicsRequirementsVulkanKHR
+	{
+		public XrStructureType type;
+		public void* next;
+		public ulong minApiVersionSupported;
+		public ulong maxApiVersionSupported;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrVulkanInstanceCreateInfoKHR
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrSystemId systemId;
+		public ulong createFlags;
+		public IntPtr pfnGetInstanceProcAddr;
+		public IntPtr vulkanCreateInfo;
+		public IntPtr vulkanAllocator;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrVulkanDeviceCreateInfoKHR
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrSystemId systemId;
+		public ulong createFlags;
+		public IntPtr pfnGetInstanceProcAddr;
+		public IntPtr vulkanPhysicalDevice;
+		public IntPtr vulkanCreateInfo;
+		public IntPtr vulkanAllocator;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrVulkanGraphicsDeviceGetInfoKHR
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrSystemId systemId;
+		public IntPtr vulkanInstance;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrVulkanSwapchainFormatListCreateInfoKHR
+	{
+		public XrStructureType type;
+		public void* next;
+		public uint viewFormatCount;
+		public IntPtr viewFormats;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrBodyTrackingCalibrationInfoMETA
+	{
+		public XrStructureType type;
+		public void* next;
+		public float bodyHeight;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrBodyTrackingCalibrationStatusMETA
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrBodyTrackingCalibrationStateMETA status;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSystemPropertiesBodyTrackingCalibrationMETA
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrBool32 supportsHeightOverride;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrBodyTrackingFidelityStatusMETA
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrBodyTrackingFidelityMETA fidelity;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSystemPropertiesBodyTrackingFidelityMETA
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrBool32 supportsBodyTrackingFidelity;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSystemPropertiesBodyTrackingFullBodyMETA
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrBool32 supportsFullBodyTracking;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSystemBoundaryVisibilityPropertiesMETA
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrBool32 supportsBoundaryVisibility;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrEventDataBoundaryVisibilityChangedMETA
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrBoundaryVisibilityMETA boundaryVisibility;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSystemColocationDiscoveryPropertiesMETA
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrBool32 supportsColocationDiscovery;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrColocationAdvertisementStartInfoMETA
+	{
+		public XrStructureType type;
+		public void* next;
+		public uint bufferSize;
+		public byte* buffer;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrColocationAdvertisementStopInfoMETA
+	{
+		public XrStructureType type;
+		public void* next;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrColocationDiscoveryStartInfoMETA
+	{
+		public XrStructureType type;
+		public void* next;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrColocationDiscoveryStopInfoMETA
+	{
+		public XrStructureType type;
+		public void* next;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrEventDataStartColocationAdvertisementCompleteMETA
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrAsyncRequestIdFB advertisementRequestId;
+		public XrResult result;
+		public XrUuid advertisementUuid;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrEventDataColocationAdvertisementCompleteMETA
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrAsyncRequestIdFB advertisementRequestId;
+		public XrResult result;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrEventDataStopColocationAdvertisementCompleteMETA
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrAsyncRequestIdFB requestId;
+		public XrResult result;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrEventDataStartColocationDiscoveryCompleteMETA
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrAsyncRequestIdFB discoveryRequestId;
+		public XrResult result;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrEventDataColocationDiscoveryResultMETA
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrAsyncRequestIdFB discoveryRequestId;
+		public XrUuid advertisementUuid;
+		public uint bufferSize;
+		public fixed byte buffer[(int)OpenXRNative.XR_MAX_COLOCATION_DISCOVERY_BUFFER_SIZE_META];
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrEventDataColocationDiscoveryCompleteMETA
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrAsyncRequestIdFB discoveryRequestId;
+		public XrResult result;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrEventDataStopColocationDiscoveryCompleteMETA
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrAsyncRequestIdFB requestId;
+		public XrResult result;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSystemDynamicObjectKeyboardPropertiesMETA
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrBool32 supportsDynamicObjectKeyboard;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSystemDynamicObjectTrackerPropertiesMETA
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrBool32 supportsDynamicObjectTracker;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrDynamicObjectTrackerCreateInfoMETA
+	{
+		public XrStructureType type;
+		public void* next;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrDynamicObjectTrackedClassesSetInfoMETA
+	{
+		public XrStructureType type;
+		public void* next;
+		public uint classCount;
+		public XrDynamicObjectClassMETA* classes;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrDynamicObjectDataMETA
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrDynamicObjectClassMETA classType;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrEventDataDynamicObjectTrackerCreateResultMETA
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrDynamicObjectTrackerMETA handle;
+		public XrResult result;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrEventDataDynamicObjectSetTrackedClassesResultMETA
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrDynamicObjectTrackerMETA handle;
+		public XrResult result;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrEnvironmentDepthProviderCreateInfoMETA
+	{
+		public XrStructureType type;
+		public void* next;
+		public ulong createFlags;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrEnvironmentDepthSwapchainCreateInfoMETA
+	{
+		public XrStructureType type;
+		public void* next;
+		public ulong createFlags;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrEnvironmentDepthSwapchainStateMETA
+	{
+		public XrStructureType type;
+		public void* next;
+		public uint width;
+		public uint height;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrEnvironmentDepthImageAcquireInfoMETA
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrSpace space;
+		public long displayTime;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrEnvironmentDepthImageViewMETA
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrFovf fov;
+		public XrPosef pose;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrEnvironmentDepthImageMETA
+	{
+		public XrStructureType type;
+		public void* next;
+		public uint swapchainIndex;
+		public float nearZ;
+		public float farZ;
+		public XrEnvironmentDepthImageViewMETA views_0;
+		public XrEnvironmentDepthImageViewMETA views_1;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrEnvironmentDepthImageTimestampMETA
+	{
+		public XrStructureType type;
+		public void* next;
+		public long captureTime;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrEnvironmentDepthHandRemovalSetInfoMETA
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrBool32 enabled;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSystemEnvironmentDepthPropertiesMETA
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrBool32 supportsEnvironmentDepth;
+		public XrBool32 supportsHandRemoval;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSystemEnvironmentRaycastPropertiesMETA
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrBool32 supportsEnvironmentRaycast;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrEnvironmentRaycasterCreateInfoMETA
+	{
+		public XrStructureType type;
+		public void* next;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrEnvironmentRaycasterCreateCompletionMETA
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrResult futureResult;
+		public XrEnvironmentRaycasterMETA environmentRaycaster;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrEnvironmentRaycastFilterBaseHeaderMETA
+	{
+		public XrStructureType type;
+		public void* next;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrEnvironmentRaycastFilterDistanceMETA
+	{
+		public XrStructureType type;
+		public void* next;
+		public float maxDistance;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrEnvironmentRaycastHitGetInfoMETA
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrSpace baseSpace;
+		public long time;
+		public XrVector3f origin;
+		public XrVector3f direction;
+		public uint filterCount;
+		public XrEnvironmentRaycastFilterBaseHeaderMETA* filters;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrEnvironmentRaycastHitMETA
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrEnvironmentRaycastHitStatusMETA status;
+		public XrPosef pose;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSystemFaceTrackingVisemesPropertiesMETA
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrBool32 supportsVisemes;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrFaceTrackingVisemesMETA
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrBool32 isValid;
+		public fixed float visemes[(int)OpenXRNative.XR_FACE_TRACKING_VISEME_COUNT_META];
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrFoveationEyeTrackedProfileCreateInfoMETA
+	{
+		public XrStructureType type;
+		public void* next;
+		public ulong flags;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrFoveationEyeTrackedStateMETA
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrVector2f foveationCenter_0;
+		public XrVector2f foveationCenter_1;
+		public ulong flags;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSystemFoveationEyeTrackedPropertiesMETA
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrBool32 supportsFoveationEyeTracked;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrHandTrackingUnextrapolatedPosesRequestMETA
+	{
+		public XrStructureType type;
+		public void* next;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrHandTrackingUnextrapolatedPosesMETA
+	{
+		public XrStructureType type;
+		public void* next;
+		public long captureTime;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSystemHeadsetIdPropertiesMETA
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrUuid id;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrLocalDimmingFrameEndInfoMETA
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrLocalDimmingModeMETA localDimmingMode;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrPassthroughColorLutDataMETA
+	{
+		public uint bufferSize;
+		public byte* buffer;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrPassthroughColorLutCreateInfoMETA
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrPassthroughColorLutChannelsMETA channels;
+		public uint resolution;
+		public XrPassthroughColorLutDataMETA data;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrPassthroughColorLutUpdateInfoMETA
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrPassthroughColorLutDataMETA data;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrPassthroughColorMapLutMETA
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrPassthroughColorLutMETA colorLut;
+		public float weight;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrPassthroughColorMapInterpolatedLutMETA
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrPassthroughColorLutMETA sourceColorLut;
+		public XrPassthroughColorLutMETA targetColorLut;
+		public float weight;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSystemPassthroughColorLutPropertiesMETA
+	{
+		public XrStructureType type;
+		public void* next;
+		public uint maxColorLutResolution;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrEventDataPassthroughLayerResumedMETA
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrPassthroughLayerFB layer;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrPassthroughPreferencesMETA
+	{
+		public XrStructureType type;
+		public void* next;
+		public ulong flags;
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
@@ -7961,65 +10885,43 @@ namespace Evergine.Bindings.OpenXR
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrPassthroughPreferencesMETA
+	public unsafe partial struct XrRecommendedLayerResolutionMETA
 	{
 		public XrStructureType type;
 		public void* next;
-		public ulong flags;
+		public XrExtent2Di recommendedImageDimensions;
+		public XrBool32 isValid;
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSystemHeadsetIdPropertiesMETA
+	public unsafe partial struct XrRecommendedLayerResolutionGetInfoMETA
 	{
 		public XrStructureType type;
 		public void* next;
-		public XrUuid id;
+		public XrCompositionLayerBaseHeader* layer;
+		public long predictedDisplayTime;
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSystemSpacePersistencePropertiesMETA
+	public unsafe partial struct XrSystemSimultaneousHandsAndControllersPropertiesMETA
 	{
 		public XrStructureType type;
 		public void* next;
-		public XrBool32 supportsSpacePersistence;
+		public XrBool32 supportsSimultaneousHandsAndControllers;
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpacesSaveInfoMETA
+	public unsafe partial struct XrSimultaneousHandsAndControllersTrackingResumeInfoMETA
 	{
 		public XrStructureType type;
 		public void* next;
-		public uint spaceCount;
-		public XrSpace* spaces;
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrEventDataSpacesSaveResultMETA
+	public unsafe partial struct XrSimultaneousHandsAndControllersTrackingPauseInfoMETA
 	{
 		public XrStructureType type;
 		public void* next;
-		public XrAsyncRequestIdFB requestId;
-		public XrResult result;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpacesEraseInfoMETA
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint spaceCount;
-		public XrSpace* spaces;
-		public uint uuidCount;
-		public XrUuid* uuids;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrEventDataSpacesEraseResultMETA
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrAsyncRequestIdFB requestId;
-		public XrResult result;
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
@@ -8098,777 +11000,195 @@ namespace Evergine.Bindings.OpenXR
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrPassthroughColorLutDataMETA
-	{
-		public uint bufferSize;
-		public byte* buffer;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrPassthroughColorLutCreateInfoMETA
+	public unsafe partial struct XrShareSpacesRecipientGroupsMETA
 	{
 		public XrStructureType type;
 		public void* next;
-		public XrPassthroughColorLutChannelsMETA channels;
-		public uint resolution;
-		public XrPassthroughColorLutDataMETA data;
+		public uint groupCount;
+		public XrUuid* groups;
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrPassthroughColorLutUpdateInfoMETA
+	public unsafe partial struct XrSpaceGroupUuidFilterInfoMETA
 	{
 		public XrStructureType type;
 		public void* next;
-		public XrPassthroughColorLutDataMETA data;
+		public XrUuid groupUuid;
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrPassthroughColorMapLutMETA
+	public unsafe partial struct XrSystemSpatialEntityGroupSharingPropertiesMETA
 	{
 		public XrStructureType type;
 		public void* next;
-		public XrPassthroughColorLutMETA colorLut;
-		public float weight;
+		public XrBool32 supportsSpatialEntityGroupSharing;
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrPassthroughColorMapInterpolatedLutMETA
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrPassthroughColorLutMETA sourceColorLut;
-		public XrPassthroughColorLutMETA targetColorLut;
-		public float weight;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSystemPassthroughColorLutPropertiesMETA
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint maxColorLutResolution;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrFoveationApplyInfoHTC
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrFoveationModeHTC mode;
-		public uint subImageCount;
-		public XrSwapchainSubImage* subImages;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrFoveationConfigurationHTC
-	{
-		public XrFoveationLevelHTC level;
-		public float clearFovDegree;
-		public XrVector2f focalCenterOffset;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrFoveationDynamicModeInfoHTC
-	{
-		public XrStructureType type;
-		public void* next;
-		public ulong dynamicFlags;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrFoveationCustomModeInfoHTC
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint configCount;
-		public XrFoveationConfigurationHTC* configs;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrActiveActionSetPrioritiesEXT
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint actionSetPriorityCount;
-		public XrActiveActionSetPriorityEXT* actionSetPriorities;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrActiveActionSetPriorityEXT
-	{
-		public XrActionSet actionSet;
-		public uint priorityOverride;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrCompositionLayerDepthTestFB
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrBool32 depthMask;
-		public XrCompareOpFB compareOp;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrCoordinateSpaceCreateInfoML
-	{
-		public XrStructureType type;
-		public void* next;
-		public IntPtr cfuid;
-		public XrPosef poseInCoordinateSpace;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrFrameEndInfoML
-	{
-		public XrStructureType type;
-		public void* next;
-		public float focusDistance;
-		public ulong flags;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrHapticAmplitudeEnvelopeVibrationFB
-	{
-		public XrStructureType type;
-		public void* next;
-		public long duration;
-		public uint amplitudeCount;
-		public float* amplitudes;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrHapticPcmVibrationFB
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint bufferSize;
-		public float* buffer;
-		public float sampleRate;
-		public XrBool32 append;
-		public uint* samplesConsumed;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrDevicePcmSampleRateStateFB
-	{
-		public XrStructureType type;
-		public void* next;
-		public float sampleRate;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpaceUserCreateInfoFB
-	{
-		public XrStructureType type;
-		public void* next;
-		public ulong userId;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSystemForceFeedbackCurlPropertiesMNDX
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrBool32 supportsForceFeedbackCurl;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrForceFeedbackCurlApplyLocationsMNDX
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint locationCount;
-		public XrForceFeedbackCurlApplyLocationMNDX* locations;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrForceFeedbackCurlApplyLocationMNDX
-	{
-		public XrForceFeedbackCurlLocationMNDX location;
-		public float value;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrFaceTrackerCreateInfoANDROID
+	public unsafe partial struct XrSpaceTriangleMeshGetInfoMETA
 	{
 		public XrStructureType type;
 		public void* next;
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrFaceStateGetInfoANDROID
+	public unsafe partial struct XrSpaceTriangleMeshMETA
 	{
 		public XrStructureType type;
 		public void* next;
-		public long time;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrFaceStateANDROID
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint parametersCapacityInput;
-		public uint parametersCountOutput;
-		public float* parameters;
-		public XrFaceTrackingStateANDROID faceTrackingState;
-		public long sampleTime;
-		public XrBool32 isValid;
-		public uint regionConfidencesCapacityInput;
-		public uint regionConfidencesCountOutput;
-		public float* regionConfidences;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSystemFaceTrackingPropertiesANDROID
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrBool32 supportsFaceTracking;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSystemPassthroughCameraStatePropertiesANDROID
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrBool32 supportsPassthroughCameraState;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrPassthroughCameraStateGetInfoANDROID
-	{
-		public XrStructureType type;
-		public void* next;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrTrackableObjectANDROID
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrTrackingStateANDROID trackingState;
-		public XrPosef centerPose;
-		public XrExtent3Df extents;
-		public XrObjectLabelANDROID objectLabel;
-		public long lastUpdatedTime;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrTrackableObjectConfigurationANDROID
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint labelCount;
-		public XrObjectLabelANDROID* activeLabels;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrRaycastInfoANDROID
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint maxResults;
-		public uint trackerCount;
-		public XrTrackableTrackerANDROID* trackers;
-		public XrVector3f origin;
-		public XrVector3f trajectory;
-		public XrSpace space;
-		public long time;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrRaycastHitResultANDROID
-	{
-		public XrTrackableTypeANDROID type;
-		public XrTrackableANDROID trackable;
-		public XrPosef pose;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrRaycastHitResultsANDROID
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint resultsCapacityInput;
-		public uint resultsCountOutput;
-		public XrRaycastHitResultANDROID* results;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSystemMarkerTrackingPropertiesANDROID
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrBool32 supportsMarkerTracking;
-		public XrBool32 supportsMarkerSizeEstimation;
-		public ushort maxMarkerCount;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrTrackableMarkerConfigurationANDROID
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrTrackableMarkerTrackingModeANDROID trackingMode;
-		public uint databaseCount;
-		public XrTrackableMarkerDatabaseANDROID* databases;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrTrackableMarkerDatabaseANDROID
-	{
-		public XrTrackableMarkerDictionaryANDROID dictionary;
-		public uint entryCount;
-		public XrTrackableMarkerDatabaseEntryANDROID* entries;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrTrackableMarkerDatabaseEntryANDROID
-	{
-		public int id;
-		public float edgeSize;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrTrackableMarkerANDROID
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrTrackingStateANDROID trackingState;
-		public long lastUpdatedTime;
-		public XrTrackableMarkerDictionaryANDROID dictionary;
-		public int markerId;
-		public XrPosef centerPose;
-		public XrExtent2Df extents;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSystemAnchorSharingExportPropertiesANDROID
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrBool32 supportsAnchorSharingExport;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrAnchorSharingInfoANDROID
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrSpace anchor;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrAnchorSharingTokenANDROID
-	{
-		public XrStructureType type;
-		public void* next;
-		public IntPtr token;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrDeviceAnchorPersistenceCreateInfoANDROID
-	{
-		public XrStructureType type;
-		public void* next;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrPersistedAnchorSpaceCreateInfoANDROID
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrUuid anchorId;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrPersistedAnchorSpaceInfoANDROID
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrSpace anchor;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSystemDeviceAnchorPersistencePropertiesANDROID
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrBool32 supportsAnchorPersistence;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrPerformanceMetricsStateANDROID
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrBool32 enabled;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrPerformanceMetricsCounterANDROID
-	{
-		public XrStructureType type;
-		public void* next;
-		public ulong counterFlags;
-		public XrPerformanceMetricsCounterUnitANDROID counterUnit;
-		public uint uintValue;
-		public float floatValue;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSystemQrCodeTrackingPropertiesANDROID
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrBool32 supportsQrCodeTracking;
-		public XrBool32 supportsQrCodeSizeEstimation;
-		public ushort maxQrCodeCount;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrTrackableQrCodeConfigurationANDROID
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrQrCodeTrackingModeANDROID trackingMode;
-		public float qrCodeEdgeSize;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrTrackableQrCodeANDROID
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrTrackingStateANDROID trackingState;
-		public long lastUpdatedTime;
-		public XrPosef centerPose;
-		public XrExtent2Df extents;
-		public uint bufferCapacityInput;
-		public uint bufferCountOutput;
-		public byte* buffer;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSystemPassthroughLayerPropertiesANDROID
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrBool32 supportsPassthroughLayer;
-		public uint maxMeshIndexCount;
-		public uint maxMeshVertexCount;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrPassthroughLayerCreateInfoANDROID
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint vertexCapacity;
-		public uint indexCapacity;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrPassthroughLayerMeshANDROID
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrWindingOrderANDROID windingOrder;
-		public uint vertexCount;
-		public XrVector3f* vertices;
-		public uint indexCount;
-		public ushort* indices;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrCompositionLayerPassthroughANDROID
-	{
-		public XrStructureType type;
-		public void* next;
-		public ulong layerFlags;
-		public XrSpace space;
-		public XrPosef pose;
-		public XrVector3f scale;
-		public float opacity;
-		public XrPassthroughLayerANDROID layer;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSystemSceneMeshingPropertiesANDROID
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrBool32 supportsSceneMeshing;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSceneMeshingTrackerCreateInfoANDROID
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrSceneMeshSemanticLabelSetANDROID semanticLabelSet;
-		public XrBool32 enableNormals;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSceneMeshSnapshotCreateInfoANDROID
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrSpace baseSpace;
-		public long time;
-		public XrBoxf boundingBox;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSceneMeshSnapshotCreationResultANDROID
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrSceneMeshSnapshotANDROID snapshot;
-		public XrSceneMeshTrackingStateANDROID trackingState;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSceneSubmeshStateANDROID
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrUuid submeshId;
-		public long lastUpdatedTime;
-		public XrPosef submeshPoseInBaseSpace;
-		public XrExtent3Df bounds;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSceneSubmeshDataANDROID
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrUuid submeshId;
 		public uint vertexCapacityInput;
 		public uint vertexCountOutput;
-		public XrVector3f* vertexPositions;
-		public XrVector3f* vertexNormals;
-		public byte* vertexSemantics;
+		public XrVector3f* vertices;
 		public uint indexCapacityInput;
 		public uint indexCountOutput;
 		public uint* indices;
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSystemEyeTrackingPropertiesANDROID
+	public unsafe partial struct XrSystemSpacePersistencePropertiesMETA
 	{
 		public XrStructureType type;
 		public void* next;
-		public XrBool32 supportsEyeTracking;
+		public XrBool32 supportsSpacePersistence;
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrEyeANDROID
-	{
-		public XrEyeStateANDROID eyeState;
-		public XrPosef eyePose;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrEyesANDROID
+	public unsafe partial struct XrSpacesSaveInfoMETA
 	{
 		public XrStructureType type;
 		public void* next;
-		public XrEyeANDROID eyes_0;
-		public XrEyeANDROID eyes_1;
-		public XrEyeTrackingModeANDROID mode;
+		public uint spaceCount;
+		public XrSpace* spaces;
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrEyesGetInfoANDROID
+	public unsafe partial struct XrEventDataSpacesSaveResultMETA
 	{
 		public XrStructureType type;
 		public void* next;
-		public long time;
-		public XrSpace baseSpace;
+		public XrAsyncRequestIdFB requestId;
+		public XrResult result;
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrEyeTrackerCreateInfoANDROID
+	public unsafe partial struct XrSpacesEraseInfoMETA
 	{
 		public XrStructureType type;
 		public void* next;
+		public uint spaceCount;
+		public XrSpace* spaces;
+		public uint uuidCount;
+		public XrUuid* uuids;
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrEventDataRecommendedResolutionChangedANDROID
+	public unsafe partial struct XrEventDataSpacesEraseResultMETA
 	{
 		public XrStructureType type;
 		public void* next;
+		public XrAsyncRequestIdFB requestId;
+		public XrResult result;
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSystemLightEstimationPropertiesANDROID
+	public unsafe partial struct XrRoomMeshFaceMETA
+	{
+		public XrUuid uuid;
+		public XrUuid parentUuid;
+		public XrSemanticLabelMETA semanticLabel;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrRoomMeshFaceIndicesMETA
 	{
 		public XrStructureType type;
 		public void* next;
-		public XrBool32 supportsLightEstimation;
+		public uint indexCapacityInput;
+		public uint indexCountOutput;
+		public uint* indices;
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrLightEstimatorCreateInfoANDROID
+	public unsafe partial struct XrSpaceRoomMeshGetInfoMETA
 	{
 		public XrStructureType type;
 		public void* next;
+		public uint recognizedSemanticLabelCount;
+		public XrSemanticLabelMETA* recognizedSemanticLabels;
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrLightEstimateGetInfoANDROID
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrSpace space;
-		public long time;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrLightEstimateANDROID
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrLightEstimateStateANDROID state;
-		public long lastUpdatedTime;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrDirectionalLightANDROID
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrLightEstimateStateANDROID state;
-		public XrVector3f intensity;
-		public XrVector3f direction;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrAmbientLightANDROID
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrLightEstimateStateANDROID state;
-		public XrVector3f intensity;
-		public XrVector3f colorCorrection;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSphericalHarmonicsANDROID
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrLightEstimateStateANDROID state;
-		public XrSphericalHarmonicsKindANDROID kind;
-		public float coefficients_0;
-		public float coefficients_1;
-		public float coefficients_2;
-		public float coefficients_3;
-		public float coefficients_4;
-		public float coefficients_5;
-		public float coefficients_6;
-		public float coefficients_7;
-		public float coefficients_8;
-		public float coefficients_9;
-		public float coefficients_10;
-		public float coefficients_11;
-		public float coefficients_12;
-		public float coefficients_13;
-		public float coefficients_14;
-		public float coefficients_15;
-		public float coefficients_16;
-		public float coefficients_17;
-		public float coefficients_18;
-		public float coefficients_19;
-		public float coefficients_20;
-		public float coefficients_21;
-		public float coefficients_22;
-		public float coefficients_23;
-		public float coefficients_24;
-		public float coefficients_25;
-		public float coefficients_26;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSystemPlaneDetectionPropertiesEXT
-	{
-		public XrStructureType type;
-		public void* next;
-		public ulong supportedFeatures;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrPlaneDetectorCreateInfoEXT
-	{
-		public XrStructureType type;
-		public void* next;
-		public ulong flags;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrPlaneDetectorBeginInfoEXT
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrSpace baseSpace;
-		public long time;
-		public uint orientationCount;
-		public XrPlaneDetectorOrientationEXT* orientations;
-		public uint semanticTypeCount;
-		public XrPlaneDetectorSemanticTypeEXT* semanticTypes;
-		public uint maxPlanes;
-		public float minArea;
-		public XrPosef boundingBoxPose;
-		public XrExtent3Df boundingBoxExtent;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrPlaneDetectorGetInfoEXT
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrSpace baseSpace;
-		public long time;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrPlaneDetectorLocationsEXT
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint planeLocationCapacityInput;
-		public uint planeLocationCountOutput;
-		public XrPlaneDetectorLocationEXT* planeLocations;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrPlaneDetectorLocationEXT
-	{
-		public XrStructureType type;
-		public void* next;
-		public ulong planeId;
-		public ulong locationFlags;
-		public XrPosef pose;
-		public XrExtent2Df extents;
-		public XrPlaneDetectorOrientationEXT orientation;
-		public XrPlaneDetectorSemanticTypeEXT semanticType;
-		public uint polygonBufferCount;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrPlaneDetectorPolygonBufferEXT
+	public unsafe partial struct XrRoomMeshMETA
 	{
 		public XrStructureType type;
 		public void* next;
 		public uint vertexCapacityInput;
 		public uint vertexCountOutput;
-		public XrVector2f* vertices;
+		public XrVector3f* vertices;
+		public uint faceCapacityInput;
+		public uint faceCountOutput;
+		public XrRoomMeshFaceMETA* faces;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSystemSpatialEntitySharingPropertiesMETA
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrBool32 supportsSpatialEntitySharing;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrShareSpacesRecipientBaseHeaderMETA
+	{
+		public XrStructureType type;
+		public void* next;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrShareSpacesInfoMETA
+	{
+		public XrStructureType type;
+		public void* next;
+		public uint spaceCount;
+		public XrSpace* spaces;
+		public XrShareSpacesRecipientBaseHeaderMETA* recipientInfo;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrEventDataShareSpacesCompleteMETA
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrAsyncRequestIdFB requestId;
+		public XrResult result;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrExtent3DiMETA
+	{
+		public int width;
+		public int height;
+		public int depth;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrTilePropertiesMETA
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrExtent3DiMETA tileDimensions;
+		public XrExtent2Di apronDimensions;
+		public XrOffset2Di origin;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrTilePropertiesHintMETA
+	{
+		public XrStructureType type;
+		public void* next;
+		public uint propertiesCount;
+		public XrTilePropertiesMETA* properties;
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
@@ -9007,28 +11327,74 @@ namespace Evergine.Bindings.OpenXR
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrUserCalibrationEnableEventsInfoML
+	public unsafe partial struct XrVulkanSwapchainCreateInfoMETA
 	{
 		public XrStructureType type;
 		public void* next;
-		public XrBool32 enabled;
+		public VkImageCreateFlags additionalCreateFlags;
+		public VkImageUsageFlags additionalUsageFlags;
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrEventDataHeadsetFitChangedML
+	public unsafe partial struct XrCoordinateSpaceCreateInfoML
 	{
 		public XrStructureType type;
 		public void* next;
-		public XrHeadsetFitStatusML status;
+		public IntPtr cfuid;
+		public XrPosef poseInCoordinateSpace;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSystemFacialExpressionPropertiesML
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrBool32 supportsFacialExpression;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrFacialExpressionClientCreateInfoML
+	{
+		public XrStructureType type;
+		public void* next;
+		public uint requestedCount;
+		public XrFacialBlendShapeML* requestedFacialBlendShapes;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrFacialExpressionBlendShapePropertiesML
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrFacialBlendShapeML requestedFacialBlendShape;
+		public float weight;
+		public ulong flags;
 		public long time;
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrEventDataEyeCalibrationChangedML
+	public unsafe partial struct XrFacialExpressionBlendShapeGetInfoML
 	{
 		public XrStructureType type;
 		public void* next;
-		public XrEyeCalibrationStatusML status;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrFrameEndInfoML
+	{
+		public XrStructureType type;
+		public void* next;
+		public float focusDistance;
+		public ulong flags;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrGlobalDimmerFrameEndInfoML
+	{
+		public XrStructureType type;
+		public void* next;
+		public float dimmerValue;
+		public ulong flags;
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
@@ -9162,852 +11528,6 @@ namespace Evergine.Bindings.OpenXR
 		public XrMarkerDetectorML markerDetector;
 		public XrMarkerML marker;
 		public XrPosef poseInMarkerSpace;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrColor3f
-	{
-		public float r;
-		public float g;
-		public float b;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrExtent3Df
-	{
-		public float width;
-		public float height;
-		public float depth;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpheref
-	{
-		public XrPosef center;
-		public float radius;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrBoxf
-	{
-		public XrPosef center;
-		public XrExtent3Df extents;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrFrustumf
-	{
-		public XrPosef pose;
-		public XrFovf fov;
-		public float nearZ;
-		public float farZ;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrUuid
-	{
-		public fixed byte data[(int)OpenXRNative.XR_UUID_SIZE];
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSystemFacialExpressionPropertiesML
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrBool32 supportsFacialExpression;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrFacialExpressionClientCreateInfoML
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint requestedCount;
-		public XrFacialBlendShapeML* requestedFacialBlendShapes;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrFacialExpressionBlendShapePropertiesML
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrFacialBlendShapeML requestedFacialBlendShape;
-		public float weight;
-		public ulong flags;
-		public long time;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrFacialExpressionBlendShapeGetInfoML
-	{
-		public XrStructureType type;
-		public void* next;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrRecommendedLayerResolutionMETA
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrExtent2Di recommendedImageDimensions;
-		public XrBool32 isValid;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrRecommendedLayerResolutionGetInfoMETA
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrCompositionLayerBaseHeader* layer;
-		public long predictedDisplayTime;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSystemUserPresencePropertiesEXT
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrBool32 supportsUserPresence;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrEventDataUserPresenceChangedEXT
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrSession session;
-		public XrBool32 isUserPresent;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrFutureCompletionBaseHeaderEXT
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrResult futureResult;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrFutureCompletionEXT
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrResult futureResult;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrFutureCancelInfoEXT
-	{
-		public XrStructureType type;
-		public void* next;
-		public ulong future;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrFuturePollInfoEXT
-	{
-		public XrStructureType type;
-		public void* next;
-		public ulong future;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrFuturePollResultEXT
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrFutureStateEXT state;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrEnvironmentDepthProviderCreateInfoMETA
-	{
-		public XrStructureType type;
-		public void* next;
-		public ulong createFlags;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrEnvironmentDepthSwapchainCreateInfoMETA
-	{
-		public XrStructureType type;
-		public void* next;
-		public ulong createFlags;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrEnvironmentDepthSwapchainStateMETA
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint width;
-		public uint height;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrEnvironmentDepthImageAcquireInfoMETA
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrSpace space;
-		public long displayTime;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrEnvironmentDepthImageViewMETA
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrFovf fov;
-		public XrPosef pose;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrEnvironmentDepthImageMETA
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint swapchainIndex;
-		public float nearZ;
-		public float farZ;
-		public XrEnvironmentDepthImageViewMETA views_0;
-		public XrEnvironmentDepthImageViewMETA views_1;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrEnvironmentDepthImageTimestampMETA
-	{
-		public XrStructureType type;
-		public void* next;
-		public long captureTime;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrEnvironmentDepthHandRemovalSetInfoMETA
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrBool32 enabled;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSystemEnvironmentDepthPropertiesMETA
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrBool32 supportsEnvironmentDepth;
-		public XrBool32 supportsHandRemoval;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpacesLocateInfo
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrSpace baseSpace;
-		public long time;
-		public uint spaceCount;
-		public XrSpace* spaces;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpaceLocations
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint locationCount;
-		public XrSpaceLocationData* locations;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpaceLocationData
-	{
-		public ulong locationFlags;
-		public XrPosef pose;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpaceVelocities
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint velocityCount;
-		public XrSpaceVelocityData* velocities;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpaceVelocityData
-	{
-		public ulong velocityFlags;
-		public XrVector3f linearVelocity;
-		public XrVector3f angularVelocity;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialCapabilityComponentTypesEXT
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint componentTypeCapacityInput;
-		public uint componentTypeCountOutput;
-		public XrSpatialComponentTypeEXT* componentTypes;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialCapabilityConfigurationBaseHeaderEXT
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrSpatialCapabilityEXT capability;
-		public uint enabledComponentCount;
-		public XrSpatialComponentTypeEXT* enabledComponents;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialContextCreateInfoEXT
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint capabilityConfigCount;
-		public XrSpatialCapabilityConfigurationBaseHeaderEXT** capabilityConfigs;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrCreateSpatialContextCompletionEXT
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrResult futureResult;
-		public XrSpatialContextEXT spatialContext;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialDiscoverySnapshotCreateInfoEXT
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint componentTypeCount;
-		public XrSpatialComponentTypeEXT* componentTypes;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrCreateSpatialDiscoverySnapshotCompletionInfoEXT
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrSpace baseSpace;
-		public long time;
-		public ulong future;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrCreateSpatialDiscoverySnapshotCompletionEXT
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrResult futureResult;
-		public XrSpatialSnapshotEXT snapshot;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialComponentDataQueryConditionEXT
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint componentTypeCount;
-		public XrSpatialComponentTypeEXT* componentTypes;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialComponentDataQueryResultEXT
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint entityIdCapacityInput;
-		public uint entityIdCountOutput;
-		public XrSpatialEntityIdEXT* entityIds;
-		public uint entityStateCapacityInput;
-		public uint entityStateCountOutput;
-		public XrSpatialEntityTrackingStateEXT* entityStates;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialBufferEXT
-	{
-		public XrSpatialBufferIdEXT bufferId;
-		public XrSpatialBufferTypeEXT bufferType;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialBufferGetInfoEXT
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrSpatialBufferIdEXT bufferId;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialBounded2DDataEXT
-	{
-		public XrPosef center;
-		public XrExtent2Df extents;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialComponentBounded2DListEXT
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint boundCount;
-		public XrSpatialBounded2DDataEXT* bounds;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialComponentBounded3DListEXT
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint boundCount;
-		public XrBoxf* bounds;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialComponentParentListEXT
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint parentCount;
-		public XrSpatialEntityIdEXT* parents;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialMeshDataEXT
-	{
-		public XrPosef origin;
-		public XrSpatialBufferEXT vertexBuffer;
-		public XrSpatialBufferEXT indexBuffer;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialComponentMesh3DListEXT
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint meshCount;
-		public XrSpatialMeshDataEXT* meshes;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialEntityFromIdCreateInfoEXT
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrSpatialEntityIdEXT entityId;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialUpdateSnapshotCreateInfoEXT
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint entityCount;
-		public XrSpatialEntityEXT* entities;
-		public uint componentTypeCount;
-		public XrSpatialComponentTypeEXT* componentTypes;
-		public XrSpace baseSpace;
-		public long time;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrEventDataSpatialDiscoveryRecommendedEXT
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrSpatialContextEXT spatialContext;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialFilterTrackingStateEXT
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrSpatialEntityTrackingStateEXT trackingState;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialCapabilityConfigurationAnchorEXT
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrSpatialCapabilityEXT capability;
-		public uint enabledComponentCount;
-		public XrSpatialComponentTypeEXT* enabledComponents;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialComponentAnchorListEXT
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint locationCount;
-		public XrPosef* locations;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialAnchorCreateInfoEXT
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrSpace baseSpace;
-		public long time;
-		public XrPosef pose;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialPersistenceContextCreateInfoEXT
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrSpatialPersistenceScopeEXT scope;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrCreateSpatialPersistenceContextCompletionEXT
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrResult futureResult;
-		public XrSpatialPersistenceContextResultEXT createResult;
-		public XrSpatialPersistenceContextEXT persistenceContext;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialContextPersistenceConfigEXT
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint persistenceContextCount;
-		public XrSpatialPersistenceContextEXT* persistenceContexts;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialDiscoveryPersistenceUuidFilterEXT
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint persistedUuidCount;
-		public XrUuid* persistedUuids;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialPersistenceDataEXT
-	{
-		public XrUuid persistUuid;
-		public XrSpatialPersistenceStateEXT persistState;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialComponentPersistenceListEXT
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint persistDataCount;
-		public XrSpatialPersistenceDataEXT* persistData;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialEntityPersistInfoEXT
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrSpatialContextEXT spatialContext;
-		public XrSpatialEntityIdEXT spatialEntityId;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrPersistSpatialEntityCompletionEXT
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrResult futureResult;
-		public XrSpatialPersistenceContextResultEXT persistResult;
-		public XrUuid persistUuid;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialEntityUnpersistInfoEXT
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrUuid persistUuid;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrUnpersistSpatialEntityCompletionEXT
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrResult futureResult;
-		public XrSpatialPersistenceContextResultEXT unpersistResult;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialCapabilityConfigurationPlaneTrackingEXT
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrSpatialCapabilityEXT capability;
-		public uint enabledComponentCount;
-		public XrSpatialComponentTypeEXT* enabledComponents;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialComponentPlaneAlignmentListEXT
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint planeAlignmentCount;
-		public XrSpatialPlaneAlignmentEXT* planeAlignments;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialComponentMesh2DListEXT
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint meshCount;
-		public XrSpatialMeshDataEXT* meshes;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialPolygon2DDataEXT
-	{
-		public XrPosef origin;
-		public XrSpatialBufferEXT vertexBuffer;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialComponentPolygon2DListEXT
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint polygonCount;
-		public XrSpatialPolygon2DDataEXT* polygons;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialComponentPlaneSemanticLabelListEXT
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint semanticLabelCount;
-		public XrSpatialPlaneSemanticLabelEXT* semanticLabels;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrStationaryReferenceSpaceGenerationIdGetInfoEXT
-	{
-		public XrStructureType type;
-		public void* next;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrStationaryReferenceSpaceGenerationIdResultEXT
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrUuid generationId;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialBoundsSpherefANDROID
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrSpace space;
-		public long time;
-		public XrSpheref sphere;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialBoundsBoxfANDROID
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrSpace space;
-		public long time;
-		public XrBoxf box;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialBoundsFrustumfANDROID
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrSpace space;
-		public long time;
-		public XrFrustumf frustum;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSystemNotificationsSetInfoML
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrBool32 suppressNotifications;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialAudioRendererCreateInfoBD
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint framesPerBuffer;
-		public XrAudioSampleRateBD sampleRate;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrAudioBufferBD
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrAudioBufferChannelLayoutBD channelLayout;
-		public uint bufferChannels;
-		public uint bufferLength;
-		public float* buffer;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSoundObjectDirectivityCardioidBD
-	{
-		public XrStructureType type;
-		public void* next;
-		public float alpha;
-		public float order;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSoundObjectShapeSphereBD
-	{
-		public XrStructureType type;
-		public void* next;
-		public float radius;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSoundObjectDistanceAttenuationBD
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrSoundObjectDistanceAttenuationTypeBD distanceAttenuationType;
-		public float minAttenuationRange;
-		public float maxAttenuationRange;
-		public float referenceDistance;
-		public float rolloffFactor;
-		public XrSoundObjectDistanceAttenuationCurveBD* customDistanceAttenuationCurve;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrAttenuationCurvePointBD
-	{
-		public float distance;
-		public float gain;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSoundObjectDistanceAttenuationCurveBD
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint curvePointCount;
-		public XrAttenuationCurvePointBD* curvePoints;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSoundObjectConfigBD
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrBool32 enabled;
-		public XrPosef pose;
-		public XrSpace baseSpace;
-		public float mainVolume;
-		public float reflectionGain;
-		public XrBool32 enableDoppler;
-		public XrSoundObjectDistanceAttenuationBD* directSoundAttenuation;
-		public XrSoundObjectDistanceAttenuationBD* indirectSoundAttenuation;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSoundFieldConfigBD
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrBool32 enabled;
-		public XrQuaternionf orientation;
-		public XrSpace baseSpace;
-		public float mainVolume;
-		public float lfeGain;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSoundFieldChannelDefinitionSurroundBD
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrSoundFieldChannelMaskSurroundBD channelMask;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSoundFieldChannelDefinitionAmbixBD
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrSoundFieldChannelMaskAmbixBD channelMask;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSoundFieldChannelDefinitionFumaBD
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrSoundFieldChannelMaskFumaBD channelMask;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSoundTriangleMeshBD
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint vertexCount;
-		public XrVector3f* vertices;
-		public uint indexCount;
-		public uint* indices;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSoundObstacleConfigBD
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrBool32 enabled;
-		public XrPosef pose;
-		public XrSpace baseSpace;
-		public uint materialCount;
-		public XrSoundObstacleMaterialBD* materials;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSoundObstacleMaterialConfigBD
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrSoundObstacleMaterialTypeBD materialType;
-		public uint bandCount;
-		public float* bandFrequencies;
-		public float* bandAbsorptions;
-		public float* bandScatterings;
-		public float* bandTransmissions;
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
@@ -10181,6 +11701,39 @@ namespace Evergine.Bindings.OpenXR
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSystemNotificationsSetInfoML
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrBool32 suppressNotifications;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrUserCalibrationEnableEventsInfoML
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrBool32 enabled;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrEventDataHeadsetFitChangedML
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrHeadsetFitStatusML status;
+		public long time;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrEventDataEyeCalibrationChangedML
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrEyeCalibrationStatusML status;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
 	public unsafe partial struct XrWorldMeshDetectorCreateInfoML
 	{
 		public XrStructureType type;
@@ -10307,1602 +11860,770 @@ namespace Evergine.Bindings.OpenXR
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrEventDataPassthroughLayerResumedMETA
+	public unsafe partial struct XrGraphicsBindingEGLMNDX
 	{
 		public XrStructureType type;
 		public void* next;
-		public XrPassthroughLayerFB layer;
+		public IntPtr getProcAddress;
+		public IntPtr display;
+		public IntPtr config;
+		public IntPtr context;
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrRenderModelCreateInfoEXT
+	public unsafe partial struct XrSystemForceFeedbackCurlPropertiesMNDX
 	{
 		public XrStructureType type;
 		public void* next;
-		public XrRenderModelIdEXT renderModelId;
-		public uint gltfExtensionCount;
-		public byte** gltfExtensions;
+		public XrBool32 supportsForceFeedbackCurl;
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrRenderModelPropertiesGetInfoEXT
+	public unsafe partial struct XrForceFeedbackCurlApplyLocationsMNDX
 	{
 		public XrStructureType type;
 		public void* next;
+		public uint locationCount;
+		public XrForceFeedbackCurlApplyLocationMNDX* locations;
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrRenderModelPropertiesEXT
+	public unsafe partial struct XrForceFeedbackCurlApplyLocationMNDX
+	{
+		public XrForceFeedbackCurlLocationMNDX location;
+		public float value;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrCompositionLayerReprojectionInfoMSFT
 	{
 		public XrStructureType type;
 		public void* next;
-		public XrUuid cacheId;
-		public uint animatableNodeCount;
+		public XrReprojectionModeMSFT reprojectionMode;
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrRenderModelSpaceCreateInfoEXT
+	public unsafe partial struct XrCompositionLayerReprojectionPlaneOverrideMSFT
 	{
 		public XrStructureType type;
 		public void* next;
-		public XrRenderModelEXT renderModel;
+		public XrVector3f position;
+		public XrVector3f normal;
+		public XrVector3f velocity;
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrRenderModelAssetCreateInfoEXT
+	public unsafe partial struct XrControllerModelKeyStateMSFT
 	{
 		public XrStructureType type;
 		public void* next;
-		public XrUuid cacheId;
+		public XrControllerModelKeyMSFT modelKey;
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrRenderModelAssetDataGetInfoEXT
+	public unsafe partial struct XrControllerModelNodePropertiesMSFT
 	{
 		public XrStructureType type;
 		public void* next;
+		public fixed byte parentNodeName[(int)OpenXRNative.XR_MAX_CONTROLLER_MODEL_NODE_NAME_SIZE_MSFT];
+		public fixed byte nodeName[(int)OpenXRNative.XR_MAX_CONTROLLER_MODEL_NODE_NAME_SIZE_MSFT];
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrRenderModelAssetDataEXT
+	public unsafe partial struct XrControllerModelPropertiesMSFT
 	{
 		public XrStructureType type;
 		public void* next;
-		public uint bufferCapacityInput;
-		public uint bufferCountOutput;
-		public byte* buffer;
+		public uint nodeCapacityInput;
+		public uint nodeCountOutput;
+		public XrControllerModelNodePropertiesMSFT* nodeProperties;
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrRenderModelAssetPropertiesGetInfoEXT
+	public unsafe partial struct XrControllerModelNodeStateMSFT
 	{
 		public XrStructureType type;
 		public void* next;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrRenderModelAssetNodePropertiesEXT
-	{
-		public fixed byte uniqueName[(int)OpenXRNative.XR_MAX_RENDER_MODEL_ASSET_NODE_NAME_SIZE_EXT];
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrRenderModelAssetPropertiesEXT
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint nodePropertyCount;
-		public XrRenderModelAssetNodePropertiesEXT* nodeProperties;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrRenderModelStateGetInfoEXT
-	{
-		public XrStructureType type;
-		public void* next;
-		public long displayTime;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrRenderModelNodeStateEXT
-	{
 		public XrPosef nodePose;
-		public XrBool32 isVisible;
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrRenderModelStateEXT
+	public unsafe partial struct XrControllerModelStateMSFT
 	{
 		public XrStructureType type;
 		public void* next;
-		public uint nodeStateCount;
-		public XrRenderModelNodeStateEXT* nodeStates;
+		public uint nodeCapacityInput;
+		public uint nodeCountOutput;
+		public XrControllerModelNodeStateMSFT* nodeStates;
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrInteractionRenderModelIdsEnumerateInfoEXT
+	public unsafe partial struct XrHandMeshSpaceCreateInfoMSFT
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrHandPoseTypeMSFT handPoseType;
+		public XrPosef poseInHandMeshSpace;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrHandMeshUpdateInfoMSFT
+	{
+		public XrStructureType type;
+		public void* next;
+		public long time;
+		public XrHandPoseTypeMSFT handPoseType;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrHandMeshMSFT
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrBool32 isActive;
+		public XrBool32 indexBufferChanged;
+		public XrBool32 vertexBufferChanged;
+		public XrHandMeshIndexBufferMSFT indexBuffer;
+		public XrHandMeshVertexBufferMSFT vertexBuffer;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrHandMeshIndexBufferMSFT
+	{
+		public uint indexBufferKey;
+		public uint indexCapacityInput;
+		public uint indexCountOutput;
+		public uint* indices;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrHandMeshVertexBufferMSFT
+	{
+		public long vertexUpdateTime;
+		public uint vertexCapacityInput;
+		public uint vertexCountOutput;
+		public XrHandMeshVertexMSFT* vertices;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrHandMeshVertexMSFT
+	{
+		public XrVector3f position;
+		public XrVector3f normal;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSystemHandTrackingMeshPropertiesMSFT
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrBool32 supportsHandTrackingMesh;
+		public uint maxHandMeshIndexCount;
+		public uint maxHandMeshVertexCount;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrHandPoseTypeInfoMSFT
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrHandPoseTypeMSFT handPoseType;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrHolographicWindowAttachmentMSFT
+	{
+		public XrStructureType type;
+		public void* next;
+		public IntPtr holographicSpace;
+		public IntPtr coreWindow;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSceneMarkerMSFT
+	{
+		public XrSceneMarkerTypeMSFT markerType;
+		public long lastSeenTime;
+		public XrOffset2Df center;
+		public XrExtent2Df size;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSceneMarkersMSFT
+	{
+		public XrStructureType type;
+		public void* next;
+		public uint sceneMarkerCapacityInput;
+		public XrSceneMarkerMSFT* sceneMarkers;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSceneMarkerTypeFilterMSFT
+	{
+		public XrStructureType type;
+		public void* next;
+		public uint markerTypeCount;
+		public XrSceneMarkerTypeMSFT* markerTypes;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSceneMarkerQRCodeMSFT
+	{
+		public XrSceneMarkerQRCodeSymbolTypeMSFT symbolType;
+		public byte version;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSceneMarkerQRCodesMSFT
+	{
+		public XrStructureType type;
+		public void* next;
+		public uint qrCodeCapacityInput;
+		public XrSceneMarkerQRCodeMSFT* qrCodes;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrUuidMSFT
+	{
+		public byte bytes_0;
+		public byte bytes_1;
+		public byte bytes_2;
+		public byte bytes_3;
+		public byte bytes_4;
+		public byte bytes_5;
+		public byte bytes_6;
+		public byte bytes_7;
+		public byte bytes_8;
+		public byte bytes_9;
+		public byte bytes_10;
+		public byte bytes_11;
+		public byte bytes_12;
+		public byte bytes_13;
+		public byte bytes_14;
+		public byte bytes_15;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSceneObserverCreateInfoMSFT
 	{
 		public XrStructureType type;
 		public void* next;
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrInteractionRenderModelSubactionPathInfoEXT
+	public unsafe partial struct XrSceneCreateInfoMSFT
 	{
 		public XrStructureType type;
 		public void* next;
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrInteractionRenderModelTopLevelUserPathGetInfoEXT
+	public unsafe partial struct XrNewSceneComputeInfoMSFT
 	{
 		public XrStructureType type;
 		public void* next;
-		public uint topLevelUserPathCount;
-		public XrPath* topLevelUserPaths;
+		public uint requestedFeatureCount;
+		public XrSceneComputeFeatureMSFT* requestedFeatures;
+		public XrSceneComputeConsistencyMSFT consistency;
+		public XrSceneBoundsMSFT bounds;
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrEventDataInteractionRenderModelsChangedEXT
+	public unsafe partial struct XrVisualMeshComputeLodInfoMSFT
 	{
 		public XrStructureType type;
 		public void* next;
+		public XrMeshComputeLodMSFT lod;
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSystemSpatialSensingPropertiesBD
+	public unsafe partial struct XrSceneSphereBoundMSFT
+	{
+		public XrVector3f center;
+		public float radius;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSceneOrientedBoxBoundMSFT
+	{
+		public XrPosef pose;
+		public XrVector3f extents;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSceneFrustumBoundMSFT
+	{
+		public XrPosef pose;
+		public XrFovf fov;
+		public float farDistance;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSceneBoundsMSFT
+	{
+		public XrSpace space;
+		public long time;
+		public uint sphereCount;
+		public XrSceneSphereBoundMSFT* spheres;
+		public uint boxCount;
+		public XrSceneOrientedBoxBoundMSFT* boxes;
+		public uint frustumCount;
+		public XrSceneFrustumBoundMSFT* frustums;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSceneComponentMSFT
+	{
+		public XrSceneComponentTypeMSFT componentType;
+		public XrUuidMSFT id;
+		public XrUuidMSFT parentId;
+		public long updateTime;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSceneComponentsMSFT
 	{
 		public XrStructureType type;
 		public void* next;
-		public XrBool32 supportsSpatialSensing;
+		public uint componentCapacityInput;
+		public uint componentCountOutput;
+		public XrSceneComponentMSFT* components;
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialEntityComponentGetInfoBD
+	public unsafe partial struct XrSceneComponentsGetInfoMSFT
 	{
 		public XrStructureType type;
 		public void* next;
-		public XrSpatialEntityIdBD entityId;
-		public XrSpatialEntityComponentTypeBD componentType;
+		public XrSceneComponentTypeMSFT componentType;
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialEntityComponentDataBaseHeaderBD
+	public unsafe partial struct XrSceneComponentLocationMSFT
+	{
+		public ulong flags;
+		public XrPosef pose;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSceneComponentLocationsMSFT
 	{
 		public XrStructureType type;
 		public void* next;
+		public uint locationCount;
+		public XrSceneComponentLocationMSFT* locations;
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialEntityLocationGetInfoBD
+	public unsafe partial struct XrSceneComponentsLocateInfoMSFT
 	{
 		public XrStructureType type;
 		public void* next;
 		public XrSpace baseSpace;
+		public long time;
+		public uint componentIdCount;
+		public XrUuidMSFT* componentIds;
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialEntityComponentDataLocationBD
+	public unsafe partial struct XrSceneObjectMSFT
+	{
+		public XrSceneObjectTypeMSFT objectType;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSceneObjectsMSFT
 	{
 		public XrStructureType type;
 		public void* next;
-		public XrSpaceLocation location;
+		public uint sceneObjectCount;
+		public XrSceneObjectMSFT* sceneObjects;
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialEntityComponentDataSemanticBD
+	public unsafe partial struct XrSceneComponentParentFilterInfoMSFT
 	{
 		public XrStructureType type;
 		public void* next;
-		public uint labelCapacityInput;
-		public uint labelCountOutput;
-		public XrSemanticLabelBD* labels;
+		public XrUuidMSFT parentId;
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialEntityComponentDataBoundingBox2DBD
+	public unsafe partial struct XrSceneObjectTypesFilterInfoMSFT
 	{
 		public XrStructureType type;
 		public void* next;
-		public XrRect2Df boundingBox2D;
+		public uint objectTypeCount;
+		public XrSceneObjectTypeMSFT* objectTypes;
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialEntityComponentDataPolygonBD
+	public unsafe partial struct XrScenePlaneMSFT
+	{
+		public XrScenePlaneAlignmentTypeMSFT alignment;
+		public XrExtent2Df size;
+		public ulong meshBufferId;
+		public XrBool32 supportsIndicesUint16;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrScenePlanesMSFT
 	{
 		public XrStructureType type;
 		public void* next;
-		public uint vertexCapacityInput;
-		public uint vertexCountOutput;
-		public XrVector2f* vertices;
+		public uint scenePlaneCount;
+		public XrScenePlaneMSFT* scenePlanes;
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialEntityComponentDataBoundingBox3DBD
+	public unsafe partial struct XrScenePlaneAlignmentFilterInfoMSFT
 	{
 		public XrStructureType type;
 		public void* next;
-		public XrBoxf boundingBox3D;
+		public uint alignmentCount;
+		public XrScenePlaneAlignmentTypeMSFT* alignments;
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialEntityComponentDataTriangleMeshBD
+	public unsafe partial struct XrSceneMeshMSFT
+	{
+		public ulong meshBufferId;
+		public XrBool32 supportsIndicesUint16;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSceneMeshesMSFT
+	{
+		public XrStructureType type;
+		public void* next;
+		public uint sceneMeshCount;
+		public XrSceneMeshMSFT* sceneMeshes;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSceneMeshBuffersGetInfoMSFT
+	{
+		public XrStructureType type;
+		public void* next;
+		public ulong meshBufferId;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSceneMeshBuffersMSFT
+	{
+		public XrStructureType type;
+		public void* next;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSceneMeshVertexBufferMSFT
 	{
 		public XrStructureType type;
 		public void* next;
 		public uint vertexCapacityInput;
 		public uint vertexCountOutput;
 		public XrVector3f* vertices;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSceneMeshIndicesUint32MSFT
+	{
+		public XrStructureType type;
+		public void* next;
+		public uint indexCapacityInput;
+		public uint indexCountOutput;
+		public uint* indices;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSceneMeshIndicesUint16MSFT
+	{
+		public XrStructureType type;
+		public void* next;
 		public uint indexCapacityInput;
 		public uint indexCountOutput;
 		public ushort* indices;
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialEntityComponentDataSphereBD
+	public unsafe partial struct XrSerializedSceneFragmentDataGetInfoMSFT
 	{
 		public XrStructureType type;
 		public void* next;
-		public XrSpheref sphere;
+		public XrUuidMSFT sceneFragmentId;
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSenseDataProviderCreateInfoBD
+	public unsafe partial struct XrDeserializeSceneFragmentMSFT
 	{
-		public XrStructureType type;
-		public void* next;
-		public XrSenseDataProviderTypeBD providerType;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSenseDataProviderStartInfoBD
-	{
-		public XrStructureType type;
-		public void* next;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrEventDataSenseDataProviderStateChangedBD
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrSenseDataProviderBD provider;
-		public XrSenseDataProviderStateBD newState;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrEventDataSenseDataUpdatedBD
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrSenseDataProviderBD provider;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSenseDataQueryInfoBD
-	{
-		public XrStructureType type;
-		public void* next;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSenseDataFilterUuidBD
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint uuidCount;
-		public XrUuid* uuids;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSenseDataFilterSemanticBD
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint labelCount;
-		public XrSemanticLabelBD* labels;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSenseDataQueryCompletionBD
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrResult futureResult;
-		public XrSenseDataSnapshotBD snapshot;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrQueriedSenseDataGetInfoBD
-	{
-		public XrStructureType type;
-		public void* next;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrQueriedSenseDataBD
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint stateCapacityInput;
-		public uint stateCountOutput;
-		public XrSpatialEntityStateBD* states;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialEntityStateBD
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrSpatialEntityIdBD entityId;
-		public long lastUpdateTime;
-		public XrUuid uuid;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialEntityAnchorCreateInfoBD
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrSenseDataSnapshotBD snapshot;
-		public XrSpatialEntityIdBD entityId;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrAnchorSpaceCreateInfoBD
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrAnchorBD anchor;
-		public XrPosef poseInAnchorSpace;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSystemSpatialAnchorPropertiesBD
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrBool32 supportsSpatialAnchor;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialAnchorCreateInfoBD
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrSpace space;
-		public XrPosef pose;
-		public long time;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialAnchorCreateCompletionBD
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrResult futureResult;
-		public XrUuid uuid;
-		public XrAnchorBD anchor;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialAnchorPersistInfoBD
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrPersistenceLocationBD location;
-		public XrAnchorBD anchor;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialAnchorUnpersistInfoBD
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrPersistenceLocationBD location;
-		public XrAnchorBD anchor;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSystemSpatialAnchorSharingPropertiesBD
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrBool32 supportsSpatialAnchorSharing;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialAnchorShareInfoBD
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrAnchorBD anchor;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSharedSpatialAnchorDownloadInfoBD
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrUuid uuid;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSystemSpatialMeshPropertiesBD
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrBool32 supportsSpatialMesh;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSenseDataProviderCreateInfoSpatialMeshBD
-	{
-		public XrStructureType type;
-		public void* next;
-		public ulong configFlags;
-		public XrSpatialMeshLodBD lod;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSystemLightEstimationPropertiesBD
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrBool32 supportsLightEstimation;
-		public XrBool32 supportsEnvironmentTexture;
-		public XrBool32 supportsSphericalHarmonics;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSenseDataProviderCreateInfoLightEstimationBD
-	{
-		public XrStructureType type;
-		public void* next;
-		public ulong createFlags;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrEnvironmentTextureCreateConfigInfoBD
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrEnvironmentTexturePixelFormatBD pixelFormat;
-		public XrEnvironmentTextureResolutionBD resolution;
-		public XrEnvironmentTextureTransferTypeBD transferType;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrLightEstimationDataEnvironmentTextureRawBD
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrEnvironmentTexturePixelFormatBD pixelFormat;
-		public uint cubemapFaceBufferSize;
-		public byte* rightCubemapFaceBuffer;
-		public byte* leftCubemapFaceBuffer;
-		public byte* topCubemapFaceBuffer;
-		public byte* bottomCubemapFaceBuffer;
-		public byte* frontCubemapFaceBuffer;
-		public byte* backCubemapFaceBuffer;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrLightEstimationDataSphericalHarmonicsBD
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrSphericalHarmonicsKindBD kind;
-		public uint coefficientCapacityInput;
-		public uint coefficientCountOutput;
-		public float* coefficients;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialEntityComponentDataLightEstimationBD
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrBool32 isValid;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSystemSpatialScenePropertiesBD
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrBool32 supportsSpatialScene;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSceneCaptureInfoBD
-	{
-		public XrStructureType type;
-		public void* next;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSystemSpatialPlanePropertiesBD
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrBool32 supportsSpatialPlane;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialEntityComponentDataPlaneOrientationBD
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrPlaneOrientationBD orientation;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSenseDataFilterPlaneOrientationBD
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint orientationCount;
-		public XrPlaneOrientationBD* orientations;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSystemDynamicObjectTrackingPropertiesBD
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrBool32 supportsDynamicObjectTracking;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSenseDataProviderCreateInfoDynamicObjectBD
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint trackingTypeCount;
-		public XrDynamicObjectTypeBD* trackingTypes;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialEntityComponentDataDynamicObjectBD
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrDynamicObjectDataBD data;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrDynamicObjectDataBD
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrDynamicObjectTypeBD objectType;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSenseDataFilterDynamicObjectTypeBD
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint typeCount;
-		public XrDynamicObjectTypeBD* types;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSystemDynamicObjectKeyboardPropertiesBD
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrBool32 supportsDynamicObjectKeyboard;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSystemDynamicObjectMousePropertiesBD
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrBool32 supportsDynamicObjectMouse;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSystemSimultaneousHandsAndControllersPropertiesMETA
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrBool32 supportsSimultaneousHandsAndControllers;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSimultaneousHandsAndControllersTrackingResumeInfoMETA
-	{
-		public XrStructureType type;
-		public void* next;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSimultaneousHandsAndControllersTrackingPauseInfoMETA
-	{
-		public XrStructureType type;
-		public void* next;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrLoaderInitInfoPropertiesEXT
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint propertyValueCount;
-		public XrLoaderInitPropertyValueEXT* propertyValues;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrLoaderInitPropertyValueEXT
-	{
-		public byte* name;
-		public byte* value;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialCapabilityConfigurationDepthRaycastANDROID
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrSpatialCapabilityEXT capability;
-		public uint enabledComponentCount;
-		public XrSpatialComponentTypeEXT* enabledComponents;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialRaycastInfoANDROID
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrSpace space;
-		public long time;
-		public XrVector3f origin;
-		public XrVector3f direction;
-		public float maxDistance;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialRaycastResultDataANDROID
-	{
-		public XrPosef hitPose;
-		public float distanceSquared;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialComponentRaycastResultListANDROID
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint raycastResultCount;
-		public XrSpatialRaycastResultDataANDROID* raycastResults;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialRaycastSnapshotCreateInfoANDROID
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint componentTypeCount;
-		public XrSpatialComponentTypeEXT* componentTypes;
-		public XrSpatialRaycastInfoANDROID* raycastInfo;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialCapabilityConfigurationArucoMarkerEXT
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrSpatialCapabilityEXT capability;
-		public uint enabledComponentCount;
-		public XrSpatialComponentTypeEXT* enabledComponents;
-		public XrSpatialMarkerArucoDictEXT arUcoDict;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialCapabilityConfigurationAprilTagEXT
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrSpatialCapabilityEXT capability;
-		public uint enabledComponentCount;
-		public XrSpatialComponentTypeEXT* enabledComponents;
-		public XrSpatialMarkerAprilTagDictEXT aprilDict;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialCapabilityConfigurationQrCodeEXT
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrSpatialCapabilityEXT capability;
-		public uint enabledComponentCount;
-		public XrSpatialComponentTypeEXT* enabledComponents;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialCapabilityConfigurationMicroQrCodeEXT
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrSpatialCapabilityEXT capability;
-		public uint enabledComponentCount;
-		public XrSpatialComponentTypeEXT* enabledComponents;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialMarkerSizeEXT
-	{
-		public XrStructureType type;
-		public void* next;
-		public float markerSideLength;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialMarkerStaticOptimizationEXT
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrBool32 optimizeForStaticMarker;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialMarkerDataEXT
-	{
-		public XrSpatialCapabilityEXT capability;
-		public uint markerId;
-		public XrSpatialBufferEXT data;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialComponentMarkerListEXT
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint markerCount;
-		public XrSpatialMarkerDataEXT* markers;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrExtent3DiMETA
-	{
-		public int width;
-		public int height;
-		public int depth;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrTilePropertiesMETA
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrExtent3DiMETA tileDimensions;
-		public XrExtent2Di apronDimensions;
-		public XrOffset2Di origin;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrTilePropertiesHintMETA
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint propertiesCount;
-		public XrTilePropertiesMETA* properties;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSystemFacialSimulationPropertiesBD
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrBool32 supportsFaceTracking;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrFaceTrackerCreateInfoBD
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrFacialSimulationModeBD mode;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrFacialSimulationDataGetInfoBD
-	{
-		public XrStructureType type;
-		public void* next;
-		public long time;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrFacialSimulationDataBD
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint faceExpressionWeightCount;
-		public float* faceExpressionWeights;
-		public XrBool32 isUpperFaceDataValid;
-		public XrBool32 isLowerFaceDataValid;
-		public long time;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrLipExpressionDataBD
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint lipsyncExpressionWeightCount;
-		public float* lipsyncExpressionWeights;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSystemGeospatialPropertiesANDROID
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrBool32 supportsGeospatial;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrGeospatialTrackerCreateInfoANDROID
-	{
-		public XrStructureType type;
-		public void* next;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrEventDataGeospatialTrackerStateChangedANDROID
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrGeospatialTrackerANDROID geospatialTracker;
-		public XrGeospatialTrackerStateANDROID state;
-		public XrResult initializationResult;
-		public long time;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrGeospatialPoseANDROID
-	{
-		public XrQuaternionf eastUpSouthOrientation;
-		public double latitude;
-		public double longitude;
-		public double altitude;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrGeospatialPoseFromPoseLocateInfoANDROID
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrSpace space;
-		public long time;
-		public XrPosef pose;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrGeospatialPoseResultANDROID
-	{
-		public XrStructureType type;
-		public void* next;
-		public ulong poseFlags;
-		public XrGeospatialPoseANDROID geospatialPose;
-		public double horizontalAccuracy;
-		public double verticalAccuracy;
-		public double orientationYawAccuracy;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrGeospatialPoseLocateInfoANDROID
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrSpace space;
-		public long time;
-		public XrGeospatialPoseANDROID geospatialPose;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrVPSAvailabilityCheckCompletionANDROID
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrResult futureResult;
-		public XrVPSAvailabilityANDROID availability;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSystemGeospatialAnchorPropertiesANDROID
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint maxSurfaceAnchorCount;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrGeospatialTrackerAnchorTrackingInfoANDROID
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrBool32 shouldTrackPlanes;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrGeospatialAnchorCreateInfoANDROID
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrGeospatialTrackerANDROID geospatialTracker;
-		public XrGeospatialPoseANDROID geospatialPose;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSurfaceAnchorCreateInfoANDROID
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrGeospatialTrackerANDROID geospatialTracker;
-		public XrSurfaceAnchorTypeANDROID surfaceAnchorType;
-		public XrQuaternionf eastUpSouthOrientation;
-		public double latitude;
-		public double longitude;
-		public double altitudeRelativeToSurface;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSurfaceAnchorCreateCompletionANDROID
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrResult futureResult;
-		public XrSpatialEntityIdEXT anchorEntityId;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSystemImageTrackingPropertiesANDROID
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrBool32 supportsImageTracking;
-		public XrBool32 supportsPhysicalSizeEstimation;
-		public uint maxTrackedImageCount;
-		public uint maxLoadedImageCount;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrTrackableImageDatabaseEntryANDROID
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrTrackableImageTrackingModeANDROID trackingMode;
-		public float physicalWidth;
-		public uint imageWidth;
-		public uint imageHeight;
-		public XrTrackableImageFormatANDROID format;
 		public uint bufferSize;
 		public byte* buffer;
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrTrackableImageDatabaseCreateInfoANDROID
+	public unsafe partial struct XrSceneDeserializeInfoMSFT
 	{
 		public XrStructureType type;
 		public void* next;
-		public uint entryCount;
-		public XrTrackableImageDatabaseEntryANDROID* entries;
+		public uint fragmentCount;
+		public XrDeserializeSceneFragmentMSFT* fragments;
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrCreateTrackableImageDatabaseCompletionANDROID
+	public unsafe partial struct XrSecondaryViewConfigurationSessionBeginInfoMSFT
 	{
 		public XrStructureType type;
 		public void* next;
-		public XrResult futureResult;
-		public XrTrackableImageDatabaseANDROID database;
+		public uint viewConfigurationCount;
+		public XrViewConfigurationType* enabledViewConfigurationTypes;
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrTrackableImageConfigurationANDROID
+	public unsafe partial struct XrSecondaryViewConfigurationStateMSFT
 	{
 		public XrStructureType type;
 		public void* next;
-		public uint databaseCount;
-		public XrTrackableImageDatabaseANDROID* databases;
+		public XrViewConfigurationType viewConfigurationType;
+		public XrBool32 active;
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrTrackableImageANDROID
+	public unsafe partial struct XrSecondaryViewConfigurationFrameStateMSFT
 	{
 		public XrStructureType type;
 		public void* next;
-		public XrTrackingStateANDROID trackingState;
-		public long lastUpdatedTime;
-		public XrTrackableImageDatabaseANDROID database;
-		public uint databaseEntryIndex;
-		public XrPosef centerPose;
-		public XrExtent2Df extents;
+		public uint viewConfigurationCount;
+		public XrSecondaryViewConfigurationStateMSFT* viewConfigurationStates;
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrEventDataImageTrackingLostANDROID
+	public unsafe partial struct XrSecondaryViewConfigurationFrameEndInfoMSFT
 	{
 		public XrStructureType type;
 		public void* next;
-		public long time;
+		public uint viewConfigurationCount;
+		public XrSecondaryViewConfigurationLayerInfoMSFT* viewConfigurationLayersInfo;
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialCapabilityConfigurationObjectTrackingANDROID
+	public unsafe partial struct XrSecondaryViewConfigurationLayerInfoMSFT
 	{
 		public XrStructureType type;
 		public void* next;
-		public XrSpatialCapabilityEXT capability;
-		public uint enabledComponentCount;
-		public XrSpatialComponentTypeEXT* enabledComponents;
-		public uint activeSemanticLabelCount;
-		public XrSpatialObjectSemanticLabelANDROID* activeSemanticLabels;
+		public XrViewConfigurationType viewConfigurationType;
+		public XrEnvironmentBlendMode environmentBlendMode;
+		public uint layerCount;
+		public XrCompositionLayerBaseHeader** layers;
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialComponentObjectSemanticLabelListANDROID
+	public unsafe partial struct XrSecondaryViewConfigurationSwapchainCreateInfoMSFT
 	{
 		public XrStructureType type;
 		public void* next;
-		public uint semanticLabelCount;
-		public XrSpatialObjectSemanticLabelANDROID* semanticLabels;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialAnchorParentANDROID
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrSpatialEntityIdEXT parentId;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialAnchorSpaceFromIdCreateInfoANDROID
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrSpatialEntityIdEXT anchorEntityId;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialDiscoveryUniqueEntitiesFilterANDROID
-	{
-		public XrStructureType type;
-		public void* next;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialComponentSubsumedByListANDROID
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint subsumedUniqueIdCount;
-		public XrSpatialEntityIdEXT* subsumedUniqueIds;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrEventDataViewConfigurationViewsChangedEXT
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrSystemId systemId;
 		public XrViewConfigurationType viewConfigurationType;
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrBatteryStateDisplayEXT
+	public unsafe partial struct XrSpatialAnchorCreateInfoMSFT
 	{
 		public XrStructureType type;
 		public void* next;
-		public ulong stateFlags;
-		public float batteryLevel;
+		public XrSpace space;
+		public XrPosef pose;
+		public long time;
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSystemEnvironmentRaycastPropertiesMETA
+	public unsafe partial struct XrSpatialAnchorSpaceCreateInfoMSFT
 	{
 		public XrStructureType type;
 		public void* next;
-		public XrBool32 supportsEnvironmentRaycast;
+		public XrSpatialAnchorMSFT anchor;
+		public XrPosef poseInAnchorSpace;
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrEnvironmentRaycasterCreateInfoMETA
+	public unsafe partial struct XrSpatialAnchorPersistenceNameMSFT
+	{
+		public fixed byte name[(int)OpenXRNative.XR_MAX_SPATIAL_ANCHOR_NAME_SIZE_MSFT];
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialAnchorPersistenceInfoMSFT
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrSpatialAnchorPersistenceNameMSFT spatialAnchorPersistenceName;
+		public XrSpatialAnchorMSFT spatialAnchor;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialAnchorFromPersistedAnchorCreateInfoMSFT
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrSpatialAnchorStoreConnectionMSFT spatialAnchorStore;
+		public XrSpatialAnchorPersistenceNameMSFT spatialAnchorPersistenceName;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialGraphNodeSpaceCreateInfoMSFT
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrSpatialGraphNodeTypeMSFT nodeType;
+		public fixed byte nodeId[(int)OpenXRNative.XR_GUID_SIZE_MSFT];
+		public XrPosef pose;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialGraphStaticNodeBindingCreateInfoMSFT
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrSpace space;
+		public XrPosef poseInSpace;
+		public long time;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSpatialGraphNodeBindingPropertiesGetInfoMSFT
 	{
 		public XrStructureType type;
 		public void* next;
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrEnvironmentRaycasterCreateCompletionMETA
+	public unsafe partial struct XrSpatialGraphNodeBindingPropertiesMSFT
 	{
 		public XrStructureType type;
 		public void* next;
-		public XrResult futureResult;
-		public XrEnvironmentRaycasterMETA environmentRaycaster;
+		public fixed byte nodeId[(int)OpenXRNative.XR_GUID_SIZE_MSFT];
+		public XrPosef poseInNodeSpace;
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrEnvironmentRaycastFilterBaseHeaderMETA
+	public unsafe partial struct XrExternalCameraIntrinsicsOCULUS
+	{
+		public long lastChangeTime;
+		public XrFovf fov;
+		public float virtualNearPlaneDistance;
+		public float virtualFarPlaneDistance;
+		public XrExtent2Di imageSensorPixelResolution;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrExternalCameraExtrinsicsOCULUS
+	{
+		public long lastChangeTime;
+		public ulong cameraStatusFlags;
+		public XrExternalCameraAttachedToDeviceOCULUS attachedToDevice;
+		public XrPosef relativePose;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrExternalCameraOCULUS
 	{
 		public XrStructureType type;
 		public void* next;
+		public fixed byte name[(int)OpenXRNative.XR_MAX_EXTERNAL_CAMERA_NAME_SIZE_OCULUS];
+		public XrExternalCameraIntrinsicsOCULUS intrinsics;
+		public XrExternalCameraExtrinsicsOCULUS extrinsics;
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrEnvironmentRaycastFilterDistanceMETA
+	public unsafe partial struct XrHandGestureQCOM
+	{
+		public XrHandGestureTypeQCOM gesture;
+		public float gestureRatio;
+		public float flipRatio;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrSystemImageTrackingPropertiesQCOM
 	{
 		public XrStructureType type;
 		public void* next;
-		public float maxDistance;
+		public XrBool32 supportsImageTracking;
+		public XrImageTargetTrackingModeQCOM defaultTrackingMode;
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrEnvironmentRaycastHitGetInfoMETA
+	public unsafe partial struct XrImageTargetDescriptorQCOM
+	{
+		public XrStructureType type;
+		public void* next;
+		public float height;
+		public XrExtent2Di pixelDimensions;
+		public XrImageTargetFormatQCOM format;
+		public uint bufferSize;
+		public byte* buffer;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrImageTrackerCreateInfoQCOM
+	{
+		public XrStructureType type;
+		public void* next;
+		public uint imageTargetDescriptorCount;
+		public XrImageTargetDescriptorQCOM* imageTargetDescriptors;
+		public uint maxTrackedImages;
+		public XrImageTargetQCOM* imageTargets;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrImageTargetTrackingModeInfoQCOM
+	{
+		public XrStructureType type;
+		public void* next;
+		public XrImageTargetTrackingModeQCOM trackingMode;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrTrackedImagesLocateInfoQCOM
 	{
 		public XrStructureType type;
 		public void* next;
 		public XrSpace baseSpace;
 		public long time;
-		public XrVector3f origin;
-		public XrVector3f direction;
-		public uint filterCount;
-		public XrEnvironmentRaycastFilterBaseHeaderMETA* filters;
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrEnvironmentRaycastHitMETA
+	public unsafe partial struct XrTrackedImageLocationQCOM
 	{
-		public XrStructureType type;
-		public void* next;
-		public XrEnvironmentRaycastHitStatusMETA status;
+		public ulong locationFlags;
 		public XrPosef pose;
+		public XrTrackedImageQCOM trackedImage;
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrHandTrackingUnextrapolatedPosesRequestMETA
+	public unsafe partial struct XrTrackedImageVelocityQCOM
+	{
+		public ulong velocityFlags;
+		public XrVector3f linearVelocity;
+		public XrVector3f angularVelocity;
+		public XrTrackedImageQCOM trackedImage;
+	}
+
+	[StructLayout(LayoutKind.Sequential)]
+	public unsafe partial struct XrTrackedImageLocationsQCOM
 	{
 		public XrStructureType type;
 		public void* next;
+		public uint trackedImageLocationCapacityInput;
+		public uint trackedImageLocationCountOutput;
+		public XrTrackedImageLocationQCOM* trackedImageLocations;
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrHandTrackingUnextrapolatedPosesMETA
+	public unsafe partial struct XrTrackedImageVelocitiesQCOM
 	{
 		public XrStructureType type;
 		public void* next;
-		public long captureTime;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrHapticParametricPropertiesEXT
-	{
-		public XrStructureType type;
-		public void* next;
-		public long idealFrameSubmissionRate;
-		public long minimumFirstFrameDuration;
-		public float minFrequencyHz;
-		public float maxFrequencyHz;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrHapticParametricPointEXT
-	{
-		public long time;
-		public float value;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrHapticParametricTransientEXT
-	{
-		public long time;
-		public float amplitude;
-		public float frequency;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrHapticParametricVibrationEXT
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint amplitudePointCount;
-		public XrHapticParametricPointEXT* amplitudePoints;
-		public uint frequencyPointCount;
-		public XrHapticParametricPointEXT* frequencyPoints;
-		public uint transientCount;
-		public XrHapticParametricTransientEXT* transients;
-		public float minFrequencyHz;
-		public float maxFrequencyHz;
-		public XrHapticParametricStreamFrameTypeEXT streamFrameType;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSystemHapticParametricPropertiesEXT
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrBool32 supportsParametricHaptics;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrGoogleCloudAuthInfoBaseHeaderANDROID
-	{
-		public XrStructureType type;
-		public void* next;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrGoogleCloudAuthInfoApiKeyANDROID
-	{
-		public XrStructureType type;
-		public void* next;
-		public byte* apiKey;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrGoogleCloudAuthInfoTokenANDROID
-	{
-		public XrStructureType type;
-		public void* next;
-		public byte* authToken;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrGoogleCloudAuthInfoKeylessANDROID
-	{
-		public XrStructureType type;
-		public void* next;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrGoogleCloudAuthErrorResultANDROID
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrGoogleCloudAuthErrorANDROID error;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrColorSpacesEnumerateInfoSONY
-	{
-		public XrStructureType type;
-		public void* next;
-		public long format;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSwapchainCreateInfoColorSpaceSONY
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrColorSpaceSONY colorSpace;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrAvailableCamerasEnumerateInfoBD
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrCameraPropertiesBD* properties;
-		public XrCameraCapabilitiesBD* capabilities;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrAvailableCameraBD
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrCameraIdBD cameraId;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrCameraPropertiesGetInfoBD
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrCameraIdBD cameraId;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrCameraPropertyBaseHeaderBD
-	{
-		public XrStructureType type;
-		public void* next;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrCameraPropertiesBD
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint propertyCount;
-		public XrCameraPropertyBaseHeaderBD** properties;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrCameraPropertyFacingBD
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrCameraFacingBD facing;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrCameraPropertyPositionBD
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrCameraPositionBD position;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrCameraPropertyCameraTypeBD
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrCameraTypeBD cameraType;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrCameraSupportedCapabilitiesGetInfoBD
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrCameraIdBD id;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrCameraSupportedCapabilityBaseHeaderBD
-	{
-		public XrStructureType type;
-		public void* next;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrCameraSupportedCapabilitiesBD
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint capabilityCount;
-		public XrCameraSupportedCapabilityBaseHeaderBD** capabilities;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrCameraCapabilityBaseHeaderBD
-	{
-		public XrStructureType type;
-		public void* next;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrCameraCapabilitiesBD
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint capabilityCount;
-		public XrCameraCapabilityBaseHeaderBD** capabilities;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrCameraCapabilityTypesEnumerateInfoBD
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrCameraIdBD cameraId;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrCameraCapabilityTypesBD
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint capabilityTypeCapacityInput;
-		public uint capabilityTypeCountOutput;
-		public XrCameraCapabilityTypeBD* capabilityTypes;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrCameraPropertyTypesEnumerateInfoBD
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrCameraIdBD cameraId;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrCameraPropertyTypesBD
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint propertyTypeCapacityInput;
-		public uint propertyTypeCountOutput;
-		public XrCameraPropertyTypeBD* propertyTypes;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrCameraImageResolutionAndFrameRateBD
-	{
-		public XrExtent2Di resolution;
-		public uint frameRate;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrCameraSupportedCapabilityImageResolutionAndFrameRateBD
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint resolutionAndFrameRateCapacityInput;
-		public uint resolutionAndFrameRateCountOutput;
-		public XrCameraImageResolutionAndFrameRateBD* resolutionAndFrameRates;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrCameraCapabilityImageResolutionAndFrameRateBD
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrExtent2Di resolution;
-		public uint frameRate;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrCameraSupportedCapabilityDataTransferTypeBD
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint transferTypeCapacityInput;
-		public uint transferTypeCountOutput;
-		public XrCameraDataTransferTypeBD* transferTypes;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrCameraCapabilityDataTransferTypeBD
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrCameraDataTransferTypeBD transferType;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrCameraSupportedCapabilityImageFormatBD
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint formatCapacityInput;
-		public uint formatCountOutput;
-		public XrCameraImageFormatBD* formats;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrCameraCapabilityImageFormatBD
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrCameraImageFormatBD format;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrCameraSupportedCapabilityCameraModelBD
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint modelCapacityInput;
-		public uint modelCountOutput;
-		public XrCameraModelBD* models;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrCameraCapabilityCameraModelBD
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrCameraModelBD model;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrCameraDeviceCreateInfoBD
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrCameraIdBD cameraId;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrCreateCameraDeviceCompletionBD
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrResult futureResult;
-		public XrCameraDeviceBD device;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrCameraCaptureSessionCreateInfoBD
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrCameraDeviceBD camera;
-		public uint configCount;
-		public XrCameraCapabilityBaseHeaderBD** configs;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrCreateCameraCaptureSessionCompletionBD
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrResult futureResult;
-		public XrCameraCaptureSessionBD captureSession;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrCameraIntrinsicsBD
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrVector2f focalLength;
-		public XrVector2f principalPoint;
-		public XrVector2f fov;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrCameraExtrinsicsBD
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrPosef pose;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrCameraCaptureBeginInfoBD
-	{
-		public XrStructureType type;
-		public void* next;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrCameraImageAcquireInfoBD
-	{
-		public XrStructureType type;
-		public void* next;
-		public long lastCaptureTime;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrCameraImageBD
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrBool32 available;
-		public long captureTime;
-		public XrCameraImageIdBD imageId;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrCameraImageDataBaseHeaderBD
-	{
-		public XrStructureType type;
-		public void* next;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrCameraImageDataRawBufferBD
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint width;
-		public uint height;
-		public uint stride;
-		public uint bytesPerPixel;
-		public uint pixelStride;
-		public uint bufferSize;
-		public byte* buffer;
+		public uint trackedImageVelocityCapacityInput;
+		public uint trackedImageVelocityCountOutput;
+		public XrTrackedImageVelocityQCOM* trackedImageVelocities;
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
@@ -11928,542 +12649,93 @@ namespace Evergine.Bindings.OpenXR
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrTrackableTrackerCreateInfoANDROID
+	public unsafe partial struct XrColorSpacesEnumerateInfoSONY
 	{
 		public XrStructureType type;
 		public void* next;
-		public XrTrackableTypeANDROID trackableType;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrTrackableGetInfoANDROID
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrTrackableANDROID trackable;
-		public XrSpace baseSpace;
-		public long time;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrTrackablePlaneANDROID
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrTrackingStateANDROID trackingState;
-		public XrPosef centerPose;
-		public XrExtent2Df extents;
-		public XrPlaneTypeANDROID planeType;
-		public XrPlaneLabelANDROID planeLabel;
-		public XrTrackableANDROID subsumedByPlane;
-		public long lastUpdatedTime;
-		public uint vertexCapacityInput;
-		public uint* vertexCountOutput;
-		public XrVector2f* vertices;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrAnchorSpaceCreateInfoANDROID
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrSpace space;
-		public long time;
-		public XrPosef pose;
-		public XrTrackableANDROID trackable;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSystemTrackablesPropertiesANDROID
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrBool32 supportsAnchor;
-		public uint maxAnchors;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrAppConsumedSwapchainCreateInfoEXT
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrAppConsumedSwapchainKindEXT kind;
-		public ulong usageFlags;
 		public long format;
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrAppConsumedSwapchainPropertiesEXT
+	public unsafe partial struct XrSwapchainCreateInfoColorSpaceSONY
 	{
 		public XrStructureType type;
 		public void* next;
-		public ulong usageFlags;
-		public long format;
-		public uint sampleCount;
-		public uint width;
-		public uint height;
-		public uint faceCount;
-		public uint arraySize;
-		public uint mipCount;
+		public XrColorSpaceSONY colorSpace;
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrAppConsumedSwapchainImageAcquireInfoEXT
+	public unsafe partial struct XrInteractionProfileAnalogThresholdVALVE
 	{
 		public XrStructureType type;
 		public void* next;
+		public XrAction action;
+		public XrPath binding;
+		public float onThreshold;
+		public float offThreshold;
+		public XrHapticBaseHeader* onHaptic;
+		public XrHapticBaseHeader* offHaptic;
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrAppConsumedSwapchainImageStateEXT
+	public unsafe partial struct XrCompositionLayerDepthTestVARJO
 	{
 		public XrStructureType type;
 		public void* next;
-		public XrBool32 ready;
-		public XrBool32 unchanged;
-		public uint imageIndex;
+		public float depthTestRangeNearZ;
+		public float depthTestRangeFarZ;
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrAppConsumedSwapchainImageReleaseInfoEXT
+	public unsafe partial struct XrViewLocateFoveatedRenderingVARJO
 	{
 		public XrStructureType type;
 		public void* next;
+		public XrBool32 foveatedRenderingActive;
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSwapchainFormatsEnumerateInfoEXT
+	public unsafe partial struct XrFoveatedViewConfigurationViewVARJO
 	{
 		public XrStructureType type;
 		public void* next;
+		public XrBool32 foveatedRenderingActive;
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialContainerCreateInfoEXT
+	public unsafe partial struct XrSystemFoveatedRenderingPropertiesVARJO
 	{
 		public XrStructureType type;
 		public void* next;
-		public XrSpatialContainerGraphicsPresentationEXT graphicsPresentation;
-		public XrExtent3Df suggestedBounds;
+		public XrBool32 supportsFoveatedRendering;
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialContainerSpaceCreateInfoEXT
+	public unsafe partial struct XrSystemMarkerTrackingPropertiesVARJO
 	{
 		public XrStructureType type;
 		public void* next;
-		public XrSpatialContainerEXT spatialContainer;
+		public XrBool32 supportsMarkerTracking;
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrEventDataSpatialContainerClosedEXT
+	public unsafe partial struct XrEventDataMarkerTrackingUpdateVARJO
 	{
 		public XrStructureType type;
 		public void* next;
-		public XrSpatialContainerEXT spatialContainer;
+		public ulong markerId;
+		public XrBool32 isActive;
+		public XrBool32 isPredicted;
+		public long time;
 	}
 
 	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSystemSpatialContainerPropertiesEXT
+	public unsafe partial struct XrMarkerSpaceCreateInfoVARJO
 	{
 		public XrStructureType type;
 		public void* next;
-		public uint maxSpatialContainerCount;
-		public XrBool32 supportsBounded;
-		public XrBool32 supportsImmersive;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialContainerBoundsEXT
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrExtent3Df bounds;
-		public XrBool32 infiniteBounds;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrEventDataSpatialContainerBoundsChangedEXT
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrSpatialContainerEXT spatialContainer;
-		public XrExtent3Df bounds;
-		public XrBool32 infiniteBounds;
-		public XrSpatialContainerBoundsModeEXT boundsMode;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialContainerBoundsGetInfoEXT
-	{
-		public XrStructureType type;
-		public void* next;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialContainerStateGetInfoEXT
-	{
-		public XrStructureType type;
-		public void* next;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialContainerVisibleRequestInfoEXT
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrBool32 visible;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrEventDataSpatialContainerVisibleChangedEXT
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrSpatialContainerEXT spatialContainer;
-		public XrBool32 visible;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrEventDataSpatialContainerVisibleRequestDeniedEXT
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrSpatialContainerEXT spatialContainer;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrEventDataSpatialContainerInteractableChangedEXT
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrSpatialContainerEXT spatialContainer;
-		public XrBool32 interactable;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialContainerBoundsModeRequestInfoEXT
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrSpatialContainerBoundsModeEXT boundsMode;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrEventDataSpatialContainerBoundsModeRequestDeniedEXT
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrSpatialContainerEXT spatialContainer;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialContainerStateEXT
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrBool32 visible;
-		public XrBool32 interactable;
-		public XrSpatialContainerBoundsModeEXT boundsMode;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSessionCreateInfoSpatialContainersEXT
-	{
-		public XrStructureType type;
-		public void* next;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialContainerBeginInfoEXT
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrSpatialContainerEXT spatialContainer;
-		public XrViewConfigurationType primaryViewConfigurationType;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialContainerEndInfoEXT
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrSpatialContainerEXT spatialContainer;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialContainerViewLocateInfoEXT
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrViewConfigurationType viewConfigurationType;
-		public XrSpace space;
-		public XrSpatialContainerEXT spatialContainer;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialContainerViewsLocateInfoEXT
-	{
-		public XrStructureType type;
-		public void* next;
-		public long displayTime;
-		public uint viewLocateInfoCount;
-		public XrSpatialContainerViewLocateInfoEXT* viewLocateInfos;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialContainerViewStateEXT
-	{
-		public XrStructureType type;
-		public void* next;
-		public ulong viewStateFlags;
-		public XrViewConfigurationType viewConfigurationType;
-		public XrBool32 shouldSubmitLayers;
-		public XrExtent2Di recommendedImageExtent;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialContainerLayerEXT
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrSpatialContainerEXT spatialContainer;
-		public XrBool32 retainPreviousSubmission;
-		public uint layerCount;
-		public XrCompositionLayerBaseHeader** layers;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialContainerLayerFrameEndInfoEXT
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint containerLayerCount;
-		public XrSpatialContainerLayerEXT* containerLayers;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialContainerCompositionLayerViewConfigurationEXT
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrViewConfigurationType viewConfigurationType;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialContainerLayerVolumeClippingEXT
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrSpatialContainerVolumeClippingEXT volumeClipping;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialFilterArchetypeEXT
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrSpatialArchetypeIdEXT archetype;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialReferenceImagePlaneEXT
-	{
-		public uint bufferSize;
-		public byte* buffer;
-		public uint rowStride;
-		public uint pixelStride;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialReferenceImageEXT
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint width;
-		public uint height;
-		public XrSpatialReferenceImageFormatEXT format;
-		public uint planeCount;
-		public XrSpatialReferenceImagePlaneEXT* planes;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialImageStaticOptimizationEXT
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrBool32 optimizeForStaticImage;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialImageSizeEXT
-	{
-		public XrStructureType type;
-		public void* next;
-		public float physicalWidth;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialCapabilityConfigurationImageTrackingEXT
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrSpatialCapabilityEXT capability;
-		public uint enabledComponentCount;
-		public XrSpatialComponentTypeEXT* enabledComponents;
-		public uint imageTrackingDatabaseCount;
-		public XrSpatialImageTrackingDatabaseEXT* imageTrackingDatabases;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialImageTrackingDatabaseCreateInfoEXT
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint spatialReferenceImageCount;
-		public XrSpatialReferenceImageEXT* spatialReferenceImages;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialImage2DDataEXT
-	{
-		public XrSpatialImageTrackingDatabaseEXT imageTrackingDatabase;
-		public uint referenceImageIndex;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialComponentImage2DListEXT
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint imageCount;
-		public XrSpatialImage2DDataEXT* images;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrCreateSpatialImageTrackingDatabaseCompletionEXT
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrResult futureResult;
-		public XrSpatialImageTrackingDatabaseEXT database;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialCapabilityConfigurationMeshTrackingEXT
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrSpatialCapabilityEXT capability;
-		public uint enabledComponentCount;
-		public XrSpatialComponentTypeEXT* enabledComponents;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialFeatureTrackWatertightMeshEXT
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrBool32 enableWatertightMeshTracking;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialComponentMesh3DNormalsListEXT
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint meshNormalsCount;
-		public XrSpatialBufferEXT* meshNormals;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialComponentMesh3DVertexSemanticLabelsListEXT
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint meshSemanticLabelsCount;
-		public XrSpatialBufferEXT* meshSemanticLabels;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialComponentMesh3DTriangleSemanticLabelsListEXT
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint meshSemanticLabelsCount;
-		public XrSpatialBufferEXT* meshSemanticLabels;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialCapabilityConfigurationObjectTrackingEXT
-	{
-		public XrStructureType type;
-		public void* next;
-		public XrSpatialCapabilityEXT capability;
-		public uint enabledComponentCount;
-		public XrSpatialComponentTypeEXT* enabledComponents;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialComponentObjectSemanticLabelListEXT
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint semanticLabelCount;
-		public XrSpatialObjectSemanticLabelEXT* semanticLabels;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialComponentKeyboardSemanticLabelListEXT
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint semanticLabelCount;
-		public XrSpatialKeyboardSemanticLabelEXT* semanticLabels;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialComponentMouseSemanticLabelListEXT
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint semanticLabelCount;
-		public XrSpatialMouseSemanticLabelEXT* semanticLabels;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialFeatureObjectSemanticLabelSubsetEXT
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint semanticLabelCount;
-		public XrSpatialObjectSemanticLabelEXT* semanticLabels;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialComponentPlaneSemanticLabel2ListEXT
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint semanticLabelCount;
-		public XrSpatialPlaneSemanticLabel2EXT* semanticLabels;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrSpatialFeaturePlaneSemanticLabel2SubsetEXT
-	{
-		public XrStructureType type;
-		public void* next;
-		public uint semanticLabelCount;
-		public XrSpatialPlaneSemanticLabel2EXT* semanticLabels;
-	}
-
-	[StructLayout(LayoutKind.Sequential)]
-	public unsafe partial struct XrHandGestureQCOM
-	{
-		public XrHandGestureTypeQCOM gesture;
-		public float gestureRatio;
-		public float flipRatio;
+		public ulong markerId;
+		public XrPosef poseInMarkerSpace;
 	}
 
 }

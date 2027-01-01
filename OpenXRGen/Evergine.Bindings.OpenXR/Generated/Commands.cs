@@ -1698,6 +1698,30 @@ namespace Evergine.Bindings.OpenXR
 			=> xrGetFaceExpressionWeights2FB_ptr(faceTracker, expressionInfo, expressionWeights);
 
 		[UnmanagedFunctionPointer(CallConv)]
+		private delegate XrResult xrCreateDynamicObjectTrackerMETADelegate(XrSession session, XrDynamicObjectTrackerCreateInfoMETA* createInfo, XrDynamicObjectTrackerMETA* dynamicObjectTracker);
+		private static xrCreateDynamicObjectTrackerMETADelegate xrCreateDynamicObjectTrackerMETA_ptr;
+		public static XrResult xrCreateDynamicObjectTrackerMETA(XrSession session, XrDynamicObjectTrackerCreateInfoMETA* createInfo, XrDynamicObjectTrackerMETA* dynamicObjectTracker)
+			=> xrCreateDynamicObjectTrackerMETA_ptr(session, createInfo, dynamicObjectTracker);
+
+		[UnmanagedFunctionPointer(CallConv)]
+		private delegate XrResult xrDestroyDynamicObjectTrackerMETADelegate(XrDynamicObjectTrackerMETA dynamicObjectTracker);
+		private static xrDestroyDynamicObjectTrackerMETADelegate xrDestroyDynamicObjectTrackerMETA_ptr;
+		public static XrResult xrDestroyDynamicObjectTrackerMETA(XrDynamicObjectTrackerMETA dynamicObjectTracker)
+			=> xrDestroyDynamicObjectTrackerMETA_ptr(dynamicObjectTracker);
+
+		[UnmanagedFunctionPointer(CallConv)]
+		private delegate XrResult xrSetDynamicObjectTrackedClassesMETADelegate(XrDynamicObjectTrackerMETA dynamicObjectTracker, XrDynamicObjectTrackedClassesSetInfoMETA* setInfo);
+		private static xrSetDynamicObjectTrackedClassesMETADelegate xrSetDynamicObjectTrackedClassesMETA_ptr;
+		public static XrResult xrSetDynamicObjectTrackedClassesMETA(XrDynamicObjectTrackerMETA dynamicObjectTracker, XrDynamicObjectTrackedClassesSetInfoMETA* setInfo)
+			=> xrSetDynamicObjectTrackedClassesMETA_ptr(dynamicObjectTracker, setInfo);
+
+		[UnmanagedFunctionPointer(CallConv)]
+		private delegate XrResult xrGetSpaceDynamicObjectDataMETADelegate(XrSpace space, XrDynamicObjectDataMETA* dynamicObjectData);
+		private static xrGetSpaceDynamicObjectDataMETADelegate xrGetSpaceDynamicObjectDataMETA_ptr;
+		public static XrResult xrGetSpaceDynamicObjectDataMETA(XrSpace space, XrDynamicObjectDataMETA* dynamicObjectData)
+			=> xrGetSpaceDynamicObjectDataMETA_ptr(space, dynamicObjectData);
+
+		[UnmanagedFunctionPointer(CallConv)]
 		private delegate XrResult xrShareSpacesMETADelegate(XrSession session, XrShareSpacesInfoMETA* info, XrAsyncRequestIdFB* requestId);
 		private static xrShareSpacesMETADelegate xrShareSpacesMETA_ptr;
 		public static XrResult xrShareSpacesMETA(XrSession session, XrShareSpacesInfoMETA* info, XrAsyncRequestIdFB* requestId)
@@ -1834,6 +1858,54 @@ namespace Evergine.Bindings.OpenXR
 		private static xrGetRenderModelPoseTopLevelUserPathEXTDelegate xrGetRenderModelPoseTopLevelUserPathEXT_ptr;
 		public static XrResult xrGetRenderModelPoseTopLevelUserPathEXT(XrRenderModelEXT renderModel, XrInteractionRenderModelTopLevelUserPathGetInfoEXT* info, XrPath* topLevelUserPath)
 			=> xrGetRenderModelPoseTopLevelUserPathEXT_ptr(renderModel, info, topLevelUserPath);
+
+		[UnmanagedFunctionPointer(CallConv)]
+		private delegate XrResult xrEnumerateImageTargetFormatsQCOMDelegate(XrSession session, uint imageFormatCapacityInput, uint* imageFormatCountOutput, XrImageTargetFormatQCOM* imageFormats);
+		private static xrEnumerateImageTargetFormatsQCOMDelegate xrEnumerateImageTargetFormatsQCOM_ptr;
+		public static XrResult xrEnumerateImageTargetFormatsQCOM(XrSession session, uint imageFormatCapacityInput, uint* imageFormatCountOutput, XrImageTargetFormatQCOM* imageFormats)
+			=> xrEnumerateImageTargetFormatsQCOM_ptr(session, imageFormatCapacityInput, imageFormatCountOutput, imageFormats);
+
+		[UnmanagedFunctionPointer(CallConv)]
+		private delegate XrResult xrEnumerateImageTargetTrackingModesQCOMDelegate(XrSession session, uint trackingModeCapacityInput, uint* trackingModeCountOutput, XrImageTargetTrackingModeQCOM* trackingModes);
+		private static xrEnumerateImageTargetTrackingModesQCOMDelegate xrEnumerateImageTargetTrackingModesQCOM_ptr;
+		public static XrResult xrEnumerateImageTargetTrackingModesQCOM(XrSession session, uint trackingModeCapacityInput, uint* trackingModeCountOutput, XrImageTargetTrackingModeQCOM* trackingModes)
+			=> xrEnumerateImageTargetTrackingModesQCOM_ptr(session, trackingModeCapacityInput, trackingModeCountOutput, trackingModes);
+
+		[UnmanagedFunctionPointer(CallConv)]
+		private delegate XrResult xrCreateImageTrackerQCOMDelegate(XrSession session, XrImageTrackerCreateInfoQCOM* createInfo, XrImageTrackerQCOM* imageTracker);
+		private static xrCreateImageTrackerQCOMDelegate xrCreateImageTrackerQCOM_ptr;
+		public static XrResult xrCreateImageTrackerQCOM(XrSession session, XrImageTrackerCreateInfoQCOM* createInfo, XrImageTrackerQCOM* imageTracker)
+			=> xrCreateImageTrackerQCOM_ptr(session, createInfo, imageTracker);
+
+		[UnmanagedFunctionPointer(CallConv)]
+		private delegate XrResult xrDestroyImageTrackerQCOMDelegate(XrImageTrackerQCOM imageTracker);
+		private static xrDestroyImageTrackerQCOMDelegate xrDestroyImageTrackerQCOM_ptr;
+		public static XrResult xrDestroyImageTrackerQCOM(XrImageTrackerQCOM imageTracker)
+			=> xrDestroyImageTrackerQCOM_ptr(imageTracker);
+
+		[UnmanagedFunctionPointer(CallConv)]
+		private delegate XrResult xrLocateTrackedImagesQCOMDelegate(XrImageTrackerQCOM imageTracker, XrTrackedImagesLocateInfoQCOM* locateInfo, XrTrackedImageLocationsQCOM* locations);
+		private static xrLocateTrackedImagesQCOMDelegate xrLocateTrackedImagesQCOM_ptr;
+		public static XrResult xrLocateTrackedImagesQCOM(XrImageTrackerQCOM imageTracker, XrTrackedImagesLocateInfoQCOM* locateInfo, XrTrackedImageLocationsQCOM* locations)
+			=> xrLocateTrackedImagesQCOM_ptr(imageTracker, locateInfo, locations);
+
+		[UnmanagedFunctionPointer(CallConv)]
+		private delegate XrResult xrGetImageTargetFromTrackedImageQCOMDelegate(XrImageTrackerQCOM imageTracker, XrTrackedImageQCOM trackedImage, XrImageTargetQCOM* imageTarget);
+		private static xrGetImageTargetFromTrackedImageQCOMDelegate xrGetImageTargetFromTrackedImageQCOM_ptr;
+		public static XrResult xrGetImageTargetFromTrackedImageQCOM(XrImageTrackerQCOM imageTracker, XrTrackedImageQCOM trackedImage, XrImageTargetQCOM* imageTarget)
+			=> xrGetImageTargetFromTrackedImageQCOM_ptr(imageTracker, trackedImage, imageTarget);
+
+		[UnmanagedFunctionPointer(CallConv)]
+		private delegate XrResult xrSetImageTargetTrackingModeQCOMDelegate(XrImageTrackerQCOM imageTracker, XrImageTargetQCOM imageTarget, XrImageTargetTrackingModeQCOM trackingMode);
+		private static xrSetImageTargetTrackingModeQCOMDelegate xrSetImageTargetTrackingModeQCOM_ptr;
+		public static XrResult xrSetImageTargetTrackingModeQCOM(XrImageTrackerQCOM imageTracker, XrImageTargetQCOM imageTarget, XrImageTargetTrackingModeQCOM trackingMode)
+			=> xrSetImageTargetTrackingModeQCOM_ptr(imageTracker, imageTarget, trackingMode);
+
+		[UnmanagedFunctionPointer(CallConv)]
+		private delegate XrResult xrStopTrackingTrackedImageQCOMDelegate(XrImageTrackerQCOM imageTracker, XrTrackedImageQCOM trackedImage);
+		private static xrStopTrackingTrackedImageQCOMDelegate xrStopTrackingTrackedImageQCOM_ptr;
+		public static XrResult xrStopTrackingTrackedImageQCOM(XrImageTrackerQCOM imageTracker, XrTrackedImageQCOM trackedImage)
+			=> xrStopTrackingTrackedImageQCOM_ptr(imageTracker, trackedImage);
 
 		[UnmanagedFunctionPointer(CallConv)]
 		private delegate XrResult xrSetTrackingOptimizationSettingsHintQCOMDelegate(XrSession session, XrTrackingOptimizationSettingsDomainQCOM domain, XrTrackingOptimizationSettingsHintQCOM hint);
@@ -2742,6 +2814,12 @@ namespace Evergine.Bindings.OpenXR
 			=> xrUnshareAnchorANDROID_ptr(session, anchor);
 
 		[UnmanagedFunctionPointer(CallConv)]
+		private delegate XrResult xrEnumerateFaceTrackingDataSourcesANDROIDDelegate(XrInstance instance, XrSystemId systemId, uint supportedDataSourceCapacityInput, uint* supportedDataSourceCountOutput, XrFaceTrackingDataSourceANDROID* supportedDataSources);
+		private static xrEnumerateFaceTrackingDataSourcesANDROIDDelegate xrEnumerateFaceTrackingDataSourcesANDROID_ptr;
+		public static XrResult xrEnumerateFaceTrackingDataSourcesANDROID(XrInstance instance, XrSystemId systemId, uint supportedDataSourceCapacityInput, uint* supportedDataSourceCountOutput, XrFaceTrackingDataSourceANDROID* supportedDataSources)
+			=> xrEnumerateFaceTrackingDataSourcesANDROID_ptr(instance, systemId, supportedDataSourceCapacityInput, supportedDataSourceCountOutput, supportedDataSources);
+
+		[UnmanagedFunctionPointer(CallConv)]
 		private delegate XrResult xrGetTrackableMarkerANDROIDDelegate(XrTrackableTrackerANDROID tracker, XrTrackableGetInfoANDROID* getInfo, XrTrackableMarkerANDROID* markerOutput);
 		private static xrGetTrackableMarkerANDROIDDelegate xrGetTrackableMarkerANDROID_ptr;
 		public static XrResult xrGetTrackableMarkerANDROID(XrTrackableTrackerANDROID tracker, XrTrackableGetInfoANDROID* getInfo, XrTrackableMarkerANDROID* markerOutput)
@@ -2830,6 +2908,18 @@ namespace Evergine.Bindings.OpenXR
 		private static xrGetSubmeshDataANDROIDDelegate xrGetSubmeshDataANDROID_ptr;
 		public static XrResult xrGetSubmeshDataANDROID(XrSceneMeshSnapshotANDROID snapshot, uint submeshDataCount, XrSceneSubmeshDataANDROID* inoutSubmeshData)
 			=> xrGetSubmeshDataANDROID_ptr(snapshot, submeshDataCount, inoutSubmeshData);
+
+		[UnmanagedFunctionPointer(CallConv)]
+		private delegate XrResult xrEnumerateCubemapLightingResolutionsANDROIDDelegate(XrInstance instance, XrSystemId systemId, uint resolutionCapacityInput, uint* resolutionCountOutput, uint* resolutions);
+		private static xrEnumerateCubemapLightingResolutionsANDROIDDelegate xrEnumerateCubemapLightingResolutionsANDROID_ptr;
+		public static XrResult xrEnumerateCubemapLightingResolutionsANDROID(XrInstance instance, XrSystemId systemId, uint resolutionCapacityInput, uint* resolutionCountOutput, uint* resolutions)
+			=> xrEnumerateCubemapLightingResolutionsANDROID_ptr(instance, systemId, resolutionCapacityInput, resolutionCountOutput, resolutions);
+
+		[UnmanagedFunctionPointer(CallConv)]
+		private delegate XrResult xrEnumerateCubemapLightingColorFormatsANDROIDDelegate(XrInstance instance, XrSystemId systemId, uint colorFormatCapacityInput, uint* colorFormatCountOutput, XrCubemapLightingColorFormatANDROID* colorFormats);
+		private static xrEnumerateCubemapLightingColorFormatsANDROIDDelegate xrEnumerateCubemapLightingColorFormatsANDROID_ptr;
+		public static XrResult xrEnumerateCubemapLightingColorFormatsANDROID(XrInstance instance, XrSystemId systemId, uint colorFormatCapacityInput, uint* colorFormatCountOutput, XrCubemapLightingColorFormatANDROID* colorFormats)
+			=> xrEnumerateCubemapLightingColorFormatsANDROID_ptr(instance, systemId, colorFormatCapacityInput, colorFormatCountOutput, colorFormats);
 
 		[UnmanagedFunctionPointer(CallConv)]
 		private delegate XrResult xrEnumerateSpatialCapabilitiesEXTDelegate(XrInstance instance, XrSystemId systemId, uint capabilityCapacityInput, uint* capabilityCountOutput, XrSpatialCapabilityEXT* capabilities);
@@ -2956,6 +3046,30 @@ namespace Evergine.Bindings.OpenXR
 		private static xrGetStationaryReferenceSpaceGenerationIdEXTDelegate xrGetStationaryReferenceSpaceGenerationIdEXT_ptr;
 		public static XrResult xrGetStationaryReferenceSpaceGenerationIdEXT(XrSession session, XrStationaryReferenceSpaceGenerationIdGetInfoEXT* getInfo, XrStationaryReferenceSpaceGenerationIdResultEXT* generationIdResult)
 			=> xrGetStationaryReferenceSpaceGenerationIdEXT_ptr(session, getInfo, generationIdResult);
+
+		[UnmanagedFunctionPointer(CallConv)]
+		private delegate XrResult xrCreatePlatformIdentityBDDelegate(XrSession session, XrPlatformIdentityRequestInfoBD* requestInfo, XrPlatformIdentityBD* identity);
+		private static xrCreatePlatformIdentityBDDelegate xrCreatePlatformIdentityBD_ptr;
+		public static XrResult xrCreatePlatformIdentityBD(XrSession session, XrPlatformIdentityRequestInfoBD* requestInfo, XrPlatformIdentityBD* identity)
+			=> xrCreatePlatformIdentityBD_ptr(session, requestInfo, identity);
+
+		[UnmanagedFunctionPointer(CallConv)]
+		private delegate XrResult xrRequestPlatformAuthorizationAsyncBDDelegate(XrSession session, XrPlatformIdentityBD identity, XrPlatformAuthorizationRequestInfoBD* requestInfo, ulong* future);
+		private static xrRequestPlatformAuthorizationAsyncBDDelegate xrRequestPlatformAuthorizationAsyncBD_ptr;
+		public static XrResult xrRequestPlatformAuthorizationAsyncBD(XrSession session, XrPlatformIdentityBD identity, XrPlatformAuthorizationRequestInfoBD* requestInfo, ulong* future)
+			=> xrRequestPlatformAuthorizationAsyncBD_ptr(session, identity, requestInfo, future);
+
+		[UnmanagedFunctionPointer(CallConv)]
+		private delegate XrResult xrRequestPlatformAuthorizationCompleteBDDelegate(XrSession session, ulong future, XrPlatformAuthorizationRequestCompletionBD* completion);
+		private static xrRequestPlatformAuthorizationCompleteBDDelegate xrRequestPlatformAuthorizationCompleteBD_ptr;
+		public static XrResult xrRequestPlatformAuthorizationCompleteBD(XrSession session, ulong future, XrPlatformAuthorizationRequestCompletionBD* completion)
+			=> xrRequestPlatformAuthorizationCompleteBD_ptr(session, future, completion);
+
+		[UnmanagedFunctionPointer(CallConv)]
+		private delegate XrResult xrDestroyPlatformIdentityBDDelegate(XrPlatformIdentityBD identity);
+		private static xrDestroyPlatformIdentityBDDelegate xrDestroyPlatformIdentityBD_ptr;
+		public static XrResult xrDestroyPlatformIdentityBD(XrPlatformIdentityBD identity)
+			=> xrDestroyPlatformIdentityBD_ptr(identity);
 
 		[UnmanagedFunctionPointer(CallConv)]
 		private delegate XrResult xrEnumerateAvailableCamerasBDDelegate(XrInstance instance, XrAvailableCamerasEnumerateInfoBD* enumerateInfo, uint cameraCapacityInput, uint* cameraCountOutput, XrAvailableCameraBD* cameras);
@@ -3220,6 +3334,18 @@ namespace Evergine.Bindings.OpenXR
 		private static xrCreateSpatialAnchorSpaceFromIdANDROIDDelegate xrCreateSpatialAnchorSpaceFromIdANDROID_ptr;
 		public static XrResult xrCreateSpatialAnchorSpaceFromIdANDROID(XrSession session, XrSpatialContextEXT spatialContext, XrSpatialAnchorSpaceFromIdCreateInfoANDROID* createInfo, XrSpace* anchorSpace)
 			=> xrCreateSpatialAnchorSpaceFromIdANDROID_ptr(session, spatialContext, createInfo, anchorSpace);
+
+		[UnmanagedFunctionPointer(CallConv)]
+		private delegate XrResult xrGetGlobalDimmingLevelANDROIDDelegate(XrSession session, float* dimmingLevel);
+		private static xrGetGlobalDimmingLevelANDROIDDelegate xrGetGlobalDimmingLevelANDROID_ptr;
+		public static XrResult xrGetGlobalDimmingLevelANDROID(XrSession session, float* dimmingLevel)
+			=> xrGetGlobalDimmingLevelANDROID_ptr(session, dimmingLevel);
+
+		[UnmanagedFunctionPointer(CallConv)]
+		private delegate XrResult xrEnumerateSupportedGlobalDimmingLevelsANDROIDDelegate(XrInstance instance, XrSystemId systemId, uint supportedGlobalDimmingLevelCapacityInput, uint* supportedGlobalDimmingLevelCountOutput, float* supportedGlobalDimmingLevels);
+		private static xrEnumerateSupportedGlobalDimmingLevelsANDROIDDelegate xrEnumerateSupportedGlobalDimmingLevelsANDROID_ptr;
+		public static XrResult xrEnumerateSupportedGlobalDimmingLevelsANDROID(XrInstance instance, XrSystemId systemId, uint supportedGlobalDimmingLevelCapacityInput, uint* supportedGlobalDimmingLevelCountOutput, float* supportedGlobalDimmingLevels)
+			=> xrEnumerateSupportedGlobalDimmingLevelsANDROID_ptr(instance, systemId, supportedGlobalDimmingLevelCapacityInput, supportedGlobalDimmingLevelCountOutput, supportedGlobalDimmingLevels);
 
 		[UnmanagedFunctionPointer(CallConv)]
 		private delegate XrResult xrCreateGeospatialAnchorANDROIDDelegate(XrSpatialContextEXT spatialContext, XrGeospatialAnchorCreateInfoANDROID* createInfo, XrSpatialEntityIdEXT* anchorEntityId);
@@ -3654,6 +3780,10 @@ namespace Evergine.Bindings.OpenXR
 			nativeLib.LoadFunction("xrCreateFaceTracker2FB",  out xrCreateFaceTracker2FB_ptr);
 			nativeLib.LoadFunction("xrDestroyFaceTracker2FB",  out xrDestroyFaceTracker2FB_ptr);
 			nativeLib.LoadFunction("xrGetFaceExpressionWeights2FB",  out xrGetFaceExpressionWeights2FB_ptr);
+			nativeLib.LoadFunction("xrCreateDynamicObjectTrackerMETA",  out xrCreateDynamicObjectTrackerMETA_ptr);
+			nativeLib.LoadFunction("xrDestroyDynamicObjectTrackerMETA",  out xrDestroyDynamicObjectTrackerMETA_ptr);
+			nativeLib.LoadFunction("xrSetDynamicObjectTrackedClassesMETA",  out xrSetDynamicObjectTrackedClassesMETA_ptr);
+			nativeLib.LoadFunction("xrGetSpaceDynamicObjectDataMETA",  out xrGetSpaceDynamicObjectDataMETA_ptr);
 			nativeLib.LoadFunction("xrShareSpacesMETA",  out xrShareSpacesMETA_ptr);
 			nativeLib.LoadFunction("xrCreateEnvironmentDepthProviderMETA",  out xrCreateEnvironmentDepthProviderMETA_ptr);
 			nativeLib.LoadFunction("xrDestroyEnvironmentDepthProviderMETA",  out xrDestroyEnvironmentDepthProviderMETA_ptr);
@@ -3677,6 +3807,14 @@ namespace Evergine.Bindings.OpenXR
 			nativeLib.LoadFunction("xrEnumerateInteractionRenderModelIdsEXT",  out xrEnumerateInteractionRenderModelIdsEXT_ptr);
 			nativeLib.LoadFunction("xrEnumerateRenderModelSubactionPathsEXT",  out xrEnumerateRenderModelSubactionPathsEXT_ptr);
 			nativeLib.LoadFunction("xrGetRenderModelPoseTopLevelUserPathEXT",  out xrGetRenderModelPoseTopLevelUserPathEXT_ptr);
+			nativeLib.LoadFunction("xrEnumerateImageTargetFormatsQCOM",  out xrEnumerateImageTargetFormatsQCOM_ptr);
+			nativeLib.LoadFunction("xrEnumerateImageTargetTrackingModesQCOM",  out xrEnumerateImageTargetTrackingModesQCOM_ptr);
+			nativeLib.LoadFunction("xrCreateImageTrackerQCOM",  out xrCreateImageTrackerQCOM_ptr);
+			nativeLib.LoadFunction("xrDestroyImageTrackerQCOM",  out xrDestroyImageTrackerQCOM_ptr);
+			nativeLib.LoadFunction("xrLocateTrackedImagesQCOM",  out xrLocateTrackedImagesQCOM_ptr);
+			nativeLib.LoadFunction("xrGetImageTargetFromTrackedImageQCOM",  out xrGetImageTargetFromTrackedImageQCOM_ptr);
+			nativeLib.LoadFunction("xrSetImageTargetTrackingModeQCOM",  out xrSetImageTargetTrackingModeQCOM_ptr);
+			nativeLib.LoadFunction("xrStopTrackingTrackedImageQCOM",  out xrStopTrackingTrackedImageQCOM_ptr);
 			nativeLib.LoadFunction("xrSetTrackingOptimizationSettingsHintQCOM",  out xrSetTrackingOptimizationSettingsHintQCOM_ptr);
 			nativeLib.LoadFunction("xrGetHandGestureQCOM",  out xrGetHandGestureQCOM_ptr);
 			nativeLib.LoadFunction("xrCreatePassthroughHTC",  out xrCreatePassthroughHTC_ptr);
@@ -3828,6 +3966,7 @@ namespace Evergine.Bindings.OpenXR
 			nativeLib.LoadFunction("xrGetLightEstimateANDROID",  out xrGetLightEstimateANDROID_ptr);
 			nativeLib.LoadFunction("xrShareAnchorANDROID",  out xrShareAnchorANDROID_ptr);
 			nativeLib.LoadFunction("xrUnshareAnchorANDROID",  out xrUnshareAnchorANDROID_ptr);
+			nativeLib.LoadFunction("xrEnumerateFaceTrackingDataSourcesANDROID",  out xrEnumerateFaceTrackingDataSourcesANDROID_ptr);
 			nativeLib.LoadFunction("xrGetTrackableMarkerANDROID",  out xrGetTrackableMarkerANDROID_ptr);
 			nativeLib.LoadFunction("xrGetTrackableQrCodeANDROID",  out xrGetTrackableQrCodeANDROID_ptr);
 			nativeLib.LoadFunction("xrCreateTrackableImageDatabaseAsyncANDROID",  out xrCreateTrackableImageDatabaseAsyncANDROID_ptr);
@@ -3843,6 +3982,8 @@ namespace Evergine.Bindings.OpenXR
 			nativeLib.LoadFunction("xrDestroySceneMeshSnapshotANDROID",  out xrDestroySceneMeshSnapshotANDROID_ptr);
 			nativeLib.LoadFunction("xrGetAllSubmeshStatesANDROID",  out xrGetAllSubmeshStatesANDROID_ptr);
 			nativeLib.LoadFunction("xrGetSubmeshDataANDROID",  out xrGetSubmeshDataANDROID_ptr);
+			nativeLib.LoadFunction("xrEnumerateCubemapLightingResolutionsANDROID",  out xrEnumerateCubemapLightingResolutionsANDROID_ptr);
+			nativeLib.LoadFunction("xrEnumerateCubemapLightingColorFormatsANDROID",  out xrEnumerateCubemapLightingColorFormatsANDROID_ptr);
 			nativeLib.LoadFunction("xrEnumerateSpatialCapabilitiesEXT",  out xrEnumerateSpatialCapabilitiesEXT_ptr);
 			nativeLib.LoadFunction("xrEnumerateSpatialCapabilityComponentTypesEXT",  out xrEnumerateSpatialCapabilityComponentTypesEXT_ptr);
 			nativeLib.LoadFunction("xrEnumerateSpatialCapabilityFeaturesEXT",  out xrEnumerateSpatialCapabilityFeaturesEXT_ptr);
@@ -3864,6 +4005,10 @@ namespace Evergine.Bindings.OpenXR
 			nativeLib.LoadFunction("xrGetSpatialBufferVector2fEXT",  out xrGetSpatialBufferVector2fEXT_ptr);
 			nativeLib.LoadFunction("xrGetSpatialBufferVector3fEXT",  out xrGetSpatialBufferVector3fEXT_ptr);
 			nativeLib.LoadFunction("xrGetStationaryReferenceSpaceGenerationIdEXT",  out xrGetStationaryReferenceSpaceGenerationIdEXT_ptr);
+			nativeLib.LoadFunction("xrCreatePlatformIdentityBD",  out xrCreatePlatformIdentityBD_ptr);
+			nativeLib.LoadFunction("xrRequestPlatformAuthorizationAsyncBD",  out xrRequestPlatformAuthorizationAsyncBD_ptr);
+			nativeLib.LoadFunction("xrRequestPlatformAuthorizationCompleteBD",  out xrRequestPlatformAuthorizationCompleteBD_ptr);
+			nativeLib.LoadFunction("xrDestroyPlatformIdentityBD",  out xrDestroyPlatformIdentityBD_ptr);
 			nativeLib.LoadFunction("xrEnumerateAvailableCamerasBD",  out xrEnumerateAvailableCamerasBD_ptr);
 			nativeLib.LoadFunction("xrEnumerateCameraPropertyTypesBD",  out xrEnumerateCameraPropertyTypesBD_ptr);
 			nativeLib.LoadFunction("xrGetCameraPropertiesBD",  out xrGetCameraPropertiesBD_ptr);
@@ -3908,6 +4053,8 @@ namespace Evergine.Bindings.OpenXR
 			nativeLib.LoadFunction("xrEnumerateSpatialAnchorAttachableComponentsANDROID",  out xrEnumerateSpatialAnchorAttachableComponentsANDROID_ptr);
 			nativeLib.LoadFunction("xrCreateSpatialAnchorSpaceANDROID",  out xrCreateSpatialAnchorSpaceANDROID_ptr);
 			nativeLib.LoadFunction("xrCreateSpatialAnchorSpaceFromIdANDROID",  out xrCreateSpatialAnchorSpaceFromIdANDROID_ptr);
+			nativeLib.LoadFunction("xrGetGlobalDimmingLevelANDROID",  out xrGetGlobalDimmingLevelANDROID_ptr);
+			nativeLib.LoadFunction("xrEnumerateSupportedGlobalDimmingLevelsANDROID",  out xrEnumerateSupportedGlobalDimmingLevelsANDROID_ptr);
 			nativeLib.LoadFunction("xrCreateGeospatialAnchorANDROID",  out xrCreateGeospatialAnchorANDROID_ptr);
 			nativeLib.LoadFunction("xrCreateSurfaceAnchorAsyncANDROID",  out xrCreateSurfaceAnchorAsyncANDROID_ptr);
 			nativeLib.LoadFunction("xrCreateSurfaceAnchorCompleteANDROID",  out xrCreateSurfaceAnchorCompleteANDROID_ptr);

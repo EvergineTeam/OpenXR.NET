@@ -334,6 +334,8 @@ namespace Evergine.Bindings.OpenXR
 		public const string XR_META_BODY_TRACKING_FIDELITY_EXTENSION_NAME = "XR_META_body_tracking_fidelity";
 		public const uint XR_FB_face_tracking2_SPEC_VERSION = 1;
 		public const string XR_FB_FACE_TRACKING2_EXTENSION_NAME = "XR_FB_face_tracking2";
+		public const uint XR_META_dynamic_object_tracker_SPEC_VERSION = 1;
+		public const string XR_META_DYNAMIC_OBJECT_TRACKER_EXTENSION_NAME = "XR_META_dynamic_object_tracker";
 		public const uint XR_META_spatial_entity_sharing_SPEC_VERSION = 1;
 		public const string XR_META_SPATIAL_ENTITY_SHARING_EXTENSION_NAME = "XR_META_spatial_entity_sharing";
 		public const uint XR_MAX_SPACES_PER_SHARE_REQUEST_META = 32;
@@ -350,6 +352,8 @@ namespace Evergine.Bindings.OpenXR
 		public const string XR_EXT_INTERACTION_RENDER_MODEL_EXTENSION_NAME = "XR_EXT_interaction_render_model";
 		public const uint XR_EXT_hand_interaction_SPEC_VERSION = 2;
 		public const string XR_EXT_HAND_INTERACTION_EXTENSION_NAME = "XR_EXT_hand_interaction";
+		public const uint XR_QCOM_image_tracking_SPEC_VERSION = 1;
+		public const string XR_QCOM_IMAGE_TRACKING_EXTENSION_NAME = "XR_QCOM_image_tracking";
 		public const uint XR_QCOM_tracking_optimization_settings_SPEC_VERSION = 2;
 		public const string XR_QCOM_TRACKING_OPTIMIZATION_SETTINGS_EXTENSION_NAME = "XR_QCOM_tracking_optimization_settings";
 		public const uint XR_QCOM_hand_tracking_gesture_SPEC_VERSION = 1;
@@ -463,6 +467,8 @@ namespace Evergine.Bindings.OpenXR
 		public const uint XR_MAX_COLOCATION_DISCOVERY_BUFFER_SIZE_META = 1024;
 		public const uint XR_META_spatial_entity_group_sharing_SPEC_VERSION = 1;
 		public const string XR_META_SPATIAL_ENTITY_GROUP_SHARING_EXTENSION_NAME = "XR_META_spatial_entity_group_sharing";
+		public const uint XR_META_dynamic_object_keyboard_SPEC_VERSION = 1;
+		public const string XR_META_DYNAMIC_OBJECT_KEYBOARD_EXTENSION_NAME = "XR_META_dynamic_object_keyboard";
 		public const uint XR_META_environment_raycast_SPEC_VERSION = 1;
 		public const string XR_META_ENVIRONMENT_RAYCAST_EXTENSION_NAME = "XR_META_environment_raycast";
 		public const uint XR_META_tile_properties_hint_SPEC_VERSION = 1;
@@ -479,6 +485,8 @@ namespace Evergine.Bindings.OpenXR
 		public const string XR_ANDROID_ANCHOR_SHARING_EXPORT_EXTENSION_NAME = "XR_ANDROID_anchor_sharing_export";
 		public const uint XR_ANDROID_mouse_interaction_SPEC_VERSION = 1;
 		public const string XR_ANDROID_MOUSE_INTERACTION_EXTENSION_NAME = "XR_ANDROID_mouse_interaction";
+		public const uint XR_ANDROID_face_tracking_data_source_SPEC_VERSION = 1;
+		public const string XR_ANDROID_FACE_TRACKING_DATA_SOURCE_EXTENSION_NAME = "XR_ANDROID_face_tracking_data_source";
 		public const uint XR_ANDROID_trackables_marker_SPEC_VERSION = 1;
 		public const string XR_ANDROID_TRACKABLES_MARKER_EXTENSION_NAME = "XR_ANDROID_trackables_marker";
 		public const uint XR_ANDROID_trackables_qr_code_SPEC_VERSION = 1;
@@ -491,6 +499,8 @@ namespace Evergine.Bindings.OpenXR
 		public const string XR_KHR_GENERIC_CONTROLLER_EXTENSION_NAME = "XR_KHR_generic_controller";
 		public const uint XR_ANDROID_scene_meshing_SPEC_VERSION = 3;
 		public const string XR_ANDROID_SCENE_MESHING_EXTENSION_NAME = "XR_ANDROID_scene_meshing";
+		public const uint XR_ANDROID_light_estimation_cubemap_SPEC_VERSION = 1;
+		public const string XR_ANDROID_LIGHT_ESTIMATION_CUBEMAP_EXTENSION_NAME = "XR_ANDROID_light_estimation_cubemap";
 		public const uint XR_EXT_spatial_entity_SPEC_VERSION = 1;
 		public const string XR_EXT_SPATIAL_ENTITY_EXTENSION_NAME = "XR_EXT_spatial_entity";
 		public const uint XR_EXT_spatial_plane_tracking_SPEC_VERSION = 1;
@@ -511,6 +521,8 @@ namespace Evergine.Bindings.OpenXR
 		public const string XR_BD_DYNAMIC_OBJECT_MOUSE_EXTENSION_NAME = "XR_BD_dynamic_object_mouse";
 		public const uint XR_BD_motion_tracker_SPEC_VERSION = 1;
 		public const string XR_BD_MOTION_TRACKER_EXTENSION_NAME = "XR_BD_motion_tracker";
+		public const uint XR_BD_platform_identity_auth_SPEC_VERSION = 1;
+		public const string XR_BD_PLATFORM_IDENTITY_AUTH_EXTENSION_NAME = "XR_BD_platform_identity_auth";
 		public const uint XR_BD_camera_image_SPEC_VERSION = 1;
 		public const string XR_BD_CAMERA_IMAGE_EXTENSION_NAME = "XR_BD_camera_image";
 		public const uint XR_ANDROID_spatial_discovery_bounds_SPEC_VERSION = 1;
@@ -545,9 +557,13 @@ namespace Evergine.Bindings.OpenXR
 		public const string XR_ANDROID_SPATIAL_COMPONENT_SUBSUMED_BY_EXTENSION_NAME = "XR_ANDROID_spatial_component_subsumed_by";
 		public const uint XR_ANDROID_spatial_anchor_space_SPEC_VERSION = 1;
 		public const string XR_ANDROID_SPATIAL_ANCHOR_SPACE_EXTENSION_NAME = "XR_ANDROID_spatial_anchor_space";
+		public const uint XR_ANDROID_global_passthrough_dimming_SPEC_VERSION = 1;
+		public const string XR_ANDROID_GLOBAL_PASSTHROUGH_DIMMING_EXTENSION_NAME = "XR_ANDROID_global_passthrough_dimming";
 		public const uint XR_ANDROID_geospatial_anchor_SPEC_VERSION = 1;
 		public const string XR_ANDROID_GEOSPATIAL_ANCHOR_EXTENSION_NAME = "XR_ANDROID_geospatial_anchor";
-		public const uint XR_EXT_spatial_container_SPEC_VERSION = 1;
+		public const uint XR_ANDROID_viewport_feathering_SPEC_VERSION = 1;
+		public const string XR_ANDROID_VIEWPORT_FEATHERING_EXTENSION_NAME = "XR_ANDROID_viewport_feathering";
+		public const uint XR_EXT_spatial_container_SPEC_VERSION = 2;
 		public const string XR_EXT_SPATIAL_CONTAINER_EXTENSION_NAME = "XR_EXT_spatial_container";
 		public const uint XR_EXT_spatial_container_self_rendering_SPEC_VERSION = 1;
 		public const string XR_EXT_SPATIAL_CONTAINER_SELF_RENDERING_EXTENSION_NAME = "XR_EXT_spatial_container_self_rendering";
